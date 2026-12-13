@@ -49,6 +49,7 @@ behaviour under test is the store's contract, not its persistence.
 from __future__ import annotations
 
 import hashlib
+import threading
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, Iterator, List, MutableMapping, Optional
 
@@ -68,6 +69,10 @@ KIND_REFRESH = "refresh"
 KIND_PASSWORD_RESET = "password_reset"
 KIND_EMAIL_VERIFICATION = "email_verification"
 KIND_ACCOUNT_DELETION = "account_deletion"
+
+# The mock client is used only in single-process local development and
+# tests. Real deployments use Firestore transactions below.
+_mock_consume_lock = threading.Lock()
 
 ALL_KINDS = (
     KIND_REFRESH,
@@ -187,6 +192,56 @@ def get(kind: str, key: str) -> Optional[Dict[str, Any]]:
         delete(kind, key)
         return None
     return data
+
+
+def consume(kind: str, key: str) -> Optional[Dict[str, Any]]:
+    """Read and remove a live token as one operation.
+
+    Refresh rotation must not accept the same credential on two workers.
+    Firestore transactions serialize competing consumers; the local mock
+    uses a process lock because it is an in-memory, single-process store.
+    """
+    reference = _collection().document(document_id(kind, key))
+
+    def read_and_delete(transaction=None) -> Optional[Dict[str, Any]]:
+        snapshot = (
+            reference.get()
+            if transaction is None
+            else transaction.get(reference)
+        )
+        if not getattr(snapshot, "exists", False):
+            return None
+
+        data = snapshot.to_dict() or {}
+        expires_at = _as_datetime(data.get("expires_at"))
+        if expires_at is None or expires_at <= _now():
+            if transaction is None:
+                reference.delete()
+            else:
+                transaction.delete(reference)
+            return None
+
+        if transaction is None:
+            reference.delete()
+        else:
+            transaction.delete(reference)
+        return data
+
+    if isinstance(_firestore.db, _firestore.MockFirestoreClient):
+        with _mock_consume_lock:
+            return read_and_delete()
+
+    try:
+        from google.cloud.firestore_v1 import transactional
+
+        @transactional
+        def _consume_in_transaction(transaction):
+            return read_and_delete(transaction)
+
+        return _consume_in_transaction(_firestore.db.transaction())
+    except Exception:  # pragma: no cover - defensive production boundary
+        logger.bind(kind=kind).warning("Could not consume an auth token record")
+        return None
 
 
 def delete(kind: str, key: str) -> bool:

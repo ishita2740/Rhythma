@@ -5,8 +5,7 @@ from typing import Optional, Dict, List
 from core.auth import (
     create_access_token,
     create_refresh_token,
-    verify_refresh_token,
-    revoke_refresh_token,
+    consume_refresh_token,
     revoke_all_user_refresh_tokens,
     generate_reset_token,
     verify_reset_token,
@@ -506,14 +505,12 @@ async def refresh_token(request: Request, response: Response, data: RefreshToken
             detail="No refresh token provided"
         )
 
-    user_id = verify_refresh_token(refresh_token_value)
+    user_id = consume_refresh_token(refresh_token_value)
     if not user_id:
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Invalid or expired refresh token"
         )
-
-    revoke_refresh_token(refresh_token_value)
 
     new_access_token = create_access_token(
         data={"sub": user_id},

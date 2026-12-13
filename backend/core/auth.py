@@ -138,6 +138,13 @@ def verify_refresh_token(token: str) -> Optional[str]:
         return None
     return entry.get("user_id")
 
+def consume_refresh_token(token: str) -> Optional[str]:
+    """Return the owner of a refresh token while atomically revoking it."""
+    entry = token_store.consume(token_store.KIND_REFRESH, token)
+    if not entry:
+        return None
+    return entry.get("user_id")
+
 def revoke_refresh_token(token: str):
     token_store.delete(token_store.KIND_REFRESH, token)
 

@@ -16,7 +16,9 @@ these cases the moment the dict were per-process.
 
 import os
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from threading import Barrier
 
 import pytest
 
@@ -28,6 +30,7 @@ import services.firestore_service as fs  # noqa: E402
 from services import token_store  # noqa: E402
 from core.auth import (  # noqa: E402
     create_refresh_token,
+    consume_refresh_token,
     generate_reset_token,
     generate_verification_token,
     refresh_token_store,
@@ -59,6 +62,21 @@ def test_a_refresh_token_round_trips():
     token = create_refresh_token(USER_ID)
 
     assert verify_refresh_token(token) == USER_ID
+
+
+def test_a_refresh_token_can_only_be_consumed_once_concurrently():
+    token = create_refresh_token(USER_ID)
+    ready = Barrier(2)
+
+    def consume_after_barrier():
+        ready.wait()
+        return consume_refresh_token(token)
+
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        results = list(executor.map(lambda _: consume_after_barrier(), range(2)))
+
+    assert results.count(USER_ID) == 1
+    assert results.count(None) == 1
 
 
 def test_an_unknown_refresh_token_verifies_to_nobody():
