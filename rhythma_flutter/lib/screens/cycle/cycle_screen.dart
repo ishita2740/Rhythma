@@ -1,4 +1,4 @@
-﻿import 'package:flutter/material.dart';
+import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:intl/intl.dart';
 import 'package:dio/dio.dart';
@@ -116,9 +116,8 @@ class _CycleScreenState extends State<CycleScreen> {
         stressLevel: (log['stress_level'] as num?)?.toInt(),
         waterIntake: (log['water_intake'] as num?)?.toInt(),
         medications: log['medications'] != null
-            ? List<Map<String, dynamic>>.from(
-                (log['medications'] as List)
-                    .map((m) => Map<String, dynamic>.from(m as Map)))
+            ? List<Map<String, dynamic>>.from((log['medications'] as List)
+                .map((m) => Map<String, dynamic>.from(m as Map)))
             : null,
       ));
       if (!mounted) return;
@@ -160,6 +159,20 @@ class _CycleScreenState extends State<CycleScreen> {
         _saveErrorWasOffline = false;
       });
     }
+  }
+
+  /// A stored day keeps its `start_date` even after every field is cleared,
+  /// so treat only non-empty field values as user data. Without this the
+  /// Save/Delete actions stay enabled for an empty log.
+  bool _hasLoggedValues(Map<String, dynamic> log) {
+    return log.entries.any((entry) {
+      if (entry.key == 'start_date') return false;
+      final value = entry.value;
+      if (value == null) return false;
+      if (value is String) return value.isNotEmpty;
+      if (value is Iterable) return value.isNotEmpty;
+      return true;
+    });
   }
 
   dynamic _coerce(String field, String value) {
@@ -273,7 +286,7 @@ class _CycleScreenState extends State<CycleScreen> {
     final selectedDate = cycleProvider.selectedDate;
     final selectedLog =
         LocalStorageService.getCycleLogForDate(selectedDate) ?? {};
-    final hasSelections = selectedLog.isNotEmpty;
+    final hasSelections = _hasLoggedValues(selectedLog);
 
     return SingleChildScrollView(
       padding: const EdgeInsets.fromLTRB(20, 0, 20, 100),
@@ -424,16 +437,12 @@ class _CycleScreenState extends State<CycleScreen> {
                 List<String>.from(selectedLog['symptoms'] ?? const []),
             onSelect: (opt) => _onLogSelect(selectedDate, 'symptoms', opt),
           ),
-
           const SizedBox(height: 16),
-
           _WaterIntakeRow(
             glasses: (selectedLog['water_intake'] as num?)?.toInt() ?? 0,
             onChanged: (g) => _setWaterIntake(selectedDate, g),
           ),
-
           const SizedBox(height: 10),
-
           _MedicationSection(
             date: selectedDate,
             medications: (selectedLog['medications'] as List?)
@@ -445,7 +454,6 @@ class _CycleScreenState extends State<CycleScreen> {
             onAdd: (name) => _addMedication(selectedDate, name),
             onRemove: (name) => _removeMedication(selectedDate, name),
           ),
-
           const SizedBox(height: 16),
           SizedBox(
             width: double.infinity,
@@ -826,8 +834,7 @@ class _MedicationSectionState extends State<_MedicationSection> {
                 children: [
                   Checkbox(
                     value: taken,
-                    onChanged: (v) =>
-                        widget.onToggle(name, v ?? false),
+                    onChanged: (v) => widget.onToggle(name, v ?? false),
                     activeColor: RhythmaColors.teal,
                     shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(4)),
@@ -839,8 +846,7 @@ class _MedicationSectionState extends State<_MedicationSection> {
                         fontSize: 14,
                         fontWeight: FontWeight.w500,
                         color: RhythmaColors.foreground,
-                        decoration:
-                            taken ? TextDecoration.lineThrough : null,
+                        decoration: taken ? TextDecoration.lineThrough : null,
                       ),
                     ),
                   ),
@@ -861,8 +867,8 @@ class _MedicationSectionState extends State<_MedicationSection> {
                   controller: _controller,
                   decoration: InputDecoration(
                     hintText: l10n.logAddMedication,
-                    hintStyle: TextStyle(
-                        fontSize: 13, color: RhythmaColors.mutedFg),
+                    hintStyle:
+                        TextStyle(fontSize: 13, color: RhythmaColors.mutedFg),
                     isDense: true,
                     contentPadding: const EdgeInsets.symmetric(
                         horizontal: 12, vertical: 10),
@@ -873,8 +879,8 @@ class _MedicationSectionState extends State<_MedicationSection> {
                     filled: true,
                     fillColor: RhythmaColors.surfaceMuted,
                   ),
-                  style: TextStyle(
-                      fontSize: 13, color: RhythmaColors.foreground),
+                  style:
+                      TextStyle(fontSize: 13, color: RhythmaColors.foreground),
                   onSubmitted: (v) {
                     widget.onAdd(v);
                     _controller.clear();
