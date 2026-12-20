@@ -6,6 +6,10 @@ This project follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+### Fixed
+
+- Profile screen now loads the cycle day, phase, average bleeding, cycle variability and last cycle length from the dashboard API instead of hardcoded placeholder values, removes the obsolete MHS card, localizes phase names, and drops the placeholder name/age fallbacks (#529).
+
 ## [2026-08-13]
 
 ### Added

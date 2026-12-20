@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../../components/shared.dart';
 import '../../config/theme.dart';
+import '../../services/api_client.dart';
 import '../../services/local_storage_service.dart';
 import '../settings/settings_screen.dart';
 import 'package:rhythma/l10n/app_localizations.dart';
@@ -18,11 +19,17 @@ class ProfileScreen extends StatefulWidget {
 }
 
 class _ProfileScreenState extends State<ProfileScreen> with SingleTickerProviderStateMixin {
-  String _userName = 'Aarya';
-  int _userAge = 28;
-  int _cycleLength = 28;
-  final int _mhsAverage = 85;
-  final int _cycleDay = 12;
+  String _userName = '';
+  int? _userAge;
+  int? _cycleLength;
+
+  bool _dashboardLoading = true;
+  String _dashboardError = '';
+  int? _cycleDay;
+  String _cyclePhase = '';
+  double? _averageBleeding;
+  double? _averageCycleLength;
+  List<int> _cycleLengths = [];
 
   List<Map<String, String>> _emergencyContacts = [];
 
@@ -38,6 +45,7 @@ class _ProfileScreenState extends State<ProfileScreen> with SingleTickerProvider
   void initState() {
     super.initState();
     _loadProfile();
+    _loadDashboard();
     _loadEmergencyContacts();
     _controller = AnimationController(
       vsync: this,
@@ -95,9 +103,57 @@ class _ProfileScreenState extends State<ProfileScreen> with SingleTickerProvider
   void _loadProfile() {
     final profile = LocalStorageService.getProfile();
     if (profile != null) {
-      _userName = profile['name'] as String? ?? 'Aarya';
-      _userAge = profile['age'] as int? ?? 28;
-      _cycleLength = profile['cycle_length'] as int? ?? 28;
+      _userName = profile['name'] as String? ?? '';
+      _userAge = (profile['age'] as num?)?.toInt();
+      _cycleLength = (profile['cycle_length'] as num?)?.toInt();
+    }
+  }
+
+  Future<void> _loadDashboard() async {
+    setState(() {
+      _dashboardLoading = true;
+      _dashboardError = '';
+    });
+
+    try {
+      final response = await ApiClient.dio.get('/dashboard');
+      final data = response.data is Map ? response.data as Map : const {};
+      final cycle = data['cycle'] is Map ? data['cycle'] as Map : const {};
+      final insights =
+          data['insights'] is Map ? data['insights'] as Map : const {};
+      final prediction =
+          data['prediction'] is Map ? data['prediction'] as Map : const {};
+      final history = data['cycleHistory'] is List
+          ? data['cycleHistory'] as List
+          : const [];
+
+      final lengths = <int>[];
+      for (final entry in history) {
+        if (entry is Map) {
+          final value = entry['cycle_length'];
+          if (value is num && value.isFinite && value > 0) {
+            lengths.add(value.toInt());
+          }
+        }
+      }
+
+      if (!mounted) return;
+      setState(() {
+        _cycleDay = (cycle['day'] as num?)?.toInt();
+        _cyclePhase = prediction['phase'] as String? ?? '';
+        _averageBleeding =
+            (insights['averageBleedingDuration'] as num?)?.toDouble();
+        _averageCycleLength =
+            (insights['averageCycleLength'] as num?)?.toDouble();
+        _cycleLengths = lengths;
+        _dashboardLoading = false;
+      });
+    } catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _dashboardError = e.toString();
+        _dashboardLoading = false;
+      });
     }
   }
 
@@ -105,11 +161,68 @@ class _ProfileScreenState extends State<ProfileScreen> with SingleTickerProvider
     _emergencyContacts = LocalStorageService.getEmergencyContacts();
   }
 
-  String _getCyclePhase(int day) {
-    if (day <= 5) return 'Menstrual Phase';
-    if (day <= 13) return 'Follicular Phase';
-    if (day == 14) return 'Ovulation Phase';
-    return 'Luteal Phase';
+  bool get _hasDashboardData =>
+      _cycleDay != null ||
+      _cycleLengths.isNotEmpty ||
+      _averageBleeding != null ||
+      _averageCycleLength != null;
+
+  String _phaseLabel(String phase, AppLocalizations l10n) {
+    switch (phase) {
+      case 'period':
+        return l10n.cyclePhasePeriod;
+      case 'follicular':
+        return l10n.cyclePhaseFollicular;
+      case 'ovulation':
+        return l10n.cyclePhaseOvulation;
+      case 'luteal':
+        return l10n.cyclePhaseLuteal;
+      case 'late':
+        return l10n.cyclePhaseLate;
+      default:
+        return '';
+    }
+  }
+
+  String _formatDays(num value, AppLocalizations l10n) {
+    final rounded = (value * 10).round() / 10;
+    final text = rounded == rounded.roundToDouble()
+        ? rounded.toInt().toString()
+        : rounded.toStringAsFixed(1);
+    return '$text ${l10n.homeDaysLabel}';
+  }
+
+  String _averageCycleValue(AppLocalizations l10n) {
+    if (_cycleLength != null) return '$_cycleLength ${l10n.homeDaysLabel}';
+    if (_averageCycleLength != null) {
+      return _formatDays(_averageCycleLength!, l10n);
+    }
+    return '—';
+  }
+
+  String _averageBleedingValue(AppLocalizations l10n) {
+    if (_averageBleeding == null) return '—';
+    return _formatDays(_averageBleeding!, l10n);
+  }
+
+  String _cycleVariabilityValue(AppLocalizations l10n) {
+    final lengths = _cycleLengths;
+    if (lengths.length < 2) return '—';
+
+    final mean = lengths.reduce((a, b) => a + b) / lengths.length;
+    final meanAbsoluteDeviation =
+        lengths.map((value) => (value - mean).abs()).reduce((a, b) => a + b) /
+            lengths.length;
+    final rounded = (meanAbsoluteDeviation * 10).round() / 10;
+    final text = rounded == rounded.roundToDouble()
+        ? rounded.toInt().toString()
+        : rounded.toStringAsFixed(1);
+    return '±$text ${l10n.homeDaysLabel}';
+  }
+
+  String _lastCycleValue(AppLocalizations l10n) {
+    if (_cycleLengths.isEmpty) return '—';
+    return '${_cycleLengths.last} ${l10n.homeDaysLabel}';
   }
 
   void _showEditProfileSheet() {
@@ -120,8 +233,10 @@ class _ProfileScreenState extends State<ProfileScreen> with SingleTickerProvider
     }
 
     final nameController = TextEditingController(text: _userName);
-    final ageController = TextEditingController(text: _userAge.toString());
-    final cycleController = TextEditingController(text: _cycleLength.toString());
+    final ageController =
+        TextEditingController(text: _userAge?.toString() ?? '');
+    final cycleController =
+        TextEditingController(text: _cycleLength?.toString() ?? '');
 
     String? nameError;
     String? ageError;
@@ -254,14 +369,14 @@ class _ProfileScreenState extends State<ProfileScreen> with SingleTickerProvider
                     if (isValid) {
                       setState(() {
                         _userName = name;
-                        _userAge = ageVal!;
-                        _cycleLength = cycleVal!;
+                        _userAge = ageVal;
+                        _cycleLength = cycleVal;
                       });
                       
                       await context.read<ProfileProvider>().mergeProfile({
                         'name': name,
-                        'age': ageVal!,
-                        'cycle_length': cycleVal!,
+                        'age': ageVal,
+                        'cycle_length': cycleVal,
                         'avatar': selectedAvatar,
                       });
 
@@ -559,17 +674,20 @@ void _showAddEditContactDialog(
           ),
         ),
         const SizedBox(height: 16),
-        Text(
-          _userName,
-          style: Theme.of(context).textTheme.displayLarge?.copyWith(fontSize: 24),
-        ),
-        const SizedBox(height: 4),
-        Text(
-          '$_userAge ${AppLocalizations.of(context)!.profileYearsOld}',
-          style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                color: RhythmaColors.mutedFg,
-              ),
-        ),
+        if (_userName.isNotEmpty)
+          Text(
+            _userName,
+            style: Theme.of(context).textTheme.displayLarge?.copyWith(fontSize: 24),
+          ),
+        if (_userAge != null) ...[
+          const SizedBox(height: 4),
+          Text(
+            '$_userAge ${AppLocalizations.of(context)!.profileYearsOld}',
+            style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                  color: RhythmaColors.mutedFg,
+                ),
+          ),
+        ],
         const SizedBox(height: 8),
         Container(
           padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
@@ -586,12 +704,31 @@ void _showAddEditContactDialog(
             children: [
               const Icon(Icons.water_drop, color: RhythmaColors.teal, size: 16),
               const SizedBox(width: 4),
-              Text(
-                '${AppLocalizations.of(context)!.profileCycleDay} $_cycleDay • ${_getCyclePhase(_cycleDay)}',
-                style: Theme.of(context).textTheme.labelSmall?.copyWith(
-                      color: RhythmaColors.teal,
-                    ),
-              ),
+              if (_dashboardLoading)
+                const SizedBox(
+                  width: 14,
+                  height: 14,
+                  child: CircularProgressIndicator(strokeWidth: 2),
+                )
+              else
+                Text(
+                  _cycleDay == null
+                      ? '—'
+                      : [
+                          '${AppLocalizations.of(context)!.profileCycleDay} $_cycleDay',
+                          if (_phaseLabel(
+                            _cyclePhase,
+                            AppLocalizations.of(context)!,
+                          ).isNotEmpty)
+                            _phaseLabel(
+                              _cyclePhase,
+                              AppLocalizations.of(context)!,
+                            ),
+                        ].join(' • '),
+                  style: Theme.of(context).textTheme.labelSmall?.copyWith(
+                        color: RhythmaColors.teal,
+                      ),
+                ),
             ],
           ),
         ),
@@ -649,6 +786,7 @@ void _showAddEditContactDialog(
   }
 
   Widget _buildStatsCards() {
+    final l10n = AppLocalizations.of(context)!;
     return Column(
       children: [
         Row(
@@ -657,17 +795,17 @@ void _showAddEditContactDialog(
               child: _buildStatCard(
                 icon: Icons.calendar_month_rounded,
                 color: RhythmaColors.rose,
-                value: '$_cycleLength ${AppLocalizations.of(context)!.homeDaysLabel}',
-                label: AppLocalizations.of(context)!.profileAvgCycleLength,
+                value: _averageCycleValue(l10n),
+                label: l10n.profileAvgCycleLength,
               ),
             ),
             const SizedBox(width: 12),
             Expanded(
               child: _buildStatCard(
-                icon: Icons.psychology_rounded,
+                icon: Icons.water_drop_rounded,
                 color: RhythmaColors.teal,
-                value: '$_mhsAverage',
-                label: AppLocalizations.of(context)!.profileAvgMentalHealth,
+                value: _averageBleedingValue(l10n),
+                label: l10n.profileAvgBleeding,
               ),
             ),
           ],
@@ -679,8 +817,8 @@ void _showAddEditContactDialog(
               child: _buildStatCard(
                 icon: Icons.insights_rounded,
                 color: RhythmaColors.coral,
-                value: '±1.2 ${AppLocalizations.of(context)!.homeDaysLabel}',
-                label: AppLocalizations.of(context)!.profileCycleVariability,
+                value: _cycleVariabilityValue(l10n),
+                label: l10n.profileCycleVariability,
               ),
             ),
             const SizedBox(width: 12),
@@ -688,8 +826,8 @@ void _showAddEditContactDialog(
               child: _buildStatCard(
                 icon: Icons.history_toggle_off_rounded,
                 color: RhythmaColors.primary,
-                value: '27 ${AppLocalizations.of(context)!.homeDaysLabel}',
-                label: AppLocalizations.of(context)!.profileLastCycleLength,
+                value: _lastCycleValue(l10n),
+                label: l10n.profileLastCycleLength,
               ),
             ),
           ],
@@ -765,14 +903,65 @@ void _showAddEditContactDialog(
     context.watch<ThemeProvider>();
     final profile = context.watch<ProfileProvider>().profile;
     if (profile.isNotEmpty) {
-      _userName = profile['name'] as String? ?? 'Aarya';
-      _userAge = profile['age'] as int? ?? 28;
-      _cycleLength = profile['cycle_length'] as int? ?? 28;
+      _userName = profile['name'] as String? ?? '';
+      _userAge = (profile['age'] as num?)?.toInt();
+      _cycleLength = (profile['cycle_length'] as num?)?.toInt();
     }
+    final l10n = AppLocalizations.of(context)!;
     return Scaffold(
       body: ListView(
         padding: const EdgeInsets.all(20).copyWith(bottom: 100, top: 24),
         children: [
+          if (_dashboardError.isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 16),
+              child: GlassCard(
+                child: Row(
+                  children: [
+                    Icon(Icons.error_outline, color: RhythmaColors.rose, size: 20),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Text(
+                        l10n.insightsLoadError(_dashboardError),
+                        style: TextStyle(
+                          color: RhythmaColors.mutedFg,
+                          fontSize: 12,
+                        ),
+                      ),
+                    ),
+                    TextButton(
+                      onPressed: _loadDashboard,
+                      child: Text(l10n.homeRetry),
+                    ),
+                  ],
+                ),
+              ),
+            )
+          else if (!_dashboardLoading && !_hasDashboardData)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 16),
+              child: GlassCard(
+                child: Row(
+                  children: [
+                    Icon(
+                      Icons.hourglass_top_rounded,
+                      color: RhythmaColors.primary,
+                      size: 20,
+                    ),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Text(
+                        l10n.insightsNotEnoughData,
+                        style: TextStyle(
+                          color: RhythmaColors.mutedFg,
+                          fontSize: 12,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
           FadeTransition(
             opacity: _headerFade,
             child: SlideTransition(
