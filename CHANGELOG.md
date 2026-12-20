@@ -6,6 +6,10 @@ This project follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+### Fixed
+
+- `/privacy/summary` now computes `totalRecords` from the category `recordCount` values it returns, so the header total agrees with the rows beneath it — including multi-message assistant conversations (#559).
+
 ## [2026-08-13]
 
 ### Added
