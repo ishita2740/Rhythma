@@ -1,4 +1,72 @@
 {
+  "meta": {
+    "appName": "تال",
+    "home": {
+      "title": "تال",
+      "description": "آپ کا سائیکل ایک نظر میں — آپ آج کہاں ہیں، کیا آ رہا ہے، اور آپ کے اپنے لاگز کیا دکھاتے ہیں۔"
+    },
+    "cycle": {
+      "title": "سائیکل",
+      "description": "آج کے دور، بہاؤ، مزاج اور علامات کو لاگ ان کریں، اور اپنے سائیکل کیلنڈر کو براؤز کریں۔"
+    },
+    "assistant": {
+      "title": "اسسٹنٹ",
+      "description": "ادوار، علامات اور تولیدی صحت کے بارے میں پوچھیں، اور طبی حوالہ جات کی بنیاد پر جوابات حاصل کریں۔"
+    },
+    "insights": {
+      "title": "بصیرت",
+      "description": "آپ کے لاگ کردہ سائیکل دراصل کیا دکھاتے ہیں — اوسط لمبائی، مستقل مزاجی، اور پیٹرن قابل توجہ ہیں۔"
+    },
+    "profile": {
+      "title": "پروفائل",
+      "description": "آپ کے سائیکل کی تفصیلات اور ذاتی معلومات۔"
+    },
+    "settings": {
+      "title": "ترتیبات",
+      "description": "زبان، اطلاعات اور اکاؤنٹ کی ترجیحات۔"
+    },
+    "sharing": {
+      "title": "شیئرنگ",
+      "description": "منتخب کریں کہ کون سے صحت کی دیکھ بھال فراہم کرنے والے آپ کا ڈیٹا دیکھ سکتے ہیں، اور دیکھیں کہ اسے کس نے دیکھا ہے۔"
+    },
+    "sms": {
+      "title": "ایس ایم ایس کے خلاصے",
+      "description": "اپنے سائیکل کا خلاصہ ٹیکسٹ میسج کے ذریعے حاصل کریں، جب آپ آف لائن ہوں۔"
+    },
+    "login": {
+      "title": "سائن ان کریں۔",
+      "description": "Rhythma میں سائن ان کریں۔"
+    },
+    "register": {
+      "title": "اکاؤنٹ بنائیں",
+      "description": "اپنا Rhythma اکاؤنٹ بنائیں۔"
+    },
+    "notFound": {
+      "title": "صفحہ نہیں ملا",
+      "description": "یہ صفحہ موجود نہیں ہے۔"
+    },
+    "providerDashboard": {
+      "title": "مریض کا ڈیش بورڈ",
+      "description": "وہ مریض جنہوں نے اپنا ڈیٹا آپ کے ساتھ شیئر کیا ہے۔"
+    },
+    "providerPatient": {
+      "title": "مریض",
+      "description": "سائیکل کا ڈیٹا جو اس مریض نے آپ کے ساتھ شیئر کیا ہے۔"
+    },
+    "providerLogin": {
+      "title": "فراہم کنندہ سائن ان کریں۔",
+      "description": "Rhythma فراہم کرنے والے ڈیش بورڈ میں سائن ان کریں۔"
+    },
+    "providerRegister": {
+      "title": "فراہم کنندہ کی رجسٹریشن",
+      "description": "Rhythma پر صحت کی دیکھ بھال فراہم کرنے والے کے طور پر رجسٹر ہوں۔"
+    }
+  },
+  "a11y": {
+    "skipToContent": "مواد پر جائیں۔",
+    "scrollToTop": "اوپر تک سکرول کریں۔",
+    "navigatedTo": "{{page}} صفحہ"
+  },
   "auth": {
     "loginTitle": "Rhythma میں لاگ ان کریں",
     "registerTitle": "اپنا اکاؤنٹ بنائیں",
@@ -55,6 +123,9 @@
     "nextPeriod": "اگلا ماہواری",
     "days": "دن",
     "fertileWindow": "زرخیز وقت + اعلی توانائی",
+    "fertileWindowDisclaimer": "یہ آپ کے لاگ ان ڈیٹا کی بنیاد پر ایک تخمینہ ہے، نہ کہ طبی یا مانع حمل مشورہ۔",
+    "avgCycle": "اوسط سائیکل",
+    "bleeding": "خون بہہ رہا ہے۔",
     "sleep": "نیند",
     "assistantTitle": "AI اسسٹنٹ",
     "assistantSubtitle": "آپ کا نجی صحت کا ساتھی",
@@ -68,10 +139,7 @@
     "insightTitle": "آپ کا سائیکل ایک نظر میں",
     "failedToLoad": "لوڈ کرنے میں ناکام",
     "logged": "{{label}} لاگ ہو گیا",
-    "savedOffline": "سرور تک رسائی حاصل نہیں کی جا سکی۔ براہ کرم دوبارہ کوشش کریں۔",
-    "fertileWindowDisclaimer": "This is an estimate based on your logged data, not medical or contraceptive advice.",
-    "avgCycle": "Avg Cycle",
-    "bleeding": "Bleeding"
+    "savedOffline": "سرور تک رسائی حاصل نہیں کی جا سکی۔ براہ کرم دوبارہ کوشش کریں۔"
   },
   "quickLog": {
     "none": "کچھ نہیں",
@@ -115,8 +183,38 @@
     "nausea": "متلی",
     "acne": "مہاسے",
     "backPain": "کمر درد",
-    "loadFailed": "Couldn't load your logs for this month.",
-    "retry": "Try again"
+    "loadFailed": "اس مہینے کے لیے آپ کے لاگز کو لوڈ نہیں کیا جا سکا۔",
+    "retry": "دوبارہ کوشش کریں۔"
+  },
+  "prediction": {
+    "outlookLabel": "سائیکل آؤٹ لک",
+    "cycleDay": "سائیکل کا دن",
+    "estimatedLength": "تخمینہ لمبائی",
+    "overdueLabel": "مدت دیر سے ہے۔",
+    "daysLate": "{{count}} دن دیر سے",
+    "dueToday": "آج متوقع",
+    "range": "{{from}} اور {{to}} کے درمیان",
+    "ovulation": "بیضہ کا تخمینہ تقریباً {{date}}",
+    "fertileWindow": "زرخیز کھڑکی {{from}} – {{to}} (تخمینہ، مانع حمل نہیں)",
+    "upcoming": "بھی متوقع ہے۔",
+    "phase": {
+      "period": "مدت",
+      "follicular": "کوپک",
+      "ovulation": "بیضہ",
+      "luteal": "لوٹیل",
+      "late": "لمبا دوڑنا",
+      "unknown": "کافی ڈیٹا نہیں ہے۔"
+    },
+    "confidence": {
+      "high": "اعلیٰ اعتماد",
+      "medium": "درمیانے درجے کا اعتماد",
+      "low": "کم اعتماد"
+    },
+    "source": {
+      "logged_history": "آپ کے لاگ ان سائیکلوں کی بنیاد پر",
+      "declared_cycle_length": "آپ کے درج کردہ سائیکل کی لمبائی کی بنیاد پر",
+      "population_default": "ایک عام 28 دن کے چکر کی بنیاد پر — اسے اپنا بنانے کے لیے ایک مدت لاگ ان کریں۔"
+    }
   },
   "assistant": {
     "title": "AI اسسٹنٹ",
@@ -131,43 +229,45 @@
     "suggest5": "میں اپنے اوولیشن کو کیسے ٹریک کروں؟",
     "errorPrefix": "خرابی",
     "disclaimer": "براہ کرم طبی مشورے کے لیے ہیلتھ کیئر پروفیشنل سے رجوع کریں۔",
-    "rateLimited": "آپ بہت تیزی سے پیغامات بھیج رہے ہیں۔ براہ کرم تھوڑا انتظار کریں۔"
+    "rateLimited": "آپ بہت تیزی سے پیغامات بھیج رہے ہیں۔ براہ کرم تھوڑا انتظار کریں۔",
+    "storedOnDevice": "یہ گفتگو اس ڈیوائس پر رکھی جاتی ہے اور جب آپ لاگ آؤٹ کرتے ہیں تو اسے صاف کر دیا جاتا ہے۔",
+    "clearConversation": "بات چیت صاف کریں۔"
   },
   "insights": {
     "title": "بصیرت",
     "subtitle": "آپ کی صحت ایک نظر میں",
     "notEnoughData": "اپنی ذاتی بصیرت کو غیر مقفل کرنے کے لیے کچھ سائیکلز کو لاگ کریں۔",
-    "loadError": "آپ کی بصیرت لوڈ نہیں کی جا سکی۔",
-    "cycleStatsLabel": "Cycle stats",
-    "avgCycleLength": "Avg cycle length",
-    "cyclesAnalyzed": "Cycles analyzed",
-    "consistencyLabel": "Cycle consistency",
+    "cycleStatsLabel": "سائیکل کے اعدادوشمار",
+    "avgCycleLength": "سائیکل کی اوسط لمبائی",
+    "cyclesAnalyzed": "سائیکلوں کا تجزیہ کیا گیا۔",
+    "consistencyLabel": "سائیکل کی مستقل مزاجی",
     "consistency": {
       "unknown": {
-        "pill": "Not enough data",
-        "description": "Log a couple more cycles to see how consistent your cycle length has been."
+        "pill": "کافی ڈیٹا نہیں ہے۔",
+        "description": "یہ دیکھنے کے لیے کہ آپ کے سائیکل کی لمبائی کتنی مطابقت رکھتی ہے، چند مزید سائیکلوں پر لاگ ان کریں۔"
       },
       "consistent": {
-        "pill": "Consistent",
-        "description": "Your cycle length has stayed within a few days across your recent cycles."
+        "pill": "مستقل",
+        "description": "آپ کی سائیکل کی لمبائی آپ کے حالیہ چکروں میں چند دنوں کے اندر رہ گئی ہے۔"
       },
       "slightly_variable": {
-        "pill": "Slightly variable",
-        "description": "Your cycle length has varied a bit across your recent cycles."
+        "pill": "قدرے متغیر",
+        "description": "آپ کے سائیکل کی لمبائی آپ کے حالیہ چکروں میں تھوڑا سا مختلف ہے۔"
       },
       "variable": {
-        "pill": "Variable",
-        "description": "Your cycle length has varied noticeably across your recent cycles."
+        "pill": "متغیر",
+        "description": "آپ کے سائیکل کی لمبائی آپ کے حالیہ چکروں میں نمایاں طور پر مختلف ہوئی ہے۔"
       }
     },
-    "observationsLabel": "What your logs show",
-    "noObservations": "Nothing stands out in your recent logs — everything looks consistent with your own patterns.",
+    "observationsLabel": "آپ کے لاگز کیا دکھاتے ہیں۔",
+    "noObservations": "آپ کے حالیہ نوشتہ جات میں کچھ بھی نمایاں نہیں ہے — ہر چیز آپ کے اپنے پیٹرن کے مطابق نظر آتی ہے۔",
     "severity": {
-      "info": "Info",
-      "attention": "Worth noting",
-      "seek_care": "Consider medical advice"
+      "info": "معلومات",
+      "attention": "قابل غور",
+      "seek_care": "طبی مشورے پر غور کریں۔"
     },
-    "disclaimer": "These insights are based on the information you log and are intended for personal tracking only. They are not a medical diagnosis and should not replace advice from a qualified healthcare professional."
+    "disclaimer": "یہ بصیرتیں آپ کی لاگ ان معلومات پر مبنی ہیں اور ان کا مقصد صرف ذاتی ٹریکنگ کے لیے ہے۔ وہ طبی تشخیص نہیں ہیں اور انہیں صحت کی دیکھ بھال کرنے والے کسی پیشہ ور کے مشورے کی جگہ نہیں لینا چاہیے۔",
+    "loadError": "آپ کی بصیرت لوڈ نہیں کی جا سکی۔"
   },
   "profile": {
     "title": "پروفائل",
@@ -178,6 +278,7 @@
     "ovulation": "اوولیشن کا مرحلہ",
     "luteal": "لیوٹیل کا مرحلہ",
     "avgCycleLength": "اوسط سائیکل کی لمبائی",
+    "avgBleeding": "اوسط خون بہنا",
     "cycleVariability": "سائیکل کی تبدیلی",
     "lastCycleLength": "آخری سائیکل کی لمبائی",
     "editInfo": "معلومات میں ترمیم کریں",
@@ -190,8 +291,31 @@
     "nameRequired": "نام درکار ہے",
     "ageInvalid": "عمر 10 سے 120 کے درمیان ہونی چاہیے",
     "cycleInvalid": "سائیکل کی لمبائی 15 سے 45 کے درمیان ہونی چاہیے",
-    "avgBleeding": "Avg bleeding",
-    "days": "days"
+    "days": "دن"
+  },
+  "privacy": {
+    "title": "آپ کا ڈیٹا",
+    "subtitle": "Rhythma آپ کے اکاؤنٹ کے بارے میں سب کچھ اسٹور کرتا ہے، اور آپ اس کے ساتھ کیا کر سکتے ہیں۔",
+    "loadError": "آپ کے اکاؤنٹ کے لیے جو ذخیرہ کیا گیا ہے اسے لوڈ نہیں کیا جا سکا۔ براہ کرم دوبارہ کوشش کریں۔",
+    "storedLabel": "جو ذخیرہ کیا جاتا ہے۔",
+    "storedTotal": "{{count}} کل ریکارڈ۔",
+    "dateRange": "{{from}} سے {{to}} تک",
+    "fields": "فیلڈز",
+    "exportLabel": "اپنا ڈیٹا ڈاؤن لوڈ کریں۔",
+    "exportBody": "سرور پر موجود ہر چیز کی مکمل کاپی۔ JSON فائل مکمل بنڈل ہے۔ CSV آپ کے سائیکل لاگز کو ایک فارم اسپریڈشیٹ میں رکھتا ہے اور دوسرے ٹریکرز پڑھ سکتے ہیں۔",
+    "exportJson": "JSON ڈاؤن لوڈ کریں۔",
+    "exportCsv": "CSV ڈاؤن لوڈ کریں۔",
+    "exportReady": "{{filename}} کے بطور محفوظ کیا گیا",
+    "exportError": "ڈاؤن لوڈ تیار نہیں ہو سکا۔ براہ کرم دوبارہ کوشش کریں۔",
+    "deleteLabel": "اپنا اکاؤنٹ حذف کریں۔",
+    "deleteBody": "یہ مستقل طور پر آپ کے سائیکل لاگ، پروفائل اور معاون گفتگو کو ہٹا دیتا ہے۔ اسے کالعدم نہیں کیا جا سکتا۔",
+    "deleteStart": "میرا اکاؤنٹ حذف کر دیں۔",
+    "deleteConfirm": "سب کچھ حذف کریں۔",
+    "deleteError": "آپ کا اکاؤنٹ حذف نہیں ہوا تھا۔ کچھ بھی نہیں ہٹایا گیا ہے — براہ کرم دوبارہ کوشش کریں۔",
+    "willDelete": "{{count}} × {{label}}",
+    "exportFirst": "اگر آپ کاپی رکھنا چاہتے ہیں تو پہلے اپنا ڈیٹا ڈاؤن لوڈ کریں — یہ آپ کے لیے آخری موقع ہے۔",
+    "typeToConfirm": "تصدیق کے لیے {{word}} ٹائپ کریں۔",
+    "backToSettings": "ترتیبات پر واپس جائیں۔"
   },
   "settings": {
     "title": "ترتیبات",
@@ -210,7 +334,9 @@
     "telugu": "تیلگو",
     "marathi": "مراٹھی",
     "kannada": "کنڑ",
-    "malayalam": "ملیالم"
+    "malayalam": "ملیالم",
+    "dataPrivacy": "آپ کا ڈیٹا",
+    "dataPrivacySubtitle": "دیکھیں کہ کیا ذخیرہ کیا گیا ہے، اسے ڈاؤن لوڈ کریں، یا اپنا اکاؤنٹ حذف کریں۔"
   },
   "sms": {
     "title": "SMS کے خلاصے",
@@ -260,6 +386,7 @@
     "cvi": "CVI",
     "cyclesLogged": "{{count}} سائیکلز",
     "viewPatient": "مریض دیکھیں",
+    "loadMore": "مزید مریضوں کو لوڈ کریں۔",
     "loadError": "آپ کے مریضوں کو لوڈ نہیں کیا جا سکا۔"
   },
   "providerPatient": {
@@ -301,14 +428,14 @@
     "empty": "آپ نے ابھی تک کسی کے ساتھ اپنا ڈیٹا شیئر نہیں کیا ہے۔",
     "grantedOn": "{{date}} سے شیئر کیا گیا",
     "loadError": "آپ کی شیئرنگ ترتیبات لوڈ نہیں کی جا سکیں۔",
-    "accessLogTitle": "Who has viewed your data",
-    "accessLogSubtitle": "A record of every time a provider opened your records. Rhythma never stores a copy of what they saw.",
-    "accessLogEmpty": "No provider has viewed your data yet.",
-    "viewedFullRecord": "Opened your full record",
-    "viewedSummaryCard": "Saw your summary card",
-    "neverViewed": "Has not viewed your data yet",
-    "viewedSummary": "Viewed {{count}} times · last on {{date}}",
-    "unknownProvider": "A provider who has since closed their account"
+    "accessLogTitle": "آپ کا ڈیٹا کس نے دیکھا ہے۔",
+    "accessLogSubtitle": "جب بھی فراہم کنندہ نے آپ کا ریکارڈ کھولا اس کا ریکارڈ۔ تال کبھی بھی اس کی کاپی محفوظ نہیں کرتا جو انہوں نے دیکھا۔",
+    "accessLogEmpty": "ابھی تک کسی فراہم کنندہ نے آپ کا ڈیٹا نہیں دیکھا ہے۔",
+    "viewedFullRecord": "آپ کا پورا ریکارڈ کھولا۔",
+    "viewedSummaryCard": "آپ کا سمری کارڈ دیکھا",
+    "neverViewed": "ابھی تک آپ کا ڈیٹا نہیں دیکھا",
+    "viewedSummary": "{{count}} بار دیکھا گیا · آخری {{date}} کو",
+    "unknownProvider": "ایک فراہم کنندہ جس نے تب سے اپنا اکاؤنٹ بند کر دیا ہے۔"
   },
   "errors": {
     "boundaryTitle": "اس سکرین پر کچھ غلط ہو گیا",
@@ -318,5 +445,63 @@
     "requestId": "حوالہ",
     "notFoundTitle": "یہ صفحہ موجود نہیں ہے",
     "notFoundBody": "ہو سکتا ہے لنک پرانا ہو گیا ہو، یا ایڈریس میں کوئی غلطی ہو۔"
+  },
+  "observations": {
+    "insufficient_data": {
+      "title": "اپنے پیٹرن دیکھنے کے لیے لاگ ان کرتے رہیں",
+      "body": "آپ نے اب تک {{logged_cycles}} لاگ ان کیا ہے۔ موازنہ کرنے کے لیے {{needed}} سائیکل ہونے کے بعد، یہ صفحہ آپ کے اپنے پیٹرن کی وضاحت کر سکتا ہے۔"
+    },
+    "no_recent_period_logged": {
+      "title": "حال ہی میں کوئی مدت لاگ ان نہیں ہوئی۔",
+      "body": "آپ کی آخری لاگ ان مدت {{days_since_last_start}} دن پہلے شروع ہوئی تھی۔ اگر اس کے بعد سے کوئی مدت ہوئی ہے، تو اسے صرف لاگنگ کی ضرورت پڑ سکتی ہے۔ اگر نہیں، تو براہ کرم صحت کی دیکھ بھال کے کسی مستند پیشہ ور سے بات کرنے پر غور کریں۔"
+    },
+    "prolonged_bleeding": {
+      "title": "معمول سے زیادہ طویل دورانیہ",
+      "body": "آپ نے {{start_date}} شروع ہونے والے خون بہنے کے {{bleeding_days}} دن لاگ ان کیے ہیں۔ براہ کرم کسی قابل صحت نگہداشت پیشہ ور سے بات کرنے پر غور کریں۔"
+    },
+    "repeated_heavy_flow": {
+      "title": "بھاری بہاؤ حال ہی میں ایک سے زیادہ بار لاگ ان ہوا۔",
+      "body": "آپ نے اپنے آخری {{window}} لاگ شدہ سائیکلوں کے {{heavy_cycles}} میں اپنے بہاؤ کو بھاری قرار دیا۔ اگر یہ آپ کے لیے معمول سے مختلف محسوس ہوتا ہے، تو صحت کی دیکھ بھال کرنے والے پیشہ ور سے اس کا ذکر کرنا ضروری ہے۔"
+    },
+    "short_cycle_observed": {
+      "title": "زیادہ سے زیادہ سے چھوٹا سائیکل",
+      "body": "آپ کے حالیہ چکروں میں سے ایک {{shortest_cycle_days}} دن کا تھا، جو زیادہ تر سائیکلوں میں چلنے والے {{threshold_days}} دنوں سے چھوٹا تھا۔ اگر یہ آپ کے لیے نیا ہے، تو اپنے اگلے چیک اپ میں اس کا ذکر کرنے پر غور کریں۔"
+    },
+    "long_cycle_observed": {
+      "title": "زیادہ تر سے ایک طویل سائیکل",
+      "body": "آپ کے حالیہ چکروں میں سے ایک {{longest_cycle_days}} دن کا تھا، زیادہ تر سائیکلوں کے اندر رہنے والے {{threshold_days}} دنوں سے زیادہ۔ اگر یہ آپ کے لیے نیا ہے، تو اپنے اگلے چیک اپ میں اس کا ذکر کرنے پر غور کریں۔"
+    },
+    "variable_cycle_lengths": {
+      "title": "آپ کے سائیکل کی لمبائی مختلف ہے۔",
+      "body": "آپ کی سائیکل کی لمبائی آپ کے آخری {{cycles_compared}} چکروں میں {{shortest_cycle_days}} سے {{longest_cycle_days}} دنوں تک ہے۔ اگر یہ آپ کے لیے معمول سے مختلف محسوس ہوتا ہے، یا آپ کو خدشات ہیں، تو صحت کی دیکھ بھال کرنے والے پیشہ ور سے اس پر بات کرنے پر غور کریں۔"
+    },
+    "period_later_than_usual": {
+      "title": "آپ کے معمول کے سائیکل سے بعد میں چل رہا ہے۔",
+      "body": "یہ آپ کے موجودہ سائیکل کا {{current_cycle_day}} دن ہے، اور آپ کی حالیہ اوسط {{average_cycle_days}} دن ہے۔ سائیکلیں روزمرہ کی بہت سی وجوہات کی بناء پر مختلف ہوتی ہیں۔"
+    },
+    "symptom_increase": {
+      "title": "مزید علامات نے اس سائیکل کو لاگ ان کیا۔",
+      "body": "آپ نے اپنے پچھلے {{cycles_compared}} سائیکلوں میں اوسط {{previous_average}} کے مقابلے، اس سائیکل میں {{latest_symptom_count}} علامات لاگ ان کیے ہیں۔"
+    },
+    "sustained_high_stress": {
+      "title": "حال ہی میں تناؤ بہت زیادہ ہے۔",
+      "body": "آپ کے لاگ ان تناؤ کا اوسط آپ کی آخری {{entries}} اندراجات میں {{scale_max}} میں سے {{average_stress}} ہے۔"
+    },
+    "short_sleep_trend": {
+      "title": "نیند مختصر طرف رہی ہے۔",
+      "body": "آپ نے اپنی آخری {{entries}} اندراجات میں اوسطاً {{average_sleep_hours}} گھنٹے کی نیند کو لاگ ان کیا ہے۔"
+    },
+    "severe_pain_pattern": {
+      "title": "درد کی علامات بار بار ظاہر ہوتی ہیں۔",
+      "body": "آپ نے اپنے آخری {{window}} سائیکلوں کے {{pain_cycles}} میں درد سے متعلق علامات کو لاگو کیا ہے۔ اگر آپ شدید یا مستقل درد کا سامنا کر رہے ہیں، تو براہ کرم ایک مستند صحت کی دیکھ بھال کرنے والے پیشہ ور سے مشورہ کریں۔"
+    },
+    "repeated_heavy_flow_concern": {
+      "title": "بھاری خون بہنے کے لیے طبی امداد کی ضرورت پڑ سکتی ہے۔",
+      "body": "آپ نے اپنے آخری {{window}} لاگ شدہ سائیکلوں کے {{heavy_cycles}} میں اپنے بہاؤ کو بھاری قرار دیا۔ بہت زیادہ یا طویل خون بہنا بعض اوقات ایک علامت ہو سکتا ہے جس کی جانچ کی ضرورت ہوتی ہے۔ برائے مہربانی کسی مستند ہیلتھ کیئر پروفیشنل سے رجوع کریں۔"
+    },
+    "frequent_bleeding_pattern": {
+      "title": "سائیکلیں حال ہی میں معمول سے کم رہی ہیں۔",
+      "body": "آپ کے آخری {{consecutive_short_cycles}} سائیکل {{threshold_days}} دنوں سے کم رہے ہیں۔ متواتر یا قریب سے وقفہ وقفہ وقفہ وقفہ وقفہ سے بعض اوقات طبی امداد کی ضرورت پڑسکتی ہے۔ برائے مہربانی کسی مستند ہیلتھ کیئر پروفیشنل سے رجوع کریں۔"
+    }
   }
 }

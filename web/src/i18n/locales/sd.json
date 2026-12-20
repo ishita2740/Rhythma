@@ -1,4 +1,72 @@
 {
+  "meta": {
+    "appName": "تال",
+    "home": {
+      "title": "تال",
+      "description": "توهان جو چڪر هڪ نظر ۾ — توهان اڄ ڪٿي آهيو، ڇا اچي رهيو آهي، ۽ توهان جا پنهنجا لاگ ڏيکارين ٿا."
+    },
+    "cycle": {
+      "title": "سائيڪل",
+      "description": "اڄ جي دور، وهڪري، موڊ ۽ علامات کي لاگ ان ڪريو، ۽ پنھنجي سائيڪل ڪئلينڊر کي براؤز ڪريو."
+    },
+    "assistant": {
+      "title": "مددگار",
+      "description": "دورن، علامات ۽ پيدائش واري صحت بابت پڇو، ۽ جواب حاصل ڪريو طبي حوالن جي بنياد تي."
+    },
+    "insights": {
+      "title": "بصيرت",
+      "description": "ڇا توهان جا لاگ ان ٿيل چڪر اصل ۾ ڏيکاريندا آهن - اوسط ڊگھائي، مستقل مزاجي، ۽ نمونن قابل غور."
+    },
+    "profile": {
+      "title": "پروفائل",
+      "description": "توهان جي سائيڪل جا تفصيل ۽ ذاتي معلومات."
+    },
+    "settings": {
+      "title": "سيٽنگون",
+      "description": "ٻولي، نوٽيفڪيشن ۽ اڪائونٽ ترجيحات."
+    },
+    "sharing": {
+      "title": "شيئرنگ",
+      "description": "چونڊيو ته ڪهڙا صحت جي سار سنڀار فراهم ڪندڙ توهان جي ڊيٽا کي ڏسي سگهن ٿا، ۽ ڏسو ته ڪير ان کي ڏٺو آهي."
+    },
+    "sms": {
+      "title": "ايس ايم ايس خلاصو",
+      "description": "حاصل ڪريو پنھنجي سائيڪل جو خلاصو ٽيڪسٽ پيغام ذريعي، جڏھن توھان آف لائن آھيو."
+    },
+    "login": {
+      "title": "سائن ان ڪريو",
+      "description": "Rhythma ۾ سائن ان ڪريو."
+    },
+    "register": {
+      "title": "اڪائونٽ ٺاهيو",
+      "description": "پنهنجو Rhythma اڪائونٽ ٺاهيو."
+    },
+    "notFound": {
+      "title": "صفحو نه مليو",
+      "description": "هي صفحو موجود نه آهي."
+    },
+    "providerDashboard": {
+      "title": "مريض ڊيش بورڊ",
+      "description": "مريض جن پنهنجو ڊيٽا توهان سان شيئر ڪيو آهي."
+    },
+    "providerPatient": {
+      "title": "مريض",
+      "description": "سائيڪل جي ڊيٽا جيڪا هن مريض توهان سان شيئر ڪئي آهي."
+    },
+    "providerLogin": {
+      "title": "مهيا ڪندڙ سائن ان",
+      "description": "Rhythma فراهم ڪندڙ ڊيش بورڊ ۾ سائن ان ڪريو."
+    },
+    "providerRegister": {
+      "title": "مهيا ڪندڙ رجسٽريشن",
+      "description": "Rhythma تي صحت جي سار سنڀار فراهم ڪندڙ طور رجسٽر ٿيو."
+    }
+  },
+  "a11y": {
+    "skipToContent": "مواد ڏانهن وڃو",
+    "scrollToTop": "مٿي ڏانهن ڇڪيو",
+    "navigatedTo": "{{page}} صفحو"
+  },
   "auth": {
     "loginTitle": "Rhythma ۾ لاگ ان ٿيو",
     "registerTitle": "پنهنجو اڪائونٽ ٺاهيو",
@@ -55,6 +123,9 @@
     "nextPeriod": "اڳيون پيريڊ",
     "days": "ڏينهن",
     "fertileWindow": "فرٽائل ونڊو + هاءِ انرجي",
+    "fertileWindowDisclaimer": "هي هڪ تخمينو آهي توهان جي لاگ ان ٿيل ڊيٽا جي بنياد تي، نه طبي يا حملن جي مشوري تي.",
+    "avgCycle": "سراسري سائيڪل",
+    "bleeding": "رت وهڻ",
     "sleep": "ننڊ",
     "assistantTitle": "AI اسسٽنٽ",
     "assistantSubtitle": "توهان جو ذاتي صحت جو ساٿي",
@@ -68,10 +139,7 @@
     "insightTitle": "هڪ نظر ۾ توهان جي سائيڪل",
     "failedToLoad": "لوڊ ڪرڻ ۾ ناڪام",
     "logged": "{{label}} لاگ ڪيو ويو",
-    "savedOffline": "سرور سان ڳنڍڻ ۾ ناڪام. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
-    "fertileWindowDisclaimer": "This is an estimate based on your logged data, not medical or contraceptive advice.",
-    "avgCycle": "Avg Cycle",
-    "bleeding": "Bleeding"
+    "savedOffline": "سرور سان ڳنڍڻ ۾ ناڪام. مهرباني ڪري ٻيهر ڪوشش ڪريو."
   },
   "quickLog": {
     "none": "ڪجهه به نه",
@@ -115,8 +183,38 @@
     "nausea": "دل خراب ٿيڻ",
     "acne": "داڻا",
     "backPain": "چيلهه جو سور",
-    "loadFailed": "Couldn't load your logs for this month.",
-    "retry": "Try again"
+    "loadFailed": "هن مهيني لاءِ توهان جا لاگ لوڊ نه ٿي سگهيا.",
+    "retry": "ٻيهر ڪوشش ڪريو"
+  },
+  "prediction": {
+    "outlookLabel": "سائيڪل جو نظارو",
+    "cycleDay": "سائيڪل جو ڏينهن",
+    "estimatedLength": "ايسٽ. ڊگھائي",
+    "overdueLabel": "مدت دير آهي",
+    "daysLate": "{{count}} ڏينهن دير سان",
+    "dueToday": "اڄ متوقع",
+    "range": "{{from}} ۽ {{to}} جي وچ ۾",
+    "ovulation": "Ovulation جو اندازو لڳ ڀڳ {{date}}",
+    "fertileWindow": "زرخيز ونڊو {{from}} – {{to}} (اندازو، حمل کان روڪڻ وارو نه)",
+    "upcoming": "پڻ توقع ڪئي وئي",
+    "phase": {
+      "period": "عرصو",
+      "follicular": "ڦوڪندڙ",
+      "ovulation": "اووليشن",
+      "luteal": "لوٽيل",
+      "late": "ڊگهو هلڻ",
+      "unknown": "ڪافي ڊيٽا نه آهي"
+    },
+    "confidence": {
+      "high": "اعلي اعتماد",
+      "medium": "وچولي اعتماد",
+      "low": "گھٽ اعتماد"
+    },
+    "source": {
+      "logged_history": "توهان جي لاگ ان ٿيل سائيڪلن جي بنياد تي",
+      "declared_cycle_length": "توهان جي داخل ڪيل چڪر جي ڊيگهه جي بنياد تي",
+      "population_default": "ھڪڙي عام 28-ڏينھن جي چڪر جي بنياد تي - لاگ ان ڪريو مدت ھن کي پنھنجو ڪرڻ لاءِ"
+    }
   },
   "assistant": {
     "title": "AI اسسٽنٽ",
@@ -131,43 +229,45 @@
     "suggest5": "مان پنهنجي اوويوليشن ڪيئن ٽريڪ ڪريان؟",
     "errorPrefix": "نقص",
     "disclaimer": "مهرباني ڪري طبي مشوري لاءِ هيلٿ ڪيئر پروفيشنل سان رابطو ڪريو.",
-    "rateLimited": "توهان تمام تيزي سان ميسيج موڪلي رهيا آهيو. مهرباني ڪري ٿورو انتظار ڪريو."
+    "rateLimited": "توهان تمام تيزي سان ميسيج موڪلي رهيا آهيو. مهرباني ڪري ٿورو انتظار ڪريو.",
+    "storedOnDevice": "هي گفتگو هن ڊوائيس تي رکيل آهي ۽ صاف ٿي ويندي آهي جڏهن توهان لاگ آئوٽ ڪندا آهيو.",
+    "clearConversation": "صاف گفتگو"
   },
   "insights": {
     "title": "ان سائٽس",
     "subtitle": "توهان جي صحت هڪ نظر ۾",
     "notEnoughData": "ذاتي ان سائٽس انلاڪ ڪرڻ لاءِ ڪجهه سائيڪل لاگ ڪريو.",
-    "loadError": "توهان جا ان سائٽس لوڊ ڪرڻ ۾ ناڪام.",
-    "cycleStatsLabel": "Cycle stats",
-    "avgCycleLength": "Avg cycle length",
-    "cyclesAnalyzed": "Cycles analyzed",
-    "consistencyLabel": "Cycle consistency",
+    "cycleStatsLabel": "سائيڪل جا انگ اکر",
+    "avgCycleLength": "سراسري چڪر جي ڊيگهه",
+    "cyclesAnalyzed": "سائيڪلن جو تجزيو ڪيو",
+    "consistencyLabel": "سائيڪل جي تسلسل",
     "consistency": {
       "unknown": {
-        "pill": "Not enough data",
-        "description": "Log a couple more cycles to see how consistent your cycle length has been."
+        "pill": "ڪافي ڊيٽا نه آهي",
+        "description": "هڪ ٻه وڌيڪ چڪر لاگ ان ڪريو ڏسڻ لاءِ ته توهان جي چڪر جي ڊيگهه ڪيتري رهي آهي."
       },
       "consistent": {
-        "pill": "Consistent",
-        "description": "Your cycle length has stayed within a few days across your recent cycles."
+        "pill": "مسلسل",
+        "description": "توهان جي چڪر جي ڊيگهه توهان جي تازي چڪر ۾ ڪجهه ڏينهن اندر رهي ٿي."
       },
       "slightly_variable": {
-        "pill": "Slightly variable",
-        "description": "Your cycle length has varied a bit across your recent cycles."
+        "pill": "ٿورڙو متغير",
+        "description": "توهان جي چڪر جي ڊيگهه توهان جي تازي چڪر ۾ ٿورو مختلف آهي."
       },
       "variable": {
-        "pill": "Variable",
-        "description": "Your cycle length has varied noticeably across your recent cycles."
+        "pill": "متغير",
+        "description": "توهان جي چڪر جي ڊيگهه توهان جي تازي چڪر ۾ خاص طور تي مختلف آهي."
       }
     },
-    "observationsLabel": "What your logs show",
-    "noObservations": "Nothing stands out in your recent logs — everything looks consistent with your own patterns.",
+    "observationsLabel": "ڇا توهان جا لاگ ڏيکاريندا آهن",
+    "noObservations": "توهان جي تازي لاگن ۾ ڪجھ به نه بيٺو آهي - هر شي توهان جي پنهنجي نمونن سان مطابقت رکي ٿي.",
     "severity": {
-      "info": "Info",
-      "attention": "Worth noting",
-      "seek_care": "Consider medical advice"
+      "info": "ڄاڻ",
+      "attention": "نوٽ ڪرڻ جي قابل",
+      "seek_care": "طبي مشوري تي غور ڪريو"
     },
-    "disclaimer": "These insights are based on the information you log and are intended for personal tracking only. They are not a medical diagnosis and should not replace advice from a qualified healthcare professional."
+    "disclaimer": "اهي بصيرتون توهان جي لاگ ان معلومات تي ٻڌل آهن ۽ صرف ذاتي ٽريڪنگ لاءِ آهن. اهي طبي تشخيص نه آهن ۽ هڪ قابل صحت جي سار سنڀار جي پيشه ورانه مشوري کي تبديل نه ڪرڻ گهرجي.",
+    "loadError": "توهان جا ان سائٽس لوڊ ڪرڻ ۾ ناڪام."
   },
   "profile": {
     "title": "پروفائيل",
@@ -178,6 +278,7 @@
     "ovulation": "اوويوليشن مرحلو",
     "luteal": "ليويٽيل مرحلو",
     "avgCycleLength": "اوسط سائيڪل جي ڊيگهه",
+    "avgBleeding": "سراسري خونريزي",
     "cycleVariability": "سائيڪل جي تبديلي",
     "lastCycleLength": "آخري سائيڪل جي ڊيگهه",
     "editInfo": "معلومات ايڊٽ ڪريو",
@@ -190,8 +291,31 @@
     "nameRequired": "نالو ضروري آهي",
     "ageInvalid": "عمر 10 کان 120 جي وچ ۾ هجڻ گهرجي",
     "cycleInvalid": "سائيڪل جي ڊيگهه 15 کان 45 جي وچ ۾ هجڻ گهرجي",
-    "avgBleeding": "Avg bleeding",
-    "days": "days"
+    "days": "ڏينهن"
+  },
+  "privacy": {
+    "title": "توهان جي ڊيٽا",
+    "subtitle": "Rhythma توهان جي اڪائونٽ جي باري ۾ سڀڪنھن شيء کي اسٽور, ۽ توهان ان سان ڇا ڪري سگهو ٿا.",
+    "loadError": "لوڊ نه ٿي سگهيو جيڪو توهان جي اڪائونٽ لاءِ ذخيرو ٿيل آهي. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
+    "storedLabel": "جيڪو ذخيرو ٿيل آهي",
+    "storedTotal": "ڪل {{count}} رڪارڊ.",
+    "dateRange": "{{from}} کان {{to}}",
+    "fields": "ميدان",
+    "exportLabel": "پنهنجي ڊيٽا کي ڊائون لوڊ ڪريو",
+    "exportBody": "سرور تي هر شي جي مڪمل ڪاپي. JSON فائل مڪمل بنڊل آھي؛ CSV توهان جي سائيڪل لاگز کي هڪ فارم اسپريڊ شيٽ ۾ رکي ٿي ۽ ٻيا ٽريڪٽر پڙهي سگهن ٿا.",
+    "exportJson": "ڊائون لوڊ ڪريو JSON",
+    "exportCsv": "CSV ڊائون لوڊ ڪريو",
+    "exportReady": "{{filename}} طور محفوظ ڪيو ويو",
+    "exportError": "ڊائون لوڊ تيار نه ٿي سگهيو. مهرباني ڪري ٻيهر ڪوشش ڪريو.",
+    "deleteLabel": "پنهنجو اڪائونٽ ختم ڪريو",
+    "deleteBody": "اهو مستقل طور تي توهان جي سائيڪل لاگز، پروفائل ۽ اسسٽنٽ گفتگو کي هٽائي ٿو. ان کي رد نٿو ڪري سگهجي.",
+    "deleteStart": "منهنجو اڪائونٽ ختم ڪريو",
+    "deleteConfirm": "هر شي کي ختم ڪريو",
+    "deleteError": "توهان جو اڪائونٽ ختم نه ڪيو ويو آهي. ڪجھ به نه هٽايو ويو آهي - مهرباني ڪري ٻيهر ڪوشش ڪريو.",
+    "willDelete": "{{count}} × {{label}}",
+    "exportFirst": "پهرين پنهنجي ڊيٽا کي ڊائون لوڊ ڪريو جيڪڏهن توهان ڪاپي رکڻ چاهيو ٿا - هي توهان جو آخري موقعو آهي.",
+    "typeToConfirm": "ٽائپ ڪريو {{word}} تصديق ڪرڻ لاء",
+    "backToSettings": "سيٽنگون ڏانھن واپس"
   },
   "settings": {
     "title": "سيٽنگون",
@@ -210,7 +334,9 @@
     "telugu": "تيلگو",
     "marathi": "مراٺي",
     "kannada": "ڪنڙ",
-    "malayalam": "مليالم"
+    "malayalam": "مليالم",
+    "dataPrivacy": "توهان جي ڊيٽا",
+    "dataPrivacySubtitle": "ڏسو ڇا ذخيرو ٿيل آهي، ان کي ڊائون لوڊ ڪريو، يا پنهنجو اڪائونٽ حذف ڪريو"
   },
   "sms": {
     "title": "SMS خلاصا",
@@ -260,6 +386,7 @@
     "cvi": "CVI",
     "cyclesLogged": "{{count}} سائيڪل",
     "viewPatient": "مريض ڏسو",
+    "loadMore": "وڌيڪ مريض لوڊ ڪريو",
     "loadError": "توهان جا مريض لوڊ ڪرڻ ۾ ناڪام."
   },
   "providerPatient": {
@@ -301,14 +428,14 @@
     "empty": "توهان اڃا تائين ڪنهن سان به پنهنجو ڊيٽا شيئر ناهي ڪيو.",
     "grantedOn": "{{date}} کان شيئر ٿيل",
     "loadError": "توهان جي شيئرنگ سيٽنگون لوڊ ڪرڻ ۾ ناڪام.",
-    "accessLogTitle": "Who has viewed your data",
-    "accessLogSubtitle": "A record of every time a provider opened your records. Rhythma never stores a copy of what they saw.",
-    "accessLogEmpty": "No provider has viewed your data yet.",
-    "viewedFullRecord": "Opened your full record",
-    "viewedSummaryCard": "Saw your summary card",
-    "neverViewed": "Has not viewed your data yet",
-    "viewedSummary": "Viewed {{count}} times · last on {{date}}",
-    "unknownProvider": "A provider who has since closed their account"
+    "accessLogTitle": "جيڪو توهان جي ڊيٽا کي ڏٺو آهي",
+    "accessLogSubtitle": "هر وقت جو رڪارڊ هڪ فراهم ڪندڙ توهان جي رڪارڊ کي کوليو. تال ڪڏهن به ان جي ڪاپي محفوظ نه ڪندو آهي جيڪو انهن ڏٺو هو.",
+    "accessLogEmpty": "ڪنهن به فراهم ڪندڙ توهان جي ڊيٽا کي اڃا تائين نه ڏٺو آهي.",
+    "viewedFullRecord": "پنهنجو مڪمل رڪارڊ کوليو",
+    "viewedSummaryCard": "توھان جو خلاصو ڪارڊ ڏٺو",
+    "neverViewed": "توهان جي ڊيٽا اڃا تائين نه ڏٺو آهي",
+    "viewedSummary": "ڏٺو ويو {{count}} ڀيرا · آخري تي {{date}}",
+    "unknownProvider": "هڪ فراهم ڪندڙ جنهن کان پوءِ پنهنجو اڪائونٽ بند ڪيو آهي"
   },
   "errors": {
     "boundaryTitle": "هن اسڪرين تي ڪجهه غلط ٿي ويو",
@@ -318,5 +445,63 @@
     "requestId": "حوالو",
     "notFoundTitle": "هي پيج موجود ناهي",
     "notFoundBody": "لنڪ پراڻي ٿي سگهي ٿي، يا پتي ۾ ڪا غلطي ٿي سگهي ٿي."
+  },
+  "observations": {
+    "insufficient_data": {
+      "title": "توهان جي نمونن کي ڏسڻ لاء لاگنگ رکو",
+      "body": "توهان لاگ ان ڪيو آهي {{logged_cycles}} هينئر تائين. هڪ دفعو {{needed}} سائيڪلون آهن مقابلي لاءِ، هي صفحو توهان جي پنهنجي نمونن کي بيان ڪري سگهي ٿو."
+    },
+    "no_recent_period_logged": {
+      "title": "ڪو به مدو تازو ناهي ٿيو",
+      "body": "توھان جو آخري لاگ ان ٿيل عرصو {{days_since_last_start}} ڏينھن اڳ شروع ٿيو. جيڪڏهن هڪ عرصو ان کان پوء ٿي چڪو آهي، اهو شايد صرف لاگنگ جي ضرورت هجي. جيڪڏهن نه، مهرباني ڪري هڪ قابل صحت جي سار سنڀار پروفيسر سان ڳالهائڻ تي غور ڪريو."
+    },
+    "prolonged_bleeding": {
+      "title": "معمول کان وڌيڪ ڊگهو عرصو",
+      "body": "توهان لاگ ان ڪيو {{bleeding_days}} ڏينهن جي خونريزي جي شروعات {{start_date}}. مھرباني ڪري ھڪڙي قابل صحت جي سار سنڀار سان ڳالهائڻ تي غور ڪريو."
+    },
+    "repeated_heavy_flow": {
+      "title": "تازي وهڪري هڪ کان وڌيڪ ڀيرا لاگ ان ٿيو",
+      "body": "توهان پنهنجي آخري {{window}} لاگ ٿيل سائيڪلن جي {{heavy_cycles}} ۾ پنهنجي وهڪري کي ڳري بيان ڪيو. جيڪڏهن اهو محسوس ٿئي ٿو ته توهان جي لاء عام ڇا آهي، اهو قابل ذڪر آهي صحت جي سار سنڀار جي پيشه ورانه کي."
+    },
+    "short_cycle_observed": {
+      "title": "گھڻن کان ننڍو چڪر",
+      "body": "توهان جي تازي سائيڪلن مان هڪ {{shortest_cycle_days}} ڏينهن هئي، جيڪا {{threshold_days}} ڏينهن کان ننڍو آهي، جيڪي اڪثر سائيڪلون هلنديون آهن. جيڪڏھن اھو توھان لاءِ نئون آھي، توھان جي ايندڙ چيڪ اپ تي ان جو ذڪر ڪرڻ تي غور ڪريو."
+    },
+    "long_cycle_observed": {
+      "title": "گھڻن کان وڌيڪ ڊگهو چڪر",
+      "body": "توهان جي تازي سائيڪلن مان هڪ {{longest_cycle_days}} ڏينهن هئي، جيڪا {{threshold_days}} ڏينهن کان گهڻي آهي، اڪثر سائيڪلن اندر رهنديون آهن. جيڪڏھن اھو توھان لاءِ نئون آھي، توھان جي ايندڙ چيڪ اپ تي ان جو ذڪر ڪرڻ تي غور ڪريو."
+    },
+    "variable_cycle_lengths": {
+      "title": "توهان جي چڪر جي ڊيگهه مختلف آهي",
+      "body": "توهان جي چڪر جي ڊيگهه {{shortest_cycle_days}} کان {{longest_cycle_days}} ڏينهن تائين آهي توهان جي آخري {{cycles_compared}} چڪرن ۾. جيڪڏهن اهو محسوس ٿئي ٿو ته جيڪو توهان لاء عام آهي، يا توهان کي خدشو آهي، ان تي غور ڪريو صحت جي سار سنڀار جي پيشه ورانه سان."
+    },
+    "period_later_than_usual": {
+      "title": "توهان جي معمولي چڪر کان دير سان هلڻ",
+      "body": "اهو توهان جي موجوده چڪر جو {{current_cycle_day}} ڏينهن آهي، ۽ توهان جو تازو اوسط {{average_cycle_days}} ڏينهن آهي. گھڻن روزمره جي سببن لاء سائيڪلون مختلف آھن."
+    },
+    "symptom_increase": {
+      "title": "وڌيڪ علامات هن چڪر کي لاگ ان ڪيو",
+      "body": "توهان لاگ ان ڪيو {{latest_symptom_count}} علامتون هن چڪر ۾، توهان جي پوئين {{cycles_compared}} چڪر ۾ اوسط {{previous_average}} جي مقابلي ۾."
+    },
+    "sustained_high_stress": {
+      "title": "تازو ئي دٻاءُ وڌي ويو آهي",
+      "body": "توهان جي لاگ ان ٿيل دٻاءُ توهان جي آخري {{entries}} داخلائن ۾ {{scale_max}} مان {{average_stress}} آهي."
+    },
+    "short_sleep_trend": {
+      "title": "ننڊ ننڍي پاسي ٿي وئي آهي",
+      "body": "توهان لاگ ان ڪيو آهي سراسري {{average_sleep_hours}} ڪلاڪ سمهڻ جي پنهنجي آخري {{entries}} داخلان ۾."
+    },
+    "severe_pain_pattern": {
+      "title": "درد جي علامات بار بار لاگ ان ٿيو",
+      "body": "توھان لاگ ان ڪيو درد سان لاڳاپيل علامات توھان جي آخري {{window}} سائيڪلن جي {{pain_cycles}} ۾. جيڪڏهن توهان سخت يا مسلسل درد جو تجربو ڪري رهيا آهيو، مهرباني ڪري هڪ قابل صحت جي سار سنڀار سان صلاح ڪريو."
+    },
+    "repeated_heavy_flow_concern": {
+      "title": "وڏي خونريزي شايد طبي ڌيان جي ضرورت هجي",
+      "body": "توهان پنهنجي آخري {{window}} لاگ ٿيل سائيڪلن جي {{heavy_cycles}} ۾ پنهنجي وهڪري کي ڳري بيان ڪيو. تمام ڳري يا ڊگھي خونريزي ڪڏهن ڪڏهن هڪ نشاني ٿي سگهي ٿي جيڪا چڪاس جي ضرورت آهي. مھرباني ڪري ھڪڙي قابل صحت جي سار سنڀار سان صلاح ڪريو."
+    },
+    "frequent_bleeding_pattern": {
+      "title": "سائيڪلون تازو ٿي ويون آهن معمول کان ننڍو",
+      "body": "توهان جا آخري {{consecutive_short_cycles}} چڪر {{threshold_days}} ڏينهن کان ننڍا آهن. بار بار يا ويجھي فاصلي واري دورن کي ڪڏهن ڪڏهن طبي ڌيان جي ضرورت پئجي سگھي ٿي. مھرباني ڪري ھڪڙي قابل صحت جي سار سنڀار سان صلاح ڪريو."
+    }
   }
 }

@@ -1,4 +1,72 @@
 {
+  "meta": {
+    "appName": "Rhythma",
+    "home": {
+      "title": "Rhythma",
+      "description": "ᱢᱤᱫ ᱧᱮᱞ ᱛᱮ ᱟᱢᱟᱜ ᱪᱟᱠᱨᱚ — ᱟᱢ ᱛᱮᱦᱮᱧ ᱚᱠᱟᱨᱮ ᱢᱮᱱᱟᱢᱟ, ᱪᱮᱫ ᱦᱤᱡᱩᱜ ᱠᱟᱱᱟ, ᱟᱨ ᱟᱢᱟᱜ ᱱᱤᱡᱮᱨ ᱞᱚᱜᱽ ᱪᱮᱫ ᱩᱫᱩᱜ ᱮᱫᱟᱭ ᱾"
+    },
+    "cycle": {
+      "title": "ᱥᱟᱭᱠᱮᱞ",
+      "description": "ᱛᱮᱦᱮᱧᱟᱜ ᱚᱠᱛᱚ, ᱥᱮᱛᱟᱜ, ᱢᱩᱴ ᱟᱨ ᱞᱚᱪᱷᱚᱱ ᱠᱚ ᱞᱚᱜᱽ ᱢᱮ ᱟᱨ ᱟᱢᱟᱜ ᱥᱟᱭᱠᱮᱞ ᱠᱮᱞᱮᱱᱰᱟᱨ ᱵᱽᱨᱟᱣᱩᱡᱽ ᱢᱮ᱾"
+    },
+    "assistant": {
+      "title": "ᱜᱚᱲᱚᱭᱤᱡ",
+      "description": "ᱚᱠᱛᱚ, ᱞᱚᱪᱷᱚᱱ ᱟᱨ ᱡᱟᱱᱟᱢ ᱦᱚᱲᱢᱚ ᱵᱟᱵᱚᱛ ᱠᱩᱞᱤᱠᱚᱢ, ᱟᱨ ᱥᱚᱢᱵᱷᱚᱴ ᱪᱤᱠᱤᱥᱟ ᱥᱟᱠᱟᱢ ᱨᱮ ᱛᱮᱞᱟ ᱧᱟᱢ ᱢᱮ᱾"
+    },
+    "insights": {
+      "title": "ᱤᱱᱥᱟᱭᱤᱴᱥ",
+      "description": "ᱟᱢᱟᱜ ᱞᱚᱜᱽ ᱥᱟᱭᱠᱟᱞ ᱫᱚ ᱥᱟᱹᱨᱤ ᱛᱮ ᱪᱮᱫ ᱩᱫᱩᱜ ᱮᱫᱟᱭ — ᱜᱚᱲᱦᱚᱱ ᱡᱮᱞᱮᱝ, ᱥᱚᱦᱮᱫ, ᱟᱨ ᱧᱮᱞ ᱞᱟᱹᱠᱛᱤᱭᱟᱱ ᱯᱮᱴᱟᱨᱱ᱾"
+    },
+    "profile": {
+      "title": "ᱯᱨᱚᱯᱷᱟᱤᱞ",
+      "description": "ᱟᱢᱟᱜ ᱥᱟᱭᱠᱮᱞ ᱵᱤᱵᱨᱚᱬ ᱟᱨ ᱯᱚᱨᱥᱚᱱᱟᱞ ᱵᱟᱯᱟᱰᱟᱭ ᱾"
+    },
+    "settings": {
+      "title": "ᱥᱮᱴᱤᱝ",
+      "description": "ᱯᱟᱹᱨᱥᱤ, ᱱᱚᱴᱤᱯᱷᱤᱠᱮᱥᱚᱱ ᱟᱨ ᱮᱠᱟᱣᱩᱱᱴ ᱠᱩᱥᱤᱠᱚ᱾"
+    },
+    "sharing": {
+      "title": "ᱦᱟᱹᱴᱤᱧ",
+      "description": "ᱵᱟᱪᱷᱟᱣ ᱢᱮ ᱚᱠᱚᱭ ᱦᱚᱲᱢᱚ ᱥᱟᱶᱟᱨ ᱮᱢᱚᱜ ᱦᱚᱲ ᱟᱢᱟᱜ ᱰᱟᱴᱟ ᱧᱮᱞ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ, ᱟᱨ ᱧᱮᱞ ᱢᱮ ᱚᱠᱚᱭ ᱱᱚᱣᱟᱭ ᱧᱮᱞ ᱟᱠᱟᱫᱟ᱾"
+    },
+    "sms": {
+      "title": "ᱮᱥ ᱮᱢ ᱮᱥ ᱥᱟᱨᱠᱟᱛᱷᱟ",
+      "description": "ᱟᱢ ᱚᱯᱷᱞᱟᱭᱤᱱ ᱛᱟᱦᱮᱱ ᱡᱷᱚᱜ ᱞᱟᱹᱜᱤᱫ ᱚᱞ ᱥᱟᱱᱫᱮᱥ ᱛᱮ ᱟᱢᱟᱜ ᱥᱟᱭᱠᱟᱞ ᱥᱟᱨᱠᱟᱛᱷᱟ ᱧᱟᱢ ᱢᱮ ᱾"
+    },
+    "login": {
+      "title": "ᱥᱟᱭᱤᱱ ᱤᱱ ᱢᱮ",
+      "description": "ᱨᱤᱛᱷᱢᱟ ᱨᱮ ᱥᱟᱭᱤᱱ ᱤᱱ ᱢᱮ ᱾"
+    },
+    "register": {
+      "title": "ᱮᱠᱟᱣᱩᱱᱴ ᱵᱮᱱᱟᱣ ᱢᱮ",
+      "description": "ᱟᱢᱟᱜ ᱨᱤᱛᱷᱢᱟ ᱮᱠᱟᱣᱩᱱᱴ ᱵᱮᱱᱟᱣ ᱢᱮ᱾"
+    },
+    "notFound": {
+      "title": "ᱥᱟᱦᱴᱟ ᱵᱟᱝ ᱧᱟᱢ ᱟᱠᱟᱱᱟ",
+      "description": "ᱱᱚᱣᱟ ᱥᱟᱦᱴᱟ ᱫᱚ ᱵᱟᱹᱱᱩᱜᱼᱟ ᱾"
+    },
+    "providerDashboard": {
+      "title": "ᱨᱩᱜᱤ ᱰᱮᱥᱵᱚᱨᱰ",
+      "description": "ᱨᱩᱜᱤ ᱠᱚ ᱡᱟᱦᱟᱸᱭ ᱟᱢ ᱥᱟᱶ ᱟᱠᱚᱣᱟᱜ ᱰᱟᱴᱟ ᱠᱚ ᱦᱟᱹᱴᱤᱧ ᱟᱠᱟᱫᱟ᱾"
+    },
+    "providerPatient": {
+      "title": "ᱨᱚᱜᱤ",
+      "description": "ᱱᱩᱭ ᱨᱩᱜᱤ ᱟᱢ ᱥᱟᱶ ᱥᱟᱭᱠᱮᱞ ᱰᱟᱴᱟ ᱦᱟᱹᱴᱤᱧ ᱟᱠᱟᱫᱟᱭ ᱾"
+    },
+    "providerLogin": {
+      "title": "ᱮᱢᱚᱜᱤᱡ ᱥᱟᱭᱤᱱ ᱤᱱ",
+      "description": "ᱨᱤᱛᱷᱢᱟ ᱯᱨᱚᱣᱟᱭᱤᱰᱟᱨ ᱰᱮᱥᱵᱚᱨᱰ ᱨᱮ ᱥᱟᱭᱤᱱ ᱤᱱ ᱢᱮ ᱾"
+    },
+    "providerRegister": {
+      "title": "ᱮᱢᱚᱜᱤᱡ ᱨᱮᱡᱤᱥᱴᱨᱮᱥᱚᱱ",
+      "description": "ᱨᱤᱛᱷᱢᱟ ᱨᱮ ᱦᱚᱲᱢᱚ ᱥᱟᱶᱟᱨ ᱮᱢᱚᱜ ᱦᱚᱲ ᱞᱮᱠᱟᱛᱮ ᱨᱮᱡᱤᱥᱴᱟᱨ ᱢᱮ ᱾"
+    }
+  },
+  "a11y": {
+    "skipToContent": "ᱡᱤᱱᱤᱥ ᱛᱮ ᱵᱟᱹᱜᱤᱭᱟᱜ ᱢᱮ",
+    "scrollToTop": "ᱪᱮᱛᱟᱱ ᱥᱮᱫ ᱥᱠᱨᱚᱞ ᱢᱮ",
+    "navigatedTo": "{{page}} ᱥᱟᱦᱴᱟ"
+  },
   "auth": {
     "loginTitle": "Rhythma ᱨᱮ ᱞᱚᱜ ᱤᱱ ᱢᱮ",
     "registerTitle": "ᱟᱢᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱛᱮᱭᱟᱨ ᱢᱮ",
@@ -55,6 +123,9 @@
     "nextPeriod": "ᱛᱟᱭᱚᱢ ᱯᱤᱨᱤᱭᱚᱰ",
     "days": "ᱫᱤᱱ",
     "fertileWindow": "ᱯᱷᱟᱨᱴᱟᱭᱤᱞ ᱣᱤᱱᱰᱳ + ᱦᱟᱭ ᱮᱱᱟᱨᱡᱤ",
+    "fertileWindowDisclaimer": "ᱱᱚᱣᱟ ᱫᱚ ᱟᱢᱟᱜ ᱞᱚᱜᱽ ᱟᱠᱟᱱ ᱰᱟᱴᱟ ᱪᱮᱛᱟᱱ ᱨᱮ ᱢᱤᱫ ᱩᱱᱩᱢᱩᱴᱷᱟᱹᱱ ᱠᱟᱱᱟ, ᱪᱤᱠᱤᱥᱟ ᱥᱮ ᱜᱤᱫᱽᱨᱟᱹ ᱵᱚᱱᱫᱚ ᱥᱚᱞᱦᱟ ᱫᱚ ᱵᱟᱝ ᱠᱟᱱᱟ ᱾",
+    "avgCycle": "ᱮᱵᱷᱤ ᱥᱟᱭᱠᱮᱞ",
+    "bleeding": "ᱢᱟᱭᱟᱢ ᱚᱰᱚᱠᱚᱜ ᱠᱟᱱᱟ",
     "sleep": "ᱡᱟᱹᱯᱤᱫ",
     "assistantTitle": "AI ᱟᱥᱤᱥᱴᱮᱱᱴ",
     "assistantSubtitle": "ᱟᱢᱟᱜ ᱯᱨᱟᱭᱵᱷᱮᱴ ᱦᱮᱞᱛᱷ ᱜᱟᱛᱮ",
@@ -68,10 +139,7 @@
     "insightTitle": "ᱟᱢᱟᱜ ᱥᱟᱭᱠᱮᱞ ᱢᱤᱫ ᱧᱮᱞ ᱨᱮ",
     "failedToLoad": "ᱞᱳᱰ ᱵᱟᱝ ᱦᱩᱭ ᱞᱮᱱᱟ",
     "logged": "{{label}} ᱞᱚᱜ ᱮᱱᱟ",
-    "savedOffline": "ᱥᱟᱨᱵᱷᱟᱨ ᱥᱟᱶ ᱠᱟᱱᱮᱠᱴ ᱵᱟᱝ ᱦᱩᱭ ᱞᱮᱱᱟ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱟᱨᱦᱚᱸ ᱪᱮᱥᱴᱟᱭ ᱢᱮ᱾",
-    "fertileWindowDisclaimer": "This is an estimate based on your logged data, not medical or contraceptive advice.",
-    "avgCycle": "Avg Cycle",
-    "bleeding": "Bleeding"
+    "savedOffline": "ᱥᱟᱨᱵᱷᱟᱨ ᱥᱟᱶ ᱠᱟᱱᱮᱠᱴ ᱵᱟᱝ ᱦᱩᱭ ᱞᱮᱱᱟ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱟᱨᱦᱚᱸ ᱪᱮᱥᱴᱟᱭ ᱢᱮ᱾"
   },
   "quickLog": {
     "none": "ᱪᱮᱫ ᱦᱚᱸ ᱵᱟᱝ",
@@ -115,8 +183,38 @@
     "nausea": "ᱩᱞᱟᱹ",
     "acne": "ᱢᱩᱦᱟᱸᱥᱟ",
     "backPain": "ᱫᱮᱭᱟ ᱦᱟᱹᱥᱩ",
-    "loadFailed": "Couldn't load your logs for this month.",
-    "retry": "Try again"
+    "loadFailed": "ᱱᱚᱣᱟ ᱪᱟᱸᱫᱚ ᱞᱟᱹᱜᱤᱫ ᱟᱢᱟᱜ ᱞᱚᱜᱽ ᱵᱟᱝ ᱞᱳᱰ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ ᱾",
+    "retry": "ᱫᱚᱦᱲᱟ ᱪᱮᱥᱴᱟᱭ ᱢᱮ"
+  },
+  "prediction": {
+    "outlookLabel": "ᱥᱟᱭᱠᱮᱞ ᱟᱩᱴᱞᱩᱠ",
+    "cycleDay": "ᱥᱟᱭᱠᱮᱞ ᱢᱟᱦᱟᱸ",
+    "estimatedLength": "ᱮᱥᱴᱤ᱾ ᱡᱤᱞᱤᱧ",
+    "overdueLabel": "ᱚᱠᱛᱚ ᱵᱤᱞᱚᱢ ᱮᱱᱟ",
+    "daysLate": "{{count}} ᱢᱟᱦᱟᱸ ᱵᱤᱞᱚᱢ",
+    "dueToday": "ᱛᱮᱦᱮᱧ ᱟᱥᱟ ᱢᱮᱱᱟᱜᱼᱟ",
+    "range": "{{from}} ᱟᱨ {{to}} ᱛᱟᱞᱟᱨᱮ",
+    "ovulation": "ᱚᱵᱷᱭᱩᱞᱮᱥᱚᱱ ᱫᱚ {{date}} ᱞᱮᱠᱟ ᱟᱱᱢᱟᱱ ᱟᱠᱟᱱᱟ",
+    "fertileWindow": "ᱯᱷᱟᱨᱴᱟᱭᱤᱞ ᱡᱷᱚᱨᱠᱟ {{from}} – {{to}} (ᱟᱱᱩᱢᱟᱱ, ᱜᱤᱫᱽᱨᱟᱹ ᱵᱚᱱᱫᱚ ᱵᱟᱝ)",
+    "upcoming": "ᱟᱨᱦᱚᱸ ᱟᱥᱟ ᱞᱮᱱᱟ",
+    "phase": {
+      "period": "ᱚᱠᱛᱚ",
+      "follicular": "ᱯᱷᱚᱞᱤᱠᱩᱞᱟᱨ",
+      "ovulation": "ᱚᱵᱷᱭᱩᱞᱮᱥᱚᱱ",
+      "luteal": "ᱞᱩᱴᱤᱭᱟᱞ",
+      "late": "ᱟᱹᱰᱤ ᱜᱷᱟᱹᱲᱤᱡ ᱫᱟᱹᱲ",
+      "unknown": "ᱰᱷᱮᱨ ᱰᱟᱴᱟ ᱵᱟᱹᱱᱩᱜᱼᱟ"
+    },
+    "confidence": {
+      "high": "ᱵᱟᱹᱲᱛᱤ ᱟᱯᱱᱟᱨ ᱵᱤᱥᱟᱥ",
+      "medium": "ᱢᱮᱰᱤᱭᱚᱢ ᱠᱚᱱᱯᱷᱤᱰᱮᱱᱥ",
+      "low": "ᱠᱚᱢ ᱟᱯᱱᱟᱨ ᱵᱤᱥᱟᱥ"
+    },
+    "source": {
+      "logged_history": "ᱟᱢᱟᱜ ᱞᱚᱜᱽ ᱠᱟᱱ ᱥᱟᱭᱠᱟᱞ ᱠᱚ ᱞᱮᱠᱟᱛᱮ",
+      "declared_cycle_length": "ᱟᱢ ᱮᱢ ᱟᱠᱟᱫ ᱥᱟᱭᱠᱮᱞ ᱡᱮᱞᱮᱝ ᱞᱮᱠᱟᱛᱮ",
+      "population_default": "ᱥᱟᱫᱷᱟᱨᱚᱱ 28 ᱢᱟᱦᱟᱸ ᱪᱟᱠᱨᱚ ᱨᱮ ᱛᱷᱟᱯᱱᱟᱣ ᱠᱟᱛᱮ — ᱱᱚᱣᱟ ᱟᱢᱟᱜ ᱵᱮᱱᱟᱣ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱚᱠᱛᱚ ᱞᱚᱜᱽ ᱢᱮ"
+    }
   },
   "assistant": {
     "title": "AI ᱟᱥᱤᱥᱴᱮᱱᱴ",
@@ -131,43 +229,45 @@
     "suggest5": "ᱤᱧ ᱪᱮᱫ ᱞᱮᱠᱟ ᱛᱮ ᱤᱧᱟᱜ ᱳᱵᱷᱭᱩᱞᱮᱥᱚᱱ ᱤᱧ ᱴᱨᱮᱠᱟ?",
     "errorPrefix": "ᱮᱨᱚᱨ",
     "disclaimer": "ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱮᱰᱤᱠᱟᱞ ᱮᱰᱵᱷᱟᱭᱤᱥ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱦᱮᱞᱛᱷᱠᱮᱭᱟᱨ ᱯᱨᱚᱯᱷᱮᱥᱚᱱᱟᱞ ᱥᱟᱶ ᱠᱟᱛᱷᱟᱜ ᱢᱮ᱾",
-    "rateLimited": "ᱟᱢ ᱟᱹᱰᱤ ᱞᱚᱜᱚᱱ ᱢᱮᱥᱮᱡᱽ ᱮᱢ ᱵᱷᱮᱡᱟᱭᱮᱫᱟ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱠᱤᱪᱷᱩ ᱚᱠᱛᱚ ᱛᱟᱺᱜᱤ ᱢᱮ᱾"
+    "rateLimited": "ᱟᱢ ᱟᱹᱰᱤ ᱞᱚᱜᱚᱱ ᱢᱮᱥᱮᱡᱽ ᱮᱢ ᱵᱷᱮᱡᱟᱭᱮᱫᱟ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱠᱤᱪᱷᱩ ᱚᱠᱛᱚ ᱛᱟᱺᱜᱤ ᱢᱮ᱾",
+    "storedOnDevice": "ᱱᱚᱣᱟ ᱜᱟᱞᱢᱟᱨᱟᱣ ᱫᱚ ᱱᱚᱣᱟ ᱥᱟᱫᱷᱚᱱ ᱨᱮ ᱫᱚᱦᱚᱜᱼᱟ ᱟᱨ ᱟᱢ ᱞᱚᱜᱽ ᱟᱣᱩᱴ ᱠᱟᱛᱮ ᱯᱷᱟᱨᱪᱟᱜᱼᱟ ᱾",
+    "clearConversation": "ᱯᱩᱥᱴᱟᱹᱣ ᱜᱟᱞᱢᱟᱨᱟᱣ"
   },
   "insights": {
     "title": "ᱤᱱᱥᱟᱭᱤᱴᱥ",
     "subtitle": "ᱟᱢᱟᱜ ᱦᱮᱞᱛᱷ ᱢᱤᱫ ᱧᱮᱞ ᱨᱮ",
     "notEnoughData": "ᱯᱟᱨᱥᱚᱱᱟᱞᱟᱭᱤᱡᱽᱰ ᱤᱱᱥᱟᱭᱤᱴᱥ ᱟᱱᱞᱚᱠ ᱞᱟᱹᱜᱤᱫ ᱠᱤᱪᱷᱩ ᱥᱟᱭᱠᱮᱞ ᱞᱚᱜ ᱢᱮ᱾",
-    "loadError": "ᱟᱢᱟᱜ ᱤᱱᱥᱟᱭᱤᱴᱥ ᱞᱳᱰ ᱵᱟᱝ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱫ-ᱟ᱾",
-    "cycleStatsLabel": "Cycle stats",
-    "avgCycleLength": "Avg cycle length",
-    "cyclesAnalyzed": "Cycles analyzed",
-    "consistencyLabel": "Cycle consistency",
+    "cycleStatsLabel": "ᱥᱟᱭᱠᱮᱞ ᱥᱴᱟᱴᱥ",
+    "avgCycleLength": "ᱜᱚᱲᱦᱚᱱ ᱪᱟᱠᱨᱚ ᱡᱮᱞᱮᱝ",
+    "cyclesAnalyzed": "ᱥᱟᱭᱠᱮᱞ ᱠᱚ ᱵᱤᱥᱲᱤ ᱮᱱᱟ",
+    "consistencyLabel": "ᱥᱟᱭᱠᱮᱞ ᱥᱚᱦᱮᱫ",
     "consistency": {
       "unknown": {
-        "pill": "Not enough data",
-        "description": "Log a couple more cycles to see how consistent your cycle length has been."
+        "pill": "ᱰᱷᱮᱨ ᱰᱟᱴᱟ ᱵᱟᱹᱱᱩᱜᱼᱟ",
+        "description": "ᱟᱢᱟᱜ ᱥᱟᱭᱠᱮᱞ ᱡᱮᱞᱮᱝ ᱛᱤᱱᱟᱹᱜ ᱞᱮᱛᱟᱲ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ ᱚᱱᱟ ᱧᱮᱞ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫ ᱵᱟᱨ ᱥᱟᱭᱠᱟᱞ ᱞᱚᱜᱽ ᱢᱮ ᱾"
       },
       "consistent": {
-        "pill": "Consistent",
-        "description": "Your cycle length has stayed within a few days across your recent cycles."
+        "pill": "ᱥᱟᱨᱟᱜᱷ-ᱦᱟᱲ",
+        "description": "ᱟᱢᱟᱜ ᱥᱟᱭᱠᱮᱞ ᱡᱮᱞᱮᱝ ᱫᱚ ᱟᱢᱟᱜ ᱱᱮᱛᱟᱨ ᱥᱟᱭᱠᱮᱞ ᱨᱮ ᱛᱤᱱᱟᱹᱜ ᱜᱟᱱ ᱫᱤᱱ ᱵᱷᱤᱛᱨᱤ ᱨᱮ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ ᱾"
       },
       "slightly_variable": {
-        "pill": "Slightly variable",
-        "description": "Your cycle length has varied a bit across your recent cycles."
+        "pill": "ᱱᱟᱥᱮ ᱵᱷᱮᱨᱟᱵᱚᱞ",
+        "description": "ᱟᱢᱟᱜ ᱥᱟᱭᱠᱮᱞ ᱡᱮᱞᱮᱝ ᱫᱚ ᱟᱢᱟᱜ ᱱᱮᱛᱟᱨ ᱥᱟᱭᱠᱮᱞ ᱨᱮ ᱱᱟᱥᱮ ᱵᱷᱮᱜᱟᱨ ᱜᱮᱭᱟ ᱾"
       },
       "variable": {
-        "pill": "Variable",
-        "description": "Your cycle length has varied noticeably across your recent cycles."
+        "pill": "ᱣᱮᱨᱭᱟᱵᱚᱞ",
+        "description": "ᱟᱢᱟᱜ ᱥᱟᱭᱠᱟᱞ ᱡᱮᱞᱮᱝ ᱫᱚ ᱟᱢᱟᱜ ᱱᱮᱛᱟᱨ ᱥᱟᱭᱠᱟᱞ ᱨᱮ ᱧᱮᱞ ᱞᱮᱠᱟ ᱵᱷᱮᱜᱟᱨ ᱟᱠᱟᱱᱟ ᱾"
       }
     },
-    "observationsLabel": "What your logs show",
-    "noObservations": "Nothing stands out in your recent logs — everything looks consistent with your own patterns.",
+    "observationsLabel": "ᱟᱢᱟᱜ ᱞᱚᱜᱽ ᱪᱮᱫ ᱩᱫᱩᱜ ᱮᱫᱟᱭ",
+    "noObservations": "ᱟᱢᱟᱜ ᱱᱮᱛᱟᱨ ᱞᱚᱜᱽ ᱨᱮ ᱪᱮᱫ ᱦᱚᱸ ᱵᱟᱝ ᱛᱤᱸᱜᱩ ᱟᱠᱟᱱᱟ - ᱡᱚᱛᱚ ᱜᱮ ᱟᱢᱟᱜ ᱯᱮᱴᱟᱨᱱ ᱥᱟᱶ ᱥᱚᱢᱟᱱ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ ᱾",
     "severity": {
-      "info": "Info",
-      "attention": "Worth noting",
-      "seek_care": "Consider medical advice"
+      "info": "ᱵᱟᱰᱟᱭ",
+      "attention": "ᱱᱚᱴ ᱞᱟᱹᱠᱛᱤᱭᱟᱱ",
+      "seek_care": "ᱪᱤᱠᱤᱥᱟ ᱥᱚᱞᱦᱟ ᱪᱤᱱᱛᱟᱹᱭ ᱢᱮ"
     },
-    "disclaimer": "These insights are based on the information you log and are intended for personal tracking only. They are not a medical diagnosis and should not replace advice from a qualified healthcare professional."
+    "disclaimer": "ᱱᱚᱶᱟ ᱵᱷᱤᱛᱨᱤ ᱠᱚ ᱫᱚ ᱟᱢ ᱞᱚᱜᱽ ᱟᱠᱟᱫ ᱵᱟᱯᱟᱰᱟᱭ ᱠᱚ ᱨᱮ ᱴᱮᱸᱦᱟᱱᱰ ᱟᱠᱟᱱᱟ ᱟᱨ ᱮᱠᱮᱱ ᱯᱚᱨᱥᱚᱱᱟᱞ ᱴᱨᱮᱠᱤᱝ ᱞᱟᱹᱜᱤᱫ ᱜᱮ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱚᱱᱟ ᱫᱚ ᱪᱤᱠᱤᱥᱟ ᱵᱟᱝ ᱠᱟᱱᱟ ᱟᱨ ᱢᱤᱫ ᱞᱮᱠᱢᱟᱱ ᱦᱚᱲᱢᱚ ᱡᱚᱛᱚᱱ ᱯᱨᱚᱯᱷᱮᱥᱚᱱᱟᱞ ᱠᱷᱚᱱ ᱥᱚᱞᱦᱟ ᱵᱟᱝ ᱵᱚᱫᱚᱞ ᱞᱟᱹᱠᱛᱤᱭᱟ᱾",
+    "loadError": "ᱟᱢᱟᱜ ᱤᱱᱥᱟᱭᱤᱴᱥ ᱞᱳᱰ ᱵᱟᱝ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱫ-ᱟ᱾"
   },
   "profile": {
     "title": "ᱯᱨᱚᱯᱷᱟᱭᱤᱞ",
@@ -178,6 +278,7 @@
     "ovulation": "ᱳᱵᱷᱭᱩᱞᱮᱥᱚᱱ ᱯᱷᱮᱡ",
     "luteal": "ᱞᱩᱴᱤᱭᱟᱞ ᱯᱷᱮᱡ",
     "avgCycleLength": "ᱮᱵᱷᱟᱨᱮᱡᱽ ᱥᱟᱭᱠᱮᱞ ᱡᱤᱞᱤᱧ",
+    "avgBleeding": "ᱜᱚᱲᱦᱚᱱ ᱢᱟᱭᱟᱢ ᱚᱰᱚᱠᱚᱜ",
     "cycleVariability": "ᱥᱟᱭᱠᱮᱞ ᱵᱷᱮᱨᱤᱭᱟᱵᱤᱞᱤᱴᱤ",
     "lastCycleLength": "ᱢᱩᱪᱟᱹᱫ ᱥᱟᱭᱠᱮᱞ ᱡᱤᱞᱤᱧ",
     "editInfo": "ᱤᱱᱯᱷᱳ ᱮᱰᱤᱴ ᱢᱮ",
@@ -190,8 +291,31 @@
     "nameRequired": "ᱧᱩᱛᱩᱢ ᱞᱟᱹᱠᱛᱤᱭᱟ",
     "ageInvalid": "ᱩᱢᱮᱨ 10 ᱠᱷᱚᱱ 120 ᱵᱷᱤᱛᱨᱤ ᱨᱮ ᱦᱩᱭᱩᱜ ᱫᱚᱨᱠᱟᱨ",
     "cycleInvalid": "ᱥᱟᱭᱠᱮᱞ ᱡᱤᱞᱤᱧ 15 ᱠᱷᱚᱱ 45 ᱵᱷᱤᱛᱨᱤ ᱨᱮ ᱦᱩᱭᱩᱜ ᱫᱚᱨᱠᱟᱨ",
-    "avgBleeding": "Avg bleeding",
-    "days": "days"
+    "days": "ᱢᱟᱦᱟᱸ"
+  },
+  "privacy": {
+    "title": "ᱟᱢᱟᱜ ᱰᱟᱴᱟ",
+    "subtitle": "ᱨᱟᱭᱛᱷᱢᱟ ᱟᱢᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱵᱟᱵᱚᱛ ᱡᱚᱛᱚ ᱜᱮ ᱫᱚᱦᱚ ᱟᱠᱟᱫᱟᱭ, ᱟᱨ ᱟᱢ ᱱᱚᱣᱟ ᱥᱟᱶ ᱪᱮᱫ ᱪᱤᱠᱟᱹ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾",
+    "loadError": "ᱟᱢᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱞᱟᱹᱜᱤᱫ ᱡᱟᱦᱟᱸ ᱡᱟᱣᱨᱟ ᱢᱮᱱᱟᱜᱼᱟ ᱚᱱᱟ ᱵᱟᱝ ᱞᱳᱰ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱫᱚᱦᱲᱟ ᱠᱩᱨᱩᱢᱩᱴᱩᱭ ᱢᱮ᱾",
+    "storedLabel": "ᱪᱮᱫ ᱫᱚᱦᱚ ᱟᱠᱟᱱᱟ",
+    "storedTotal": "{{count}} ᱢᱩᱴ ᱨᱮᱠᱚᱨᱰ ᱠᱚ ᱾",
+    "dateRange": "{{from}} ᱠᱷᱚᱱ {{to}} ᱦᱟᱹᱵᱤᱡ",
+    "fields": "ᱠᱷᱮᱛ ᱠᱚ",
+    "exportLabel": "ᱟᱢᱟᱜ ᱰᱟᱴᱟ ᱰᱟᱩᱱᱞᱳᱰ ᱢᱮ",
+    "exportBody": "ᱥᱮᱨᱵᱷᱟᱨ ᱨᱮ ᱡᱷᱚᱛᱚ ᱡᱤᱱᱤᱥ ᱨᱮᱭᱟᱜ ᱢᱤᱫ ᱯᱩᱨᱟᱹ ᱱᱚᱠᱚᱞ ᱾ JSON ᱨᱮᱫ ᱫᱚ ᱯᱩᱨᱟᱹ ᱵᱟᱱᱰᱮᱞ ᱠᱟᱱᱟ; CSV ᱫᱚ ᱟᱢᱟᱜ ᱥᱟᱭᱠᱮᱞ ᱞᱚᱜᱽ ᱥᱯᱨᱮᱰᱥᱤᱴ ᱯᱷᱚᱨᱢ ᱨᱮ ᱫᱚᱦᱚᱭᱟ ᱟᱨ ᱮᱴᱟᱜ ᱴᱨᱮᱠᱟᱨ ᱠᱚ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱠᱚ ᱾",
+    "exportJson": "ᱡᱮᱥᱚᱱ ᱰᱟᱩᱱᱞᱳᱰ ᱢᱮ",
+    "exportCsv": "CSV ᱰᱟᱩᱱᱞᱳᱰ ᱢᱮ",
+    "exportReady": "{{filename}} ᱞᱮᱠᱟᱛᱮ ᱥᱟᱸᱪᱟᱣ ᱟᱠᱟᱱᱟ",
+    "exportError": "ᱰᱟᱩᱱᱞᱳᱰ ᱵᱟᱝ ᱥᱟᱯᱲᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱫᱚᱦᱲᱟ ᱠᱩᱨᱩᱢᱩᱴᱩᱭ ᱢᱮ᱾",
+    "deleteLabel": "ᱟᱢᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱰᱤᱞᱤᱴ ᱢᱮ",
+    "deleteBody": "ᱱᱤᱭᱟᱹ ᱫᱚ ᱟᱢᱟᱜ ᱥᱟᱭᱠᱮᱞ ᱞᱚᱜᱽ, ᱯᱨᱚᱯᱷᱟᱭᱤᱞ ᱟᱨ ᱜᱚᱲᱚᱭᱤᱡ ᱜᱟᱞᱢᱟᱨᱟᱣ ᱥᱟᱹᱢᱩᱫᱽ ᱞᱟᱹᱜᱤᱫ ᱚᱪᱚᱜᱼᱟ᱾ ᱱᱚᱣᱟ ᱫᱚ ᱵᱟᱝ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾",
+    "deleteStart": "ᱤᱧᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱰᱤᱞᱤᱴ ᱢᱮ",
+    "deleteConfirm": "ᱡᱷᱚᱛᱚ ᱢᱮᱴᱟᱣ ᱢᱮ",
+    "deleteError": "ᱟᱢᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱵᱟᱝ ᱰᱤᱞᱤᱴ ᱞᱮᱱᱟ ᱾ ᱪᱮᱫ ᱦᱚᱸ ᱵᱟᱝ ᱚᱪᱚᱜ ᱟᱠᱟᱱᱟ — ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱫᱚᱦᱲᱟ ᱠᱩᱨᱩᱢᱩᱴᱩᱭ ᱢᱮ ᱾",
+    "willDelete": "{{count}} × {{label}}",
+    "exportFirst": "ᱞᱟᱦᱟᱨᱮ ᱟᱢᱟᱜ ᱰᱟᱴᱟ ᱰᱟᱩᱱᱞᱳᱰ ᱢᱮ ᱡᱩᱫᱤ ᱟᱢ ᱢᱤᱫ ᱱᱚᱠᱚᱞ ᱫᱚᱦᱚ ᱥᱟᱱᱟᱭᱮᱫ ᱢᱮᱭᱟ — ᱱᱚᱣᱟ ᱫᱚ ᱟᱢᱟᱜ ᱢᱩᱪᱟᱹᱫ ᱫᱟᱣ ᱠᱟᱱᱟ ᱾",
+    "typeToConfirm": "ᱴᱷᱟᱹᱣᱠᱟᱹ ᱞᱟᱹᱜᱤᱫ {{word}} ᱴᱟᱭᱤᱯ ᱢᱮ",
+    "backToSettings": "ᱥᱮᱴᱤᱝ ᱨᱮ ᱨᱩᱣᱟᱹᱲ ᱢᱮ"
   },
   "settings": {
     "title": "ᱥᱮᱴᱤᱝᱥ",
@@ -210,7 +334,9 @@
     "telugu": "ᱛᱮᱞᱩᱜᱩ",
     "marathi": "ᱢᱟᱨᱟᱴᱷᱤ",
     "kannada": "ᱠᱟᱱᱱᱟᱰᱟ",
-    "malayalam": "ᱢᱟᱞᱟᱭᱟᱞᱟᱢ"
+    "malayalam": "ᱢᱟᱞᱟᱭᱟᱞᱟᱢ",
+    "dataPrivacy": "ᱟᱢᱟᱜ ᱰᱟᱴᱟ",
+    "dataPrivacySubtitle": "ᱧᱮᱞ ᱢᱮ ᱪᱮᱫ ᱫᱚᱦᱚ ᱟᱠᱟᱱᱟ, ᱱᱚᱣᱟ ᱰᱟᱩᱱᱞᱳᱰ ᱢᱮ, ᱟᱨᱵᱟᱝ ᱟᱢᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱰᱤᱞᱤᱴ ᱢᱮ"
   },
   "sms": {
     "title": "SMS ᱥᱟᱢᱟᱨᱤᱠᱚ",
@@ -260,6 +386,7 @@
     "cvi": "CVI",
     "cyclesLogged": "{{count}} ᱥᱟᱭᱠᱮᱞ",
     "viewPatient": "ᱯᱮᱥᱮᱱᱴ ᱧᱮᱞᱮ ᱢᱮ",
+    "loadMore": "ᱟᱨᱦᱚᱸ ᱨᱩᱜᱤ ᱞᱳᱰ ᱠᱚᱢ",
     "loadError": "ᱟᱢᱨᱮᱱ ᱯᱮᱥᱮᱱᱴᱠᱚ ᱞᱳᱰ ᱵᱟᱝ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱫ-ᱟ᱾"
   },
   "providerPatient": {
@@ -301,14 +428,14 @@
     "empty": "ᱟᱢ ᱱᱤᱛ ᱫᱷᱟᱹᱵᱤᱡ ᱡᱟᱦᱟᱸᱭ ᱥᱟᱶ ᱦᱚᱸ ᱟᱢᱟᱜ ᱰᱟᱴᱟ ᱵᱟᱢ ᱥᱮᱭᱟᱨ ᱟᱠᱟᱫᱟ᱾",
     "grantedOn": "{{date}} ᱠᱷᱚᱱ ᱥᱮᱭᱟᱨ ᱟᱠᱟᱱᱟ",
     "loadError": "ᱟᱢᱟᱜ ᱥᱮᱭᱟᱨᱤᱝ ᱥᱮᱴᱤᱝᱥ ᱞᱳᱰ ᱵᱟᱝ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱫ-ᱟ᱾",
-    "accessLogTitle": "Who has viewed your data",
-    "accessLogSubtitle": "A record of every time a provider opened your records. Rhythma never stores a copy of what they saw.",
-    "accessLogEmpty": "No provider has viewed your data yet.",
-    "viewedFullRecord": "Opened your full record",
-    "viewedSummaryCard": "Saw your summary card",
-    "neverViewed": "Has not viewed your data yet",
-    "viewedSummary": "Viewed {{count}} times · last on {{date}}",
-    "unknownProvider": "A provider who has since closed their account"
+    "accessLogTitle": "ᱟᱢᱟᱜ ᱰᱟᱴᱟ ᱚᱠᱚᱭ ᱧᱮᱞ ᱟᱠᱟᱫᱟᱭ",
+    "accessLogSubtitle": "ᱡᱟᱦᱟᱸ ᱛᱤᱱ ᱨᱮ ᱯᱨᱚᱣᱟᱭᱤᱰᱟᱨ ᱟᱢᱟᱜ ᱨᱮᱠᱚᱨᱰ ᱠᱚ ᱡᱷᱤᱡᱽ ᱞᱮᱫᱟ ᱚᱱᱟ ᱨᱮᱭᱟᱜ ᱨᱮᱠᱚᱨᱰ ᱾ ᱩᱱᱠᱩ ᱡᱟᱦᱟᱸ ᱠᱚ ᱧᱮᱞ ᱞᱮᱫᱟ ᱚᱱᱟ ᱨᱮᱭᱟᱜ ᱱᱚᱠᱚᱞ ᱛᱤᱥ ᱦᱚᱸ ᱨᱟᱭᱛᱷᱢᱟ ᱵᱟᱭ ᱫᱚᱦᱚᱭᱟ ᱾",
+    "accessLogEmpty": "ᱱᱤᱛ ᱦᱚᱸ ᱚᱠᱚᱭ ᱯᱨᱚᱣᱟᱭᱤᱰᱟᱨ ᱦᱚᱸ ᱟᱢᱟᱜ ᱰᱟᱴᱟ ᱵᱟᱠᱚ ᱧᱮᱞ ᱟᱠᱟᱫᱟ ᱾",
+    "viewedFullRecord": "ᱟᱢᱟᱜ ᱯᱩᱨᱟᱹ ᱨᱮᱠᱚᱨᱰ ᱡᱷᱤᱡ ᱮᱱᱟ",
+    "viewedSummaryCard": "ᱟᱢᱟᱜ ᱥᱟᱢᱟᱨᱤ ᱠᱟᱨᱰ ᱧᱮᱞ ᱠᱮᱫᱟᱹᱧ",
+    "neverViewed": "ᱟᱢᱟᱜ ᱰᱟᱴᱟ ᱱᱤᱛ ᱦᱚᱸ ᱵᱟᱝ ᱧᱮᱞ ᱟᱠᱟᱱᱟ",
+    "viewedSummary": "ᱧᱮᱞ ᱟᱠᱟᱱᱟ {{count}} ᱫᱷᱟᱣ · ᱢᱩᱪᱟᱹᱫ ᱦᱤᱞᱚᱜ {{date}}",
+    "unknownProvider": "ᱢᱤᱫ ᱮᱢᱚᱜᱤᱡ ᱡᱟᱦᱟᱸᱭ ᱫᱚ ᱩᱱ ᱠᱷᱚᱱ ᱟᱡᱟᱜ ᱮᱠᱟᱣᱩᱱᱴ ᱵᱚᱱᱫᱚ ᱠᱮᱫᱟᱭ"
   },
   "errors": {
     "boundaryTitle": "ᱱᱚᱣᱟ ᱥᱠᱨᱤᱱ ᱨᱮ ᱡᱟᱦᱟᱸ ᱵᱟᱹᱲᱤᱡ ᱦᱩᱭᱮᱱᱟ",
@@ -318,5 +445,63 @@
     "requestId": "ᱨᱮᱯᱷᱟᱨᱮᱱᱥ",
     "notFoundTitle": "ᱱᱚᱣᱟ ᱯᱮᱡᱽ ᱵᱟᱹᱱᱩᱜ-ᱟ",
     "notFoundBody": "ᱞᱤᱸᱠ ᱯᱟᱞᱮᱱ ᱢᱟᱨᱮ ᱜᱮᱭᱟ, ᱥᱮ ᱮᱰᱨᱮᱥ ᱨᱮ ᱡᱟᱦᱟᱸᱱᱟᱜ ᱵᱷᱩᱞ ᱢᱮᱱᱟᱜ-ᱟ᱾"
+  },
+  "observations": {
+    "insufficient_data": {
+      "title": "ᱟᱢᱟᱜ ᱯᱮᱴᱟᱨᱱ ᱧᱮᱞ ᱞᱟᱹᱜᱤᱫ ᱞᱚᱜᱤᱝ ᱛᱟᱦᱮᱱ ᱢᱮ",
+      "body": "ᱟᱢ ᱱᱤᱛ ᱦᱟᱵᱤᱡ {{logged_cycles}} ᱞᱚᱜᱽ ᱟᱠᱟᱫᱟᱢ ᱾ ᱢᱤᱫ ᱫᱷᱟᱣ ᱛᱩᱞᱟᱹ ᱡᱚᱠᱷᱟ ᱞᱟᱹᱜᱤᱫ {{needed}} ᱥᱟᱭᱠᱮᱞ ᱛᱟᱦᱮᱱ ᱠᱷᱟᱱ, ᱱᱚᱣᱟ ᱥᱟᱦᱴᱟ ᱟᱢᱟᱜ ᱱᱤᱡᱮᱨ ᱯᱮᱴᱟᱨᱱ ᱵᱚᱨᱜᱚᱱ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱭ ᱾"
+    },
+    "no_recent_period_logged": {
+      "title": "ᱱᱮᱛᱟᱨ ᱜᱮ ᱪᱮᱫ ᱚᱠᱛᱚ ᱵᱟᱝ ᱞᱚᱜᱽ ᱟᱠᱟᱱᱟ",
+      "body": "ᱟᱢᱟᱜ ᱢᱩᱪᱟᱹᱫ ᱞᱚᱜᱽ ᱚᱠᱛᱚ {{days_since_last_start}} ᱢᱟᱦᱟᱸ ᱞᱟᱦᱟ ᱮᱦᱚᱵ ᱞᱮᱱᱟ ᱾ ᱡᱩᱫᱤ ᱚᱱᱟ ᱠᱷᱚᱱ ᱢᱤᱫ ᱚᱠᱛᱚ ᱦᱩᱭ ᱟᱠᱟᱱᱟ, ᱮᱱᱠᱷᱟᱱ ᱱᱚᱣᱟ ᱫᱚ ᱞᱚᱜᱤᱝ ᱨᱮᱭᱟᱜ ᱞᱟᱹᱠᱛᱤ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾ ᱡᱩᱫᱤ ᱵᱟᱝ, ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫ ᱞᱮᱠᱢᱟᱱ ᱦᱚᱲᱢᱚ ᱥᱟᱶᱟᱨ ᱯᱨᱚᱯᱷᱮᱥᱚᱱᱟᱞ ᱥᱟᱶ ᱨᱚᱯᱚᱲ ᱨᱮ ᱪᱤᱱᱛᱟᱹᱭ ᱢᱮ᱾"
+    },
+    "prolonged_bleeding": {
+      "title": "ᱥᱟᱫᱷᱟᱨᱚᱱ ᱠᱷᱚᱱ ᱡᱷᱟᱹᱞ ᱚᱠᱛᱚ",
+      "body": "ᱟᱢ {{bleeding_days}} ᱫᱤᱱ ᱢᱟᱭᱟᱢ ᱚᱰᱚᱠ ᱮᱦᱚᱵ ᱠᱟᱛᱮ {{start_date}} ᱞᱚᱜᱽ ᱠᱮᱫᱟᱢ ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫ ᱞᱮᱠᱢᱟᱱ ᱦᱚᱲᱢᱚ ᱥᱟᱶᱟᱨ ᱯᱨᱚᱯᱷᱮᱥᱚᱱᱟᱞ ᱥᱟᱶ ᱨᱚᱯᱚᱲ ᱨᱮ ᱪᱤᱱᱛᱟᱹᱭ ᱢᱮ᱾"
+    },
+    "repeated_heavy_flow": {
+      "title": "ᱦᱟᱢᱟᱞ ᱯᱷᱞᱳ ᱫᱚ ᱱᱮᱛᱟᱨ ᱢᱤᱫ ᱫᱷᱟᱣ ᱠᱷᱚᱱ ᱵᱟᱹᱲᱛᱤ ᱞᱚᱜᱽ ᱦᱩᱭ ᱟᱠᱟᱱᱟ",
+      "body": "ᱟᱢ ᱟᱢᱟᱜ ᱯᱷᱞᱳ ᱦᱟᱢᱟᱞ ᱞᱮᱠᱟᱢ ᱵᱚᱨᱱᱚᱱ ᱟᱠᱟᱫᱟ {{heavy_cycles}} ᱟᱢᱟᱜ ᱢᱩᱪᱟᱹᱫ ᱨᱮᱱᱟᱜ {{window}} ᱞᱚᱜᱽ ᱟᱠᱟᱱ ᱥᱟᱭᱠᱟᱞ ᱠᱚ᱾ ᱡᱩᱫᱤ ᱱᱚᱣᱟ ᱟᱢ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱫᱷᱟᱨᱚᱱ ᱠᱷᱚᱱ ᱵᱷᱮᱜᱟᱨ ᱵᱩᱡᱷᱟᱹᱣᱜ ᱠᱟᱱᱟ, ᱱᱚᱣᱟ ᱫᱚ ᱦᱚᱲᱢᱚ ᱥᱟᱶᱟᱨ ᱯᱨᱚᱯᱷᱮᱥᱚᱱᱟᱞ ᱴᱷᱮᱱ ᱥᱚᱫᱚᱨ ᱞᱟᱹᱠᱛᱤᱭᱟᱱᱟ᱾"
+    },
+    "short_cycle_observed": {
+      "title": "ᱵᱤᱥᱛᱤ ᱠᱷᱚᱱ ᱠᱷᱟᱴᱚ ᱥᱟᱭᱠᱮᱞ",
+      "body": "ᱟᱢᱟᱜ ᱢᱤᱫ ᱥᱟᱭᱠᱟᱞ ᱫᱚ {{shortest_cycle_days}} ᱫᱤᱱ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ, {{threshold_days}} ᱫᱤᱱ ᱠᱷᱚᱱ ᱠᱷᱟᱴᱚ ᱵᱤᱥᱛᱤ ᱥᱟᱭᱠᱮᱞ ᱠᱚ ᱫᱟᱹᱲᱟ᱾ ᱡᱩᱫᱤ ᱱᱚᱣᱟ ᱟᱢ ᱞᱟᱹᱜᱤᱫ ᱱᱟᱶᱟ ᱠᱟᱱᱟ, ᱟᱢᱟᱜ ᱫᱚᱥᱟᱨ ᱪᱮᱠ ᱟᱯ ᱨᱮ ᱱᱚᱣᱟ ᱥᱚᱫᱚᱨ ᱞᱟᱹᱜᱤᱫ ᱵᱤᱪᱟᱹᱨ ᱢᱮ ᱾"
+    },
+    "long_cycle_observed": {
+      "title": "ᱵᱤᱥᱛᱤ ᱠᱷᱚᱱ ᱡᱮᱞᱮᱝ ᱥᱟᱭᱠᱟᱞ",
+      "body": "ᱟᱢᱟᱜ ᱢᱤᱫ ᱥᱟᱭᱠᱟᱞ ᱫᱚ {{longest_cycle_days}} ᱫᱤᱱ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ, {{threshold_days}} ᱫᱤᱱ ᱠᱷᱚᱱ ᱡᱮᱞᱮᱝ ᱵᱤᱥᱛᱤ ᱥᱟᱭᱠᱮᱞ ᱵᱷᱤᱛᱤᱨ ᱨᱮ ᱛᱟᱦᱮᱱᱟ ᱾ ᱡᱩᱫᱤ ᱱᱚᱣᱟ ᱟᱢ ᱞᱟᱹᱜᱤᱫ ᱱᱟᱶᱟ ᱠᱟᱱᱟ, ᱟᱢᱟᱜ ᱫᱚᱥᱟᱨ ᱪᱮᱠ ᱟᱯ ᱨᱮ ᱱᱚᱣᱟ ᱥᱚᱫᱚᱨ ᱞᱟᱹᱜᱤᱫ ᱵᱤᱪᱟᱹᱨ ᱢᱮ ᱾"
+    },
+    "variable_cycle_lengths": {
+      "title": "ᱟᱢᱟᱜ ᱥᱟᱭᱠᱮᱞ ᱨᱮᱭᱟᱜ ᱡᱮᱞᱮᱝ ᱵᱷᱮᱜᱟᱨ ᱮᱱᱟ",
+      "body": "ᱟᱢᱟᱜ ᱥᱟᱭᱠᱟᱞ ᱡᱮᱞᱮᱝ ᱫᱚ {{shortest_cycle_days}} ᱠᱷᱚᱱ {{longest_cycle_days}} ᱫᱤᱱ ᱦᱟᱹᱵᱤᱡ ᱟᱢᱟᱜ ᱢᱩᱪᱟᱹᱫ {{cycles_compared}} ᱥᱟᱭᱠᱮᱞ ᱨᱮ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱡᱩᱫᱤ ᱱᱚᱣᱟ ᱟᱢ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱫᱷᱟᱨᱚᱱ ᱠᱷᱚᱱ ᱵᱷᱮᱜᱟᱨ ᱵᱩᱡᱷᱟᱹᱣᱜ ᱠᱟᱱᱟ, ᱟᱨ ᱵᱟᱝ ᱟᱢ ᱴᱷᱮᱱ ᱪᱤᱱᱛᱟᱹ ᱢᱮᱱᱟᱜᱼᱟ, ᱮᱱᱠᱷᱟᱱ ᱦᱚᱲᱢᱚ ᱥᱟᱶᱟᱨ ᱯᱨᱚᱯᱷᱮᱥᱚᱱᱟᱞ ᱥᱟᱶ ᱜᱟᱯᱟᱞᱢᱟᱨᱟᱣ ᱨᱮ ᱪᱤᱱᱛᱟᱹᱭ ᱢᱮ᱾"
+    },
+    "period_later_than_usual": {
+      "title": "ᱟᱢᱟᱜ ᱥᱟᱫᱷᱟᱨᱚᱱ ᱥᱟᱭᱠᱮᱞ ᱠᱷᱚᱱ ᱛᱟᱭᱚᱢ ᱛᱮ ᱧᱤᱨᱚᱜ ᱠᱟᱱᱟ",
+      "body": "ᱱᱚᱣᱟ ᱫᱚ ᱟᱢᱟᱜ ᱱᱤᱛᱚᱜ ᱪᱟᱠᱨᱚ ᱨᱮᱭᱟᱜ {{current_cycle_day}} ᱢᱟᱦᱟᱸ ᱠᱟᱱᱟ, ᱟᱨ ᱟᱢᱟᱜ ᱱᱮᱛᱟᱨ ᱜᱚᱲᱦᱚᱱ ᱫᱚ {{average_cycle_days}} ᱢᱟᱦᱟᱸ ᱠᱟᱱᱟ ᱾ ᱥᱟᱭᱠᱮᱞ ᱫᱚ ᱫᱤᱱᱟᱹᱢ ᱠᱟᱨᱚᱱ ᱞᱟᱹᱜᱤᱫ ᱵᱷᱮᱜᱟᱨ ᱜᱮᱭᱟ ᱾"
+    },
+    "symptom_increase": {
+      "title": "ᱱᱚᱣᱟ ᱪᱟᱠᱨᱚ ᱨᱮ ᱟᱨᱦᱚᱸ ᱞᱚᱪᱷᱚᱱ ᱠᱚ ᱞᱚᱜᱽ ᱟᱠᱟᱱᱟ",
+      "body": "ᱟᱢ ᱱᱚᱣᱟ ᱪᱟᱠᱨᱚ ᱨᱮ {{latest_symptom_count}} ᱞᱚᱪᱷᱚᱱ ᱮᱢ ᱞᱚᱜᱽ ᱟᱠᱟᱫᱟ, ᱟᱢᱟᱜ ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ {{cycles_compared}} ᱪᱟᱠᱨᱚ ᱨᱮ {{previous_average}} ᱜᱚᱲᱦᱚᱱ ᱥᱟᱶ ᱛᱩᱞᱟᱹ ᱡᱚᱠᱷᱟ ᱨᱮ ᱾"
+    },
+    "sustained_high_stress": {
+      "title": "ᱱᱮᱛᱟᱨ ᱫᱚ ᱥᱴᱨᱮᱥ ᱵᱟᱹᱲᱛᱤ ᱛᱟᱦᱮᱸ ᱠᱟᱱᱟ",
+      "body": "ᱟᱢᱟᱜ ᱞᱚᱜᱽ ᱠᱟᱱ ᱥᱴᱨᱮᱥ ᱫᱚ ᱜᱚᱲᱦᱚᱱ ᱮᱱᱟ {{average_stress}} ᱵᱟᱦᱨᱮ {{scale_max}} ᱟᱢᱟᱜ ᱢᱩᱪᱟᱹᱫ ᱯᱟᱨᱚᱢ {{entries}} ᱵᱚᱞᱚᱱ ᱠᱚ᱾"
+    },
+    "short_sleep_trend": {
+      "title": "ᱡᱟᱹᱯᱤᱫ ᱫᱚ ᱠᱷᱟᱴᱚ ᱯᱟᱦᱴᱟ ᱨᱮ ᱢᱮᱱᱟᱜᱼᱟ",
+      "body": "ᱟᱢ ᱟᱢᱟᱜ ᱢᱩᱪᱟᱹᱫ {{entries}} ᱵᱚᱞᱚᱱ ᱠᱚ ᱨᱮ {{average_sleep_hours}} ᱴᱟᱲᱟᱝ ᱡᱟᱹᱯᱤᱫ ᱨᱮᱭᱟᱜ ᱜᱚᱲᱦᱚᱱ ᱞᱚᱜᱽ ᱟᱠᱟᱫᱟᱢ ᱾"
+    },
+    "severe_pain_pattern": {
+      "title": "ᱦᱟᱹᱥᱩ ᱨᱮᱭᱟᱜ ᱞᱚᱪᱷᱚᱱ ᱫᱚ ᱵᱟᱨ ᱵᱟᱨ ᱫᱷᱟᱣ ᱞᱚᱜᱽ ᱟᱠᱟᱱᱟ",
+      "body": "ᱟᱢ ᱦᱟᱹᱥᱩ ᱥᱟᱹᱜᱟᱹᱭ ᱞᱚᱪᱷᱚᱱ ᱠᱚ ᱞᱚᱜᱽ ᱠᱮᱫᱟᱢ {{pain_cycles}} ᱟᱢᱟᱜ ᱢᱩᱪᱟᱹᱫ ᱨᱮᱱᱟᱜ {{window}} ᱥᱟᱭᱠᱟᱞ ᱠᱚ᱾ ᱡᱩᱫᱤ ᱟᱢ ᱛᱟᱹᱯᱤᱥ ᱥᱮ ᱞᱮᱛᱟᱲ ᱦᱟᱥᱳᱢ ᱟᱴᱠᱟᱨ ᱮᱫᱟ, ᱮᱱᱠᱷᱟᱱ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫᱴᱮᱱ ᱞᱮᱠᱢᱟᱱ ᱦᱚᱲᱢᱚ ᱡᱚᱛᱚᱱ ᱵᱤᱨᱤᱛᱤᱭᱟᱹ ᱥᱟᱞᱟᱜ ᱥᱚᱞᱦᱟᱭ ᱢᱮ᱾"
+    },
+    "repeated_heavy_flow_concern": {
+      "title": "ᱵᱟᱹᱲᱛᱤ ᱢᱟᱭᱟᱢ ᱚᱰᱚᱠᱚᱜ ᱞᱟᱹᱜᱤᱫ ᱪᱤᱠᱤᱥᱟ ᱫᱷᱭᱟᱱ ᱨᱮᱭᱟᱜ ᱞᱟᱹᱠᱛᱤ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ",
+      "body": "ᱟᱢ ᱟᱢᱟᱜ ᱯᱷᱞᱳ ᱦᱟᱢᱟᱞ ᱞᱮᱠᱟᱢ ᱵᱚᱨᱱᱚᱱ ᱟᱠᱟᱫᱟ {{heavy_cycles}} ᱟᱢᱟᱜ ᱢᱩᱪᱟᱹᱫ ᱨᱮᱱᱟᱜ {{window}} ᱞᱚᱜᱽ ᱟᱠᱟᱱ ᱥᱟᱭᱠᱟᱞ ᱠᱚ᱾ ᱟᱹᱰᱤ ᱦᱟᱢᱟᱞ ᱥᱮ ᱡᱤᱞᱤᱧ ᱢᱟᱭᱟᱢ ᱚᱰᱚᱠᱚᱜ ᱫᱚ ᱚᱠᱟ ᱚᱠᱟ ᱫᱚ ᱪᱤᱱᱦᱟᱹ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱚᱱᱟ ᱫᱚ ᱧᱮᱞ ᱞᱟᱹᱠᱛᱤᱜ ᱠᱟᱱᱟ ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫ ᱞᱮᱠᱢᱟᱱ ᱦᱚᱲᱢᱚ ᱥᱟᱶᱟᱨ ᱯᱨᱚᱯᱷᱮᱥᱚᱱᱟᱞ ᱥᱚᱞᱦᱟᱭ ᱢᱮ᱾"
+    },
+    "frequent_bleeding_pattern": {
+      "title": "ᱥᱟᱭᱠᱮᱞ ᱠᱚ ᱫᱚ ᱱᱮᱛᱟᱨ ᱜᱮ ᱥᱟᱫᱷᱟᱨᱚᱱ ᱠᱷᱚᱱ ᱠᱷᱟᱴᱚ ᱜᱮᱭᱟ",
+      "body": "ᱟᱢᱟᱜ ᱢᱩᱪᱟᱹᱫ {{consecutive_short_cycles}} ᱥᱟᱭᱠᱮᱞ ᱫᱚ {{threshold_days}} ᱢᱟᱦᱟᱸ ᱠᱷᱚᱱ ᱠᱷᱟᱴᱚ ᱜᱮᱭᱟ ᱾ ᱵᱟᱨᱭᱟ ᱵᱟᱨᱭᱟ ᱥᱮ ᱥᱩᱨ ᱥᱩᱯᱩᱨ ᱚᱠᱛᱚ ᱨᱮ ᱚᱠᱟ ᱚᱠᱟ ᱫᱚ ᱪᱤᱠᱤᱥᱟ ᱫᱷᱭᱟᱱ ᱨᱮᱭᱟᱜ ᱞᱟᱹᱠᱛᱤ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾ ᱫᱟᱭᱟ ᱠᱟᱛᱮ ᱢᱤᱫ ᱞᱮᱠᱢᱟᱱ ᱦᱚᱲᱢᱚ ᱥᱟᱶᱟᱨ ᱯᱨᱚᱯᱷᱮᱥᱚᱱᱟᱞ ᱥᱚᱞᱦᱟᱭ ᱢᱮ᱾"
+    }
   }
 }
