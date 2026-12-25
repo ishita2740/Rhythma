@@ -13,6 +13,9 @@ This project follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 ### Fixed
 
 - The Cycle screen no longer enables Save Log / Delete Log when a day's log has every field cleared, and clearing a field no longer leaves an empty entry looking like saved data (#128).
+### Fixed
+
+- `/privacy/summary` now computes `totalRecords` from the category `recordCount` values it returns, so the header total agrees with the rows beneath it — including multi-message assistant conversations (#559).
 
 ## [2026-08-13]
 
