@@ -220,6 +220,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cyclePhaseLuteal => 'Luteal';
 
   @override
+  String get cyclePhaseLate => 'Late';
+
+  @override
   String get logFor => 'Log for';
 
   @override
@@ -399,6 +402,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get profileAvgCycleLength => 'Avg Cycle Length';
+
+  @override
+  String get profileAvgBleeding => 'Avg Bleeding';
 
   @override
   String get profileAvgMentalHealth => 'Avg Mental Health';

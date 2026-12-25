@@ -62,7 +62,7 @@ Shown at the bottom of the insights page/screen.
 
 
 
-\## Flutter — PDF health report export
+\## Flutter \& Backend — PDF health report export
 
 > This report is an estimate based on self-logged data and is not a
 
@@ -72,7 +72,9 @@ Shown at the bottom of the insights page/screen.
 
 
 
-Appended to the end of every generated PDF health report.
+Appended to the end of every generated PDF health report, on both the
+Flutter client export and the backend `GET /api/v1/report/pdf` route
+(`services/report_service.py`).
 
 
 

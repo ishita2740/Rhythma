@@ -174,6 +174,48 @@ def test_summary_counts_every_category(seeded_user):
     assert by_key["rate_limits"]["recordCount"] == 2
 
 
+def test_summary_total_is_the_sum_of_the_category_counts(seeded_user):
+    """#559: the header total must equal the rows printed beneath it."""
+    summary = build_data_summary(USER_ID)
+    assert summary["totalRecords"] == sum(
+        c["recordCount"] for c in summary["categories"]
+    )
+
+
+def test_summary_total_counts_every_assistant_message(seeded_user):
+    """A multi-message conversation contributes its messages, not one doc."""
+    messages = [{"role": "user", "content": f"message {i}"} for i in range(5)]
+    fs.db.collection(CONVERSATIONS_COLLECTION).document(USER_ID).set(
+        {"user_id": USER_ID, "messages": messages}
+    )
+
+    summary = build_data_summary(USER_ID)
+    by_key = {c["key"]: c for c in summary["categories"]}
+
+    assert by_key["assistant_conversation"]["recordCount"] == 5
+    assert summary["totalRecords"] == sum(
+        c["recordCount"] for c in summary["categories"]
+    )
+    # 1 profile + 3 logs + 5 messages + 2 rate-limit docs
+    assert summary["totalRecords"] == 11
+
+
+def test_summary_total_with_no_conversation_messages(seeded_user):
+    """An empty conversation document must not add a record to the total."""
+    fs.db.collection(CONVERSATIONS_COLLECTION).document(USER_ID).set(
+        {"user_id": USER_ID, "messages": []}
+    )
+
+    summary = build_data_summary(USER_ID)
+    by_key = {c["key"]: c for c in summary["categories"]}
+
+    assert by_key["assistant_conversation"]["recordCount"] == 0
+    assert summary["totalRecords"] == sum(
+        c["recordCount"] for c in summary["categories"]
+    )
+    assert summary["totalRecords"] == 6
+
+
 def test_summary_reports_the_date_range_of_logs(seeded_user):
     logs = next(
         c for c in build_data_summary(USER_ID)["categories"] if c["key"] == "cycle_logs"

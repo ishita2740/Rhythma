@@ -61,6 +61,11 @@ joblib>=1.4
 # ── SMS (Twilio) ───────────────────────────────────────────
 twilio>=9.3
 
+# ── PDF Reports ────────────────────────────────────────────
+# Generates the six-month health report returned by
+# GET /api/v1/report/pdf (issue #228).
+reportlab>=4.2
+
 # ── Authentication ─────────────────────────────────────────
 python-jose[cryptography]>=3.3
 passlib[bcrypt]>=1.7.4
