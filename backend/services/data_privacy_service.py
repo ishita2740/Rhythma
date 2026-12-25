@@ -312,7 +312,7 @@ def build_data_summary(user_id: str) -> Dict[str, Any]:
         if field not in EXPORT_EXCLUDED_USER_FIELDS and user.get(field) not in (None, "")
     )
 
-    return {
+    summary = {
         "userId": user_id,
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "categories": [
@@ -395,14 +395,20 @@ def build_data_summary(user_id: str) -> Dict[str, Any]:
                 ),
             },
         ],
-        "totalRecords": (1 if user else 0)
-        + len(cycle_logs)
-        + (1 if message_count else 0)
-        + len(rate_limit_ids)
-        + len(consent_ids)
-        + access_count
-        + len(chat_links),
     }
+
+    # One source of truth (#559): the header total is the sum of the
+    # per-category counts printed beneath it. Computing it independently
+    # from the raw collections let the two disagree — the assistant
+    # conversation was counted as one document in the total but as
+    # `message_count` records in its own category row, so a user with a
+    # multi-message thread saw a total lower than the sum of the rows
+    # above it.
+    summary["totalRecords"] = sum(
+        category["recordCount"] for category in summary["categories"]
+    )
+
+    return summary
 
 
 def _as_date(value: Any) -> Optional[date]:

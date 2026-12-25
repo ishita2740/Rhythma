@@ -481,125 +481,6 @@ const SizedBox(height: 14),
       ),
     );
   }
-}
-
-class _MiniCard extends StatelessWidget {
-  final String label;
-  final String value;
-  final String delta;
-  final bool trendUp;
-  final Color color;
-  final IconData icon;
-
-  const _MiniCard({
-    required this.label,
-    required this.value,
-    required this.delta,
-    required this.trendUp,
-    required this.color,
-    required this.icon,
-  });
-
- @override
-Widget build(BuildContext context) {
-  return Semantics(
-    label: '$label, value $value, change $delta',
-    child: GlassCard(
-      padding: const EdgeInsets.all(16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Container(
-                width: 34,
-                height: 34,
-                decoration: BoxDecoration(
-                  color: color.withValues(alpha: 0.14),
-                  borderRadius: BorderRadius.circular(10),
-                ),
-                child: ExcludeSemantics(
-                  child: Icon(icon, color: color, size: 17),
-                ),
-              ),
-              Icon(
-                trendUp ? Icons.trending_up_rounded : Icons.trending_down_rounded,
-                size: 16,
-                color: color,
-              ),
-            ],
-          ),
-          const SizedBox(height: 12),
-          Text(
-            label,
-            style: TextStyle(
-              fontSize: 11,
-              color: RhythmaColors.mutedFg,
-            ),
-          ),
-          const SizedBox(height: 3),
-          Text(
-            value,
-            style: TextStyle(
-              fontSize: 18,
-              fontWeight: FontWeight.w700,
-              color: RhythmaColors.foreground,
-              height: 1,
-            ),
-          ),
-          if (delta.isNotEmpty) ...[
-            const SizedBox(height: 3),
-            Text(
-              delta,
-              style: TextStyle(fontSize: 10, color: color, fontWeight: FontWeight.w600),
-            ),
-          ],
-        ],
-      ),
-    ),
-  );
-}
-}
-
-class _SymptomBar extends StatelessWidget {
-  final String label;
-  final double fraction;
-  final Color color;
-
-  const _SymptomBar(this.label, this.fraction, this.color);
-
-  @override
-  Widget build(BuildContext context) {
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            Text(label,
-                style: TextStyle(
-                    fontSize: 13, fontWeight: FontWeight.w600, color: RhythmaColors.foreground)),
-            Text('${(fraction * 100).round()}%',
-                style: TextStyle(fontSize: 12, color: RhythmaColors.mutedFg)),
-          ],
-        ),
-        const SizedBox(height: 6),
-        Semantics(
-          label: '$label ${(fraction * 100).round()} percent',
-          child:ClipRRect(
-                  borderRadius: BorderRadius.circular(4),
-                  child: LinearProgressIndicator(
-                  value: fraction,
-                  minHeight: 8,
-                  backgroundColor: RhythmaColors.surfaceMuted,
-                  valueColor: AlwaysStoppedAnimation(color),
-             ),
-          ),
-        ),
-      ],
-    );
-  }
 
   void _showExportOptionsSheet(BuildContext screenContext, AppLocalizations l10n) {
     bool includeAi = false;
@@ -806,6 +687,126 @@ class _SymptomBar extends StatelessWidget {
       },
     );
   }
+}
+
+class _MiniCard extends StatelessWidget {
+  final String label;
+  final String value;
+  final String delta;
+  final bool trendUp;
+  final Color color;
+  final IconData icon;
+
+  const _MiniCard({
+    required this.label,
+    required this.value,
+    required this.delta,
+    required this.trendUp,
+    required this.color,
+    required this.icon,
+  });
+
+ @override
+Widget build(BuildContext context) {
+  return Semantics(
+    label: '$label, value $value, change $delta',
+    child: GlassCard(
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Container(
+                width: 34,
+                height: 34,
+                decoration: BoxDecoration(
+                  color: color.withValues(alpha: 0.14),
+                  borderRadius: BorderRadius.circular(10),
+                ),
+                child: ExcludeSemantics(
+                  child: Icon(icon, color: color, size: 17),
+                ),
+              ),
+              Icon(
+                trendUp ? Icons.trending_up_rounded : Icons.trending_down_rounded,
+                size: 16,
+                color: color,
+              ),
+            ],
+          ),
+          const SizedBox(height: 12),
+          Text(
+            label,
+            style: TextStyle(
+              fontSize: 11,
+              color: RhythmaColors.mutedFg,
+            ),
+          ),
+          const SizedBox(height: 3),
+          Text(
+            value,
+            style: TextStyle(
+              fontSize: 18,
+              fontWeight: FontWeight.w700,
+              color: RhythmaColors.foreground,
+              height: 1,
+            ),
+          ),
+          if (delta.isNotEmpty) ...[
+            const SizedBox(height: 3),
+            Text(
+              delta,
+              style: TextStyle(fontSize: 10, color: color, fontWeight: FontWeight.w600),
+            ),
+          ],
+        ],
+      ),
+    ),
+  );
+}
+}
+
+class _SymptomBar extends StatelessWidget {
+  final String label;
+  final double fraction;
+  final Color color;
+
+  const _SymptomBar(this.label, this.fraction, this.color);
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            Text(label,
+                style: TextStyle(
+                    fontSize: 13, fontWeight: FontWeight.w600, color: RhythmaColors.foreground)),
+            Text('${(fraction * 100).round()}%',
+                style: TextStyle(fontSize: 12, color: RhythmaColors.mutedFg)),
+          ],
+        ),
+        const SizedBox(height: 6),
+        Semantics(
+          label: '$label ${(fraction * 100).round()} percent',
+          child:ClipRRect(
+                  borderRadius: BorderRadius.circular(4),
+                  child: LinearProgressIndicator(
+                  value: fraction,
+                  minHeight: 8,
+                  backgroundColor: RhythmaColors.surfaceMuted,
+                  valueColor: AlwaysStoppedAnimation(color),
+             ),
+          ),
+        ),
+      ],
+    );
+  }
+
 }
 
 class _Rec extends StatelessWidget {
