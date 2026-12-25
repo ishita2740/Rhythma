@@ -241,6 +241,7 @@ Legend: ✅ **Done** (real, working, verified against source) · 🟡 **Partial*
 | Cycle logging (`POST /cycle/log`, history) | ✅ | Real Firestore persistence |
 | Quick-log (single-field upsert for Home screen tiles) | ✅ | Merged into the same log endpoint — partial payloads merge without overwriting other fields for that day |
 | Dashboard (`GET /dashboard`) | ✅ | Real stats from logged data |
+| PDF health report (`GET /api/v1/report/pdf`) | ✅ | Authenticated binary report of the last 6 months: MHS/CVI summary, cycle table, symptom bar chart, sleep/stress trend charts, canonical disclaimer from `docs/health-disclaimers.md` |
 | Insights / scores (`GET /insights/scores`) | ✅ | Calls the shared scoring service, which itself calls the CVI and MHS models — **these are exposed to the client**, not backend-only research code |
 | CVI model | ✅ | Trained XGBoost model shipped (`cvi_model.joblib`), heuristic fallback if the file is missing |
 | MHS model | 🟡 | Hand-written weighted composite, not the planned Logistic Regression ensemble; lifestyle sub-score defaults to a flat 70.0 until profile fields land (#112) |
