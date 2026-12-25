@@ -1,4 +1,72 @@
 {
+  "meta": {
+    "appName": "ছন্দ",
+    "home": {
+      "title": "ছন্দ",
+      "description": "আপোনাৰ চক্ৰটো এবাৰতে — আজি আপুনি ক’ত আছে, কি আহি আছে, আৰু আপোনাৰ নিজৰ লগবোৰে কি দেখুৱাইছে।"
+    },
+    "cycle": {
+      "title": "চক্ৰ",
+      "description": "আজিৰ পিৰিয়ড, প্ৰবাহ, মেজাজ আৰু লক্ষণসমূহ লগ কৰক, আৰু আপোনাৰ চক্ৰ কেলেণ্ডাৰ ব্ৰাউজ কৰক।"
+    },
+    "assistant": {
+      "title": "সহায়ক",
+      "description": "পিৰিয়ড, লক্ষণ আৰু প্ৰজনন স্বাস্থ্যৰ বিষয়ে সুধিব, আৰু উৎসৰ পৰা পোৱা চিকিৎসাৰ উল্লেখৰ ওপৰত ভিত্তি কৰি উত্তৰ লাভ কৰক।"
+    },
+    "insights": {
+      "title": "অন্তৰ্দৃষ্টি",
+      "description": "আপোনাৰ লগ কৰা চক্ৰসমূহে প্ৰকৃততে কি দেখুৱায় — গড় দৈৰ্ঘ্য, সামঞ্জস্যতা, আৰু লক্ষ্য কৰিবলগীয়া আৰ্হিসমূহ।"
+    },
+    "profile": {
+      "title": "ৰূপৰেখা",
+      "description": "আপোনাৰ চক্ৰৰ বিৱৰণ আৰু ব্যক্তিগত তথ্য।"
+    },
+    "settings": {
+      "title": "ছেটিংছ",
+      "description": "ভাষা, জাননী আৰু একাউণ্টৰ পছন্দসমূহ।"
+    },
+    "sharing": {
+      "title": "শ্বেয়াৰ কৰা",
+      "description": "কোনবোৰ স্বাস্থ্যসেৱা প্ৰদানকাৰীয়ে আপোনাৰ তথ্য চাব পাৰে বাছক, আৰু কোনে চাইছে চাওক।"
+    },
+    "sms": {
+      "title": "এছএমএছৰ সাৰাংশ",
+      "description": "আপুনি যেতিয়া অফলাইন থাকে তেতিয়াৰ বাবে, টেক্সট বাৰ্তাৰ দ্বাৰা আপোনাৰ চক্ৰৰ সাৰাংশ লওক।"
+    },
+    "login": {
+      "title": "চাইন ইন কৰক",
+      "description": "ছন্দত চাইন ইন কৰক।"
+    },
+    "register": {
+      "title": "একাউণ্ট সৃষ্টি কৰক",
+      "description": "আপোনাৰ Rhythma একাউণ্ট তৈয়াৰ কৰক।"
+    },
+    "notFound": {
+      "title": "পৃষ্ঠা পোৱা নগ'ল",
+      "description": "এই পৃষ্ঠাৰ অস্তিত্ব নাই।"
+    },
+    "providerDashboard": {
+      "title": "ৰোগীৰ ডেচব'ৰ্ড",
+      "description": "যিসকল ৰোগীয়ে তেওঁলোকৰ তথ্য আপোনাৰ সৈতে শ্বেয়াৰ কৰিছে।"
+    },
+    "providerPatient": {
+      "title": "ৰোগী",
+      "description": "এই ৰোগীয়ে আপোনাৰ সৈতে শ্বেয়াৰ কৰা চক্ৰৰ তথ্য।"
+    },
+    "providerLogin": {
+      "title": "প্ৰদানকাৰী চাইন ইন কৰক",
+      "description": "ছন্দ প্ৰদানকাৰী ডেচব'ৰ্ডত চাইন ইন কৰক।"
+    },
+    "providerRegister": {
+      "title": "প্ৰদানকাৰীৰ পঞ্জীয়ন",
+      "description": "ৰিদমত স্বাস্থ্যসেৱা প্ৰদানকাৰী হিচাপে পঞ্জীয়ন কৰক।"
+    }
+  },
+  "a11y": {
+    "skipToContent": "বিষয়বস্তুলৈ যাওক",
+    "scrollToTop": "ওপৰলৈ স্ক্ৰল কৰক",
+    "navigatedTo": "{{page}} পৃষ্ঠা"
+  },
   "auth": {
     "loginTitle": "Rhythma ত লগ ইন কৰক",
     "registerTitle": "আপোনাৰ একাউণ্ট সৃষ্টি কৰক",
@@ -55,6 +123,9 @@
     "nextPeriod": "পৰৱৰ্তী ঋতুস্ৰাৱ",
     "days": "দিন",
     "fertileWindow": "গৰ্ভধাৰণৰ সম্ভাৱনা থকা সময় + উচ্চ শক্তি",
+    "fertileWindowDisclaimer": "এইটো আপোনাৰ লগ কৰা তথ্যৰ ওপৰত ভিত্তি কৰি কৰা অনুমান, চিকিৎসা বা গৰ্ভনিৰোধৰ পৰামৰ্শৰ ওপৰত ভিত্তি কৰি নহয়।",
+    "avgCycle": "গড় চক্ৰ",
+    "bleeding": "ৰক্তক্ষৰণ",
     "sleep": "টোপনি",
     "assistantTitle": "AI এছিছটেণ্ট",
     "assistantSubtitle": "আপোনাৰ ব্যক্তিগত স্বাস্থ্য সতীৰ্থ",
@@ -68,10 +139,7 @@
     "insightTitle": "আপোনাৰ ঋতুচক্ৰৰ এক আভাস",
     "failedToLoad": "ল'ড কৰাত ব্যৰ্থ",
     "logged": "{{label}} ল'গ কৰা হ'ল",
-    "savedOffline": "চাৰ্ভাৰৰ সৈতে সংযোগ কৰিব পৰা নগ'ল। অনুগ্ৰহ কৰি পুনৰ চেষ্টা কৰক।",
-    "fertileWindowDisclaimer": "This is an estimate based on your logged data, not medical or contraceptive advice.",
-    "avgCycle": "Avg Cycle",
-    "bleeding": "Bleeding"
+    "savedOffline": "চাৰ্ভাৰৰ সৈতে সংযোগ কৰিব পৰা নগ'ল। অনুগ্ৰহ কৰি পুনৰ চেষ্টা কৰক।"
   },
   "quickLog": {
     "none": "নাই",
@@ -115,8 +183,38 @@
     "nausea": "বমি ভাব",
     "acne": "শালমইনা",
     "backPain": "পিঠিৰ বিষ",
-    "loadFailed": "Couldn't load your logs for this month.",
-    "retry": "Try again"
+    "loadFailed": "এই মাহৰ বাবে আপোনাৰ লগসমূহ লোড কৰিব পৰা নাই।",
+    "retry": "আকৌ এবাৰ চেষ্টা কৰক"
+  },
+  "prediction": {
+    "outlookLabel": "চক্ৰৰ দৃষ্টিভংগী",
+    "cycleDay": "চাইকেল দিন",
+    "estimatedLength": "Est. দৈৰ্ঘ্য",
+    "overdueLabel": "পিৰিয়ড দেৰি হৈছে",
+    "daysLate": "{{count}} দিন পলমকৈ",
+    "dueToday": "আজি আশা কৰা হৈছে",
+    "range": "{{from}} আৰু {{to}}ৰ মাজত",
+    "ovulation": "ডিম্বাণু নিঃসৰণ প্ৰায় {{date}} বুলি অনুমান কৰা হৈছে।",
+    "fertileWindow": "উৰ্বৰ খিৰিকী {{from}} – {{to}} (আনুমানিক, গৰ্ভনিৰোধক নহয়)",
+    "upcoming": "লগতে আশা কৰা হৈছে",
+    "phase": {
+      "period": "সময়কাল",
+      "follicular": "ফোলিকুলাৰ",
+      "ovulation": "ডিম্বাণু নিঃসৰণ",
+      "luteal": "লুটিয়াল",
+      "late": "দীঘলীয়াকৈ দৌৰি থকা",
+      "unknown": "পৰ্যাপ্ত তথ্য নাই"
+    },
+    "confidence": {
+      "high": "উচ্চ আত্মবিশ্বাস",
+      "medium": "মধ্যমীয়া আত্মবিশ্বাস",
+      "low": "আত্মবিশ্বাস কম"
+    },
+    "source": {
+      "logged_history": "আপোনাৰ লগ কৰা চক্ৰসমূহৰ ওপৰত ভিত্তি কৰি",
+      "declared_cycle_length": "আপুনি প্ৰৱেশ কৰা চক্ৰৰ দৈৰ্ঘ্যৰ ওপৰত ভিত্তি কৰি",
+      "population_default": "এটা সাধাৰণ ২৮ দিনৰ চক্ৰৰ ওপৰত ভিত্তি কৰি — এইটো আপোনাৰ কৰিবলৈ এটা পিৰিয়ড লগ কৰক"
+    }
   },
   "assistant": {
     "title": "AI এছিছটেণ্ট",
@@ -131,43 +229,45 @@
     "suggest5": "মই মোৰ ডিম্বক্ষৰণ কেনেকৈ ট্ৰেক কৰিম?",
     "errorPrefix": "ত্ৰুটি",
     "disclaimer": "অনুগ্ৰহ কৰি চিকিৎসা পৰামৰ্শৰ বাবে এজন স্বাস্থ্যসেৱা পেছাদাৰীৰ পৰামৰ্শ লওক।",
-    "rateLimited": "আপুনি অতি সোনকালে মেছেজ পঠিয়াইছে। অনুগ্ৰহ কৰি অলপ অপেক্ষা কৰক।"
+    "rateLimited": "আপুনি অতি সোনকালে মেছেজ পঠিয়াইছে। অনুগ্ৰহ কৰি অলপ অপেক্ষা কৰক।",
+    "storedOnDevice": "এই কথোপকথন এই ডিভাইচত ৰখা হয় আৰু আপুনি লগ আউট কৰাৰ সময়ত পৰিষ্কাৰ কৰা হয়।",
+    "clearConversation": "স্পষ্ট কথা-বতৰা"
   },
   "insights": {
     "title": "অন্তৰ্দৃষ্টি",
     "subtitle": "আপোনাৰ স্বাস্থ্যৰ এক আভাস",
     "notEnoughData": "ব্যক্তিগত অন্তৰ্দৃষ্টি আনলক কৰিবলৈ কেইটামান ঋতুচক্ৰ ল'গ কৰক।",
-    "loadError": "আপোনাৰ অন্তৰ্দৃষ্টি ল'ড কৰিব পৰা নগ'ল।",
-    "cycleStatsLabel": "Cycle stats",
-    "avgCycleLength": "Avg cycle length",
-    "cyclesAnalyzed": "Cycles analyzed",
-    "consistencyLabel": "Cycle consistency",
+    "cycleStatsLabel": "চক্ৰৰ পৰিসংখ্যা",
+    "avgCycleLength": "গড় চক্ৰৰ দৈৰ্ঘ্য",
+    "cyclesAnalyzed": "বিশ্লেষণ কৰা চক্ৰসমূহ",
+    "consistencyLabel": "চক্ৰৰ সামঞ্জস্যতা",
     "consistency": {
       "unknown": {
-        "pill": "Not enough data",
-        "description": "Log a couple more cycles to see how consistent your cycle length has been."
+        "pill": "পৰ্যাপ্ত তথ্য নাই",
+        "description": "আপোনাৰ চক্ৰৰ দৈৰ্ঘ্য কিমান সামঞ্জস্যপূৰ্ণ হৈছে চাবলৈ আৰু দুটামান চক্ৰ লগ কৰক।"
       },
       "consistent": {
-        "pill": "Consistent",
-        "description": "Your cycle length has stayed within a few days across your recent cycles."
+        "pill": "অবিচলিত",
+        "description": "আপোনাৰ চক্ৰৰ দৈৰ্ঘ্য আপোনাৰ শেহতীয়া চক্ৰসমূহৰ মাজেৰে কেইদিনমানৰ ভিতৰতে থাকি গৈছে।"
       },
       "slightly_variable": {
-        "pill": "Slightly variable",
-        "description": "Your cycle length has varied a bit across your recent cycles."
+        "pill": "অলপ পৰিৱৰ্তনশীল",
+        "description": "আপোনাৰ চক্ৰৰ দৈৰ্ঘ্য আপোনাৰ শেহতীয়া চক্ৰসমূহৰ মাজেৰে অলপ ভিন্ন হৈছে।"
       },
       "variable": {
-        "pill": "Variable",
-        "description": "Your cycle length has varied noticeably across your recent cycles."
+        "pill": "ভেৰিয়েবল",
+        "description": "আপোনাৰ শেহতীয়া চক্ৰসমূহৰ মাজেৰে আপোনাৰ চক্ৰৰ দৈৰ্ঘ্য লক্ষণীয়ভাৱে ভিন্ন হৈছে।"
       }
     },
-    "observationsLabel": "What your logs show",
-    "noObservations": "Nothing stands out in your recent logs — everything looks consistent with your own patterns.",
+    "observationsLabel": "আপোনাৰ লগবোৰে কি দেখুৱায়",
+    "noObservations": "আপোনাৰ শেহতীয়া লগসমূহত একোৱেই থিয় নহয় — সকলো আপোনাৰ নিজৰ আৰ্হিৰ সৈতে সামঞ্জস্যপূৰ্ণ দেখা যায়।",
     "severity": {
-      "info": "Info",
-      "attention": "Worth noting",
-      "seek_care": "Consider medical advice"
+      "info": "তথ্য",
+      "attention": "মন কৰিবলগীয়া",
+      "seek_care": "চিকিৎসাৰ পৰামৰ্শৰ কথা চিন্তা কৰক"
     },
-    "disclaimer": "These insights are based on the information you log and are intended for personal tracking only. They are not a medical diagnosis and should not replace advice from a qualified healthcare professional."
+    "disclaimer": "এই অন্তৰ্দৃষ্টিসমূহ আপুনি লগ কৰা তথ্যৰ ওপৰত ভিত্তি কৰি কৰা হৈছে আৰু কেৱল ব্যক্তিগত অনুসৰণৰ বাবে উদ্দেশ্য কৰা হৈছে। এইবোৰ কোনো চিকিৎসা নিদান নহয় আৰু যোগ্য স্বাস্থ্যসেৱা পেছাদাৰীৰ পৰামৰ্শৰ ঠাই ল’ব নালাগে।",
+    "loadError": "আপোনাৰ অন্তৰ্দৃষ্টি ল'ড কৰিব পৰা নগ'ল।"
   },
   "profile": {
     "title": "প্ৰফাইল",
@@ -178,6 +278,7 @@
     "ovulation": "ডিম্বক্ষৰণ পৰ্যায়",
     "luteal": "লুটিয়েল পৰ্যায়",
     "avgCycleLength": "গড় ঋতুচক্ৰৰ দৈৰ্ঘ্য",
+    "avgBleeding": "গড় ৰক্তক্ষৰণ",
     "cycleVariability": "ঋতুচক্ৰৰ পৰিৱৰ্তনশীলতা",
     "lastCycleLength": "যোৱা ঋতুচক্ৰৰ দৈৰ্ঘ্য",
     "editInfo": "তথ্য সলনি কৰক",
@@ -190,8 +291,31 @@
     "nameRequired": "নাম প্ৰয়োজন",
     "ageInvalid": "বয়স 10 ৰ পৰা 120 ৰ ভিতৰত হ'ব লাগিব",
     "cycleInvalid": "ঋতুচক্ৰৰ দৈৰ্ঘ্য 15 ৰ পৰা 45 ৰ ভিতৰত হ'ব লাগিব",
-    "avgBleeding": "Avg bleeding",
-    "days": "days"
+    "days": "দিন"
+  },
+  "privacy": {
+    "title": "আপোনাৰ ডাটা",
+    "subtitle": "আপোনাৰ একাউণ্টৰ বিষয়ে ৰিদমাই জমা কৰা সকলো বস্তু, আৰু ইয়াৰ সৈতে আপুনি কি কৰিব পাৰে।",
+    "loadError": "আপোনাৰ একাউণ্টৰ বাবে যি সংৰক্ষণ কৰা হৈছে লোড কৰিব পৰা নগ'ল। অনুগ্ৰহ কৰি পুনৰ চেষ্টা কৰক।",
+    "storedLabel": "কি জমা হৈ থাকে",
+    "storedTotal": "মুঠতে {{count}} ৰেকৰ্ড।",
+    "dateRange": "{{from}} ৰ পৰা {{to}} লৈ",
+    "fields": "পথাৰ",
+    "exportLabel": "আপোনাৰ ডাটা ডাউনলোড কৰক",
+    "exportBody": "চাৰ্ভাৰত থকা সকলো বস্তুৰ সম্পূৰ্ণ কপি। JSON ফাইলটো হৈছে সম্পূৰ্ণ বাণ্ডল; CSV এ আপোনাৰ চক্ৰ লগসমূহ এটা প্ৰপত্ৰত ৰাখে স্প্ৰেডশ্বীট আৰু অন্য ট্ৰেকাৰসমূহে পঢ়িব পাৰে।",
+    "exportJson": "JSON ডাউনলোড কৰক",
+    "exportCsv": "CSV ডাউনলোড কৰক",
+    "exportReady": "{{filename}} হিচাপে সংৰক্ষণ কৰা হৈছে",
+    "exportError": "ডাউনলোডটো প্ৰস্তুত কৰিব পৰা নগ’ল। অনুগ্ৰহ কৰি পুনৰ চেষ্টা কৰক।",
+    "deleteLabel": "আপোনাৰ একাউণ্ট মচি পেলাওক",
+    "deleteBody": "ই আপোনাৰ চক্ৰ লগসমূহ, আলেখ্যন আৰু সহায়ক কথোপকথন স্থায়ীভাৱে আঁতৰায়। ইয়াক বাতিল কৰিব নোৱাৰি।",
+    "deleteStart": "মোৰ একাউণ্টটো মচি পেলাওক",
+    "deleteConfirm": "সকলো মচি পেলাওক",
+    "deleteError": "আপোনাৰ একাউণ্টটো মচি পেলোৱা হোৱা নাছিল। একো আঁতৰোৱা হোৱা নাই — অনুগ্ৰহ কৰি পুনৰ চেষ্টা কৰক।",
+    "willDelete": "{{count}} × {{label}}",
+    "exportFirst": "যদি আপুনি এটা কপি ৰাখিব বিচাৰে তেন্তে প্ৰথমে আপোনাৰ তথ্য ডাউনলোড কৰক — এইটো আপোনাৰ শেষ সুযোগ।",
+    "typeToConfirm": "নিশ্চিত কৰিবলৈ {{word}} লিখক",
+    "backToSettings": "ছেটিংছলৈ উভতি যাওক"
   },
   "settings": {
     "title": "ছেটিংছ",
@@ -210,7 +334,9 @@
     "telugu": "তেলুগু",
     "marathi": "মাৰাঠী",
     "kannada": "কানাড়া",
-    "malayalam": "মালায়ালম"
+    "malayalam": "মালায়ালম",
+    "dataPrivacy": "আপোনাৰ ডাটা",
+    "dataPrivacySubtitle": "কি সংৰক্ষণ কৰা হৈছে চাওক, ইয়াক ডাউনলোড কৰক, বা আপোনাৰ একাউণ্ট মচি পেলাওক"
   },
   "sms": {
     "title": "SMS ৰ সাৰাংশসমূহ",
@@ -260,6 +386,7 @@
     "cvi": "CVI",
     "cyclesLogged": "{{count}} ঋতুচক্ৰ",
     "viewPatient": "ৰোগী চাওক",
+    "loadMore": "অধিক ৰোগী লোড কৰক",
     "loadError": "আপোনাৰ ৰোগীসকলক ল'ড কৰিব পৰা নগ'ল।"
   },
   "providerPatient": {
@@ -301,14 +428,14 @@
     "empty": "আপুনি এতিয়ালৈকে কাৰো সৈতে আপোনাৰ তথ্য শ্বেয়াৰ কৰা নাই।",
     "grantedOn": "{{date}} ৰ পৰা শ্বেয়াৰ কৰা হৈছে",
     "loadError": "আপোনাৰ শ্বেয়াৰিং ছেটিংছ ল'ড কৰিব পৰা নগ'ল।",
-    "accessLogTitle": "Who has viewed your data",
-    "accessLogSubtitle": "A record of every time a provider opened your records. Rhythma never stores a copy of what they saw.",
-    "accessLogEmpty": "No provider has viewed your data yet.",
-    "viewedFullRecord": "Opened your full record",
-    "viewedSummaryCard": "Saw your summary card",
-    "neverViewed": "Has not viewed your data yet",
-    "viewedSummary": "Viewed {{count}} times · last on {{date}}",
-    "unknownProvider": "A provider who has since closed their account"
+    "accessLogTitle": "আপোনাৰ ডাটা কোনে চাইছে",
+    "accessLogSubtitle": "প্ৰতিবাৰ এটা প্ৰদানকাৰীয়ে আপোনাৰ ৰেকৰ্ডসমূহ খোলাৰ এটা ৰেকৰ্ড। ছন্দই কেতিয়াও তেওঁলোকে দেখাৰ প্ৰতিলিপি জমা নকৰে।",
+    "accessLogEmpty": "কোনো প্ৰদানকাৰীয়ে আপোনাৰ তথ্য এতিয়াও চোৱা নাই।",
+    "viewedFullRecord": "আপোনাৰ সম্পূৰ্ণ ৰেকৰ্ড খুলিলে",
+    "viewedSummaryCard": "আপোনাৰ সাৰাংশ কাৰ্ডখন দেখিলোঁ",
+    "neverViewed": "আপোনাৰ তথ্য এতিয়াও চোৱা নাই",
+    "viewedSummary": "{{count}} বার দেখা গৈছে · শেষ {{date}} তাৰিখে",
+    "unknownProvider": "এজন প্ৰদানকাৰী যিয়ে তেতিয়াৰ পৰা তেওঁলোকৰ একাউণ্ট বন্ধ কৰি দিছে"
   },
   "errors": {
     "boundaryTitle": "এই স্ক্ৰীণত কিবা এটা সমস্যা হৈছে",
@@ -318,5 +445,63 @@
     "requestId": "ৰেফাৰেন্স",
     "notFoundTitle": "এই পৃষ্ঠাটো নাই",
     "notFoundBody": "লিংকটো পুৰণি হ'ব পাৰে, বা ঠিকনাত কিবা ভুল থাকিব পাৰে।"
+  },
+  "observations": {
+    "insufficient_data": {
+      "title": "আপোনাৰ আৰ্হিসমূহ চাবলৈ লগিং কৰি ৰাখক",
+      "body": "আপুনি এতিয়ালৈকে {{logged_cycles}} লগ কৰিছে। এবাৰ তুলনা কৰিবলৈ {{needed}} চক্ৰ থাকিলে, এই পৃষ্ঠাই আপোনাৰ নিজৰ আৰ্হিসমূহ বৰ্ণনা কৰিব পাৰে।"
+    },
+    "no_recent_period_logged": {
+      "title": "শেহতীয়াকৈ কোনো সময়সীমা লগ কৰা হোৱা নাই",
+      "body": "আপোনাৰ শেষ লগ কৰা সময়সীমা আৰম্ভ হৈছিল {{days_since_last_start}} দিনৰ আগতে। যদি তেতিয়াৰ পৰা এটা পিৰিয়ড হৈছে, তেন্তে ইয়াক কেৱল লগিংৰ প্ৰয়োজন হ'ব পাৰে। যদি নহয়, তেন্তে অনুগ্ৰহ কৰি এজন যোগ্য স্বাস্থ্যসেৱা পেছাদাৰীৰ সৈতে কথা পতাৰ কথা চিন্তা কৰক।"
+    },
+    "prolonged_bleeding": {
+      "title": "সাধাৰণতকৈ বেছি সময়",
+      "body": "আপুনি {{start_date}} ৰ পৰা আৰম্ভ কৰি ৰক্তক্ষৰণৰ {{bleeding_days}} দিন লগ কৰিলে। অনুগ্ৰহ কৰি এজন যোগ্য স্বাস্থ্যসেৱা পেছাদাৰীৰ সৈতে কথা পতাৰ কথা চিন্তা কৰক।"
+    },
+    "repeated_heavy_flow": {
+      "title": "শেহতীয়াকৈ এবাৰতকৈ অধিক গধুৰ প্ৰবাহ লগ হৈছে",
+      "body": "আপুনি আপোনাৰ শেষৰ {{window}} লগ কৰা চক্ৰসমূহৰ {{heavy_cycles}}ত আপোনাৰ প্ৰবাহক গধুৰ বুলি বৰ্ণনা কৰিছে। যদি এইটো আপোনাৰ বাবে স্বাভাৱিকতকৈ বেলেগ অনুভৱ হয়, তেন্তে স্বাস্থ্যসেৱা পেছাদাৰী এজনৰ আগত উল্লেখ কৰাটো ভাল।"
+    },
+    "short_cycle_observed": {
+      "title": "বেছিভাগতকৈ চুটি চক্ৰ",
+      "body": "আপোনাৰ শেহতীয়া এটা চক্ৰ আছিল {{shortest_cycle_days}} দিন, যিটো বেছিভাগ চক্ৰই চলি থকা {{threshold_days}} দিনতকৈ চুটি। যদি আপোনাৰ বাবে এইটো নতুন, তেন্তে আপোনাৰ পৰৱৰ্তী চেক-আপত ইয়াৰ উল্লেখ কৰাৰ কথা চিন্তা কৰক।"
+    },
+    "long_cycle_observed": {
+      "title": "বেছিভাগতকৈ দীঘলীয়া চক্ৰ",
+      "body": "আপোনাৰ শেহতীয়া এটা চক্ৰ আছিল {{longest_cycle_days}} দিন, যিটো বেছিভাগ চক্ৰৰ ভিতৰত থকা {{threshold_days}} দিনতকৈ বেছি। যদি আপোনাৰ বাবে এইটো নতুন, তেন্তে আপোনাৰ পৰৱৰ্তী চেক-আপত ইয়াৰ উল্লেখ কৰাৰ কথা চিন্তা কৰক।"
+    },
+    "variable_cycle_lengths": {
+      "title": "আপোনাৰ চক্ৰৰ দৈৰ্ঘ্য ভিন্ন হৈছে",
+      "body": "আপোনাৰ শেষৰ {{cycles_compared}} চক্ৰসমূহৰ ভিতৰত আপোনাৰ চক্ৰৰ দৈৰ্ঘ্য {{shortest_cycle_days}}ৰ পৰা {{longest_cycle_days}} দিনলৈকে হৈছে। যদি এইটো আপোনাৰ বাবে স্বাভাৱিকতকৈ পৃথক অনুভৱ হয়, বা আপোনাৰ কোনো চিন্তা আছে, তেন্তে স্বাস্থ্যসেৱা পেছাদাৰীৰ সৈতে এই বিষয়ে আলোচনা কৰাৰ কথা চিন্তা কৰক।"
+    },
+    "period_later_than_usual": {
+      "title": "আপোনাৰ সাধাৰণ চক্ৰতকৈ পিছত দৌৰা",
+      "body": "আপোনাৰ বৰ্তমানৰ চক্ৰৰ দিন {{current_cycle_day}}, আৰু আপোনাৰ শেহতীয়া গড় {{average_cycle_days}} দিন। দৈনন্দিন বহু কাৰণত চক্ৰৰ ভিন্নতা থাকে।"
+    },
+    "symptom_increase": {
+      "title": "অধিক লক্ষণে এই চক্ৰটো লগ কৰিলে",
+      "body": "আপুনি এই চক্ৰত {{latest_symptom_count}} ​​লক্ষণ লগ কৰিলে, আপোনাৰ পূৰ্বৰ {{cycles_compared}} চক্ৰত গড়ে {{previous_average}} ৰ তুলনাত।"
+    },
+    "sustained_high_stress": {
+      "title": "শেহতীয়াকৈ মানসিক চাপ বেছি হৈছে",
+      "body": "আপোনাৰ লগ কৰা মানসিক চাপে আপোনাৰ শেষৰ {{entries}} প্ৰৱেশৰ গড় {{scale_max}} ৰ ভিতৰত {{average_stress}} ​​হৈছে।"
+    },
+    "short_sleep_trend": {
+      "title": "টোপনি চুটি ফালে হৈ আহিছে",
+      "body": "আপুনি আপোনাৰ শেষৰ {{entries}} প্ৰৱেশসমূহত গড়ে {{average_sleep_hours}} ঘণ্টাৰ টোপনিৰ ল'গ কৰিছে।"
+    },
+    "severe_pain_pattern": {
+      "title": "বিষৰ লক্ষণ বাৰে বাৰে লগ হৈছিল",
+      "body": "আপুনি আপোনাৰ শেষৰ {{window}} চক্ৰৰ {{pain_cycles}} ত বিষ-সম্পৰ্কীয় লক্ষণসমূহ লগ কৰিছিল। যদি আপুনি তীব্ৰ বা স্থায়ী বিষ অনুভৱ কৰি আছে, তেন্তে অনুগ্ৰহ কৰি এজন যোগ্য স্বাস্থ্যসেৱা পেছাদাৰীৰ পৰামৰ্শ লওক।"
+    },
+    "repeated_heavy_flow_concern": {
+      "title": "প্ৰচণ্ড ৰক্তক্ষৰণ হ’লে চিকিৎসাৰ প্ৰয়োজন হ’ব পাৰে",
+      "body": "আপুনি আপোনাৰ শেষৰ {{window}} লগ কৰা চক্ৰসমূহৰ {{heavy_cycles}}ত আপোনাৰ প্ৰবাহক গধুৰ বুলি বৰ্ণনা কৰিছে। অতি গধুৰ বা দীৰ্ঘদিনীয়া ৰক্তক্ষৰণ কেতিয়াবা পৰীক্ষাৰ প্ৰয়োজন হোৱা লক্ষণ হ’ব পাৰে। অনুগ্ৰহ কৰি এজন যোগ্য স্বাস্থ্যসেৱা পেছাদাৰীৰ পৰামৰ্শ লওক।"
+    },
+    "frequent_bleeding_pattern": {
+      "title": "শেহতীয়াকৈ চক্ৰবোৰ সাধাৰণতকৈ চুটি হৈছে",
+      "body": "আপোনাৰ শেষৰ {{consecutive_short_cycles}} চক্ৰবোৰ {{threshold_days}} দিনতকৈ কম হৈছে। সঘনাই বা ওচৰৰ ব্যৱধানত কেতিয়াবা চিকিৎসাৰ প্ৰয়োজন হ’ব পাৰে। অনুগ্ৰহ কৰি এজন যোগ্য স্বাস্থ্যসেৱা পেছাদাৰীৰ পৰামৰ্শ লওক।"
+    }
   }
 }

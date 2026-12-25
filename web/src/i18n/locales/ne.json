@@ -1,4 +1,72 @@
 {
+  "meta": {
+    "appName": "लय",
+    "home": {
+      "title": "लय",
+      "description": "तपाईंको चक्र एक नजरमा — तपाईं आज कहाँ हुनुहुन्छ, के आउँदैछ, र तपाईंको आफ्नै लगहरूले के देखाउँछ।"
+    },
+    "cycle": {
+      "title": "साइकल",
+      "description": "आजको अवधि, प्रवाह, मुड र लक्षणहरू लग गर्नुहोस्, र आफ्नो चक्र क्यालेन्डर ब्राउज गर्नुहोस्।"
+    },
+    "assistant": {
+      "title": "सहायक",
+      "description": "अवधि, लक्षण र प्रजनन स्वास्थ्य बारे सोध्नुहोस्, र स्रोत चिकित्सा सन्दर्भहरूमा आधारित जवाफ प्राप्त गर्नुहोस्।"
+    },
+    "insights": {
+      "title": "अन्तर्दृष्टिहरू",
+      "description": "तपाईंको लग गरिएको चक्रले वास्तवमा के देखाउँछ — औसत लम्बाइ, स्थिरता, र ढाँचाहरू ध्यान दिन लायक।"
+    },
+    "profile": {
+      "title": "प्रोफाइल",
+      "description": "तपाईंको चक्र विवरण र व्यक्तिगत जानकारी।"
+    },
+    "settings": {
+      "title": "सेटिङहरू",
+      "description": "भाषा, सूचनाहरू र खाता प्राथमिकताहरू।"
+    },
+    "sharing": {
+      "title": "साझेदारी गर्दै",
+      "description": "कुन स्वास्थ्य सेवा प्रदायकहरूले तपाईंको डेटा हेर्न सक्छन् छनौट गर्नुहोस्, र कसले हेरेको छ हेर्नुहोस्।"
+    },
+    "sms": {
+      "title": "एसएमएस सारांश",
+      "description": "तपाईं अफलाइन हुँदाको लागि पाठ सन्देश मार्फत आफ्नो चक्र सारांश प्राप्त गर्नुहोस्।"
+    },
+    "login": {
+      "title": "साइन इन गर्नुहोस्",
+      "description": "Rhythma मा साइन इन गर्नुहोस्।"
+    },
+    "register": {
+      "title": "खाता सिर्जना गर्नुहोस्",
+      "description": "आफ्नो Rhythma खाता सिर्जना गर्नुहोस्।"
+    },
+    "notFound": {
+      "title": "पृष्ठ फेला परेन",
+      "description": "यो पृष्ठ अवस्थित छैन।"
+    },
+    "providerDashboard": {
+      "title": "रोगी ड्यासबोर्ड",
+      "description": "बिरामीहरू जसले तपाइँसँग आफ्नो डाटा साझा गरेका छन्।"
+    },
+    "providerPatient": {
+      "title": "बिरामी",
+      "description": "यो रोगीले तपाईसँग साझा गरेको साइकल डेटा।"
+    },
+    "providerLogin": {
+      "title": "प्रदायक साइन इन",
+      "description": "रिदमा प्रदायक ड्यासबोर्डमा साइन इन गर्नुहोस्।"
+    },
+    "providerRegister": {
+      "title": "प्रदायक दर्ता",
+      "description": "Rhythma मा स्वास्थ्य सेवा प्रदायकको रूपमा दर्ता गर्नुहोस्।"
+    }
+  },
+  "a11y": {
+    "skipToContent": "सामग्रीमा जानुहोस्",
+    "scrollToTop": "शीर्षमा स्क्रोल गर्नुहोस्",
+    "navigatedTo": "{{page}} पृष्ठ"
+  },
   "auth": {
     "loginTitle": "Rhythma मा लग इन गर्नुहोस्",
     "registerTitle": "आफ्नो खाता सिर्जना गर्नुहोस्",
@@ -55,6 +123,9 @@
     "nextPeriod": "अर्को महिनावारी",
     "days": "दिन",
     "fertileWindow": "प्रजनन विन्डो + उच्च ऊर्जा",
+    "fertileWindowDisclaimer": "यो तपाईंको लग गरिएको डाटामा आधारित अनुमान हो, चिकित्सा वा गर्भनिरोधक सल्लाह होइन।",
+    "avgCycle": "औसत साइकल",
+    "bleeding": "रक्तश्राव",
     "sleep": "निद्रा",
     "assistantTitle": "AI सहायक",
     "assistantSubtitle": "तपाईंको व्यक्तिगत स्वास्थ्य साथी",
@@ -68,10 +139,7 @@
     "insightTitle": "एक नजरमा तपाईंको साइकल",
     "failedToLoad": "लोड गर्न असफल",
     "logged": "{{label}} लग गरियो",
-    "savedOffline": "सर्भरसँग जडान गर्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।",
-    "fertileWindowDisclaimer": "This is an estimate based on your logged data, not medical or contraceptive advice.",
-    "avgCycle": "Avg Cycle",
-    "bleeding": "Bleeding"
+    "savedOffline": "सर्भरसँग जडान गर्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।"
   },
   "quickLog": {
     "none": "केहि छैन",
@@ -115,8 +183,38 @@
     "nausea": "वाकवाकी",
     "acne": "अनुहारमा दाग",
     "backPain": "ढाड दुखाइ",
-    "loadFailed": "Couldn't load your logs for this month.",
-    "retry": "Try again"
+    "loadFailed": "यस महिनाको लागि तपाईंको लगहरू लोड गर्न सकिएन।",
+    "retry": "पुन: प्रयास गर्नुहोस्"
+  },
+  "prediction": {
+    "outlookLabel": "साइकल दृष्टिकोण",
+    "cycleDay": "साइकल दिन",
+    "estimatedLength": "अनुमानित लम्बाइ",
+    "overdueLabel": "अवधि ढिलो छ",
+    "daysLate": "{{count}} दिन ढिलो",
+    "dueToday": "आज अपेक्षित",
+    "range": "{{from}} र {{to}} बीच",
+    "ovulation": "{{date}} वरिपरि अनुमानित ओभुलेशन",
+    "fertileWindow": "उर्वर विन्डो {{from}} – {{to}} (अनुमान, गर्भनिरोधक होइन)",
+    "upcoming": "पनि अपेक्षा गरिएको छ",
+    "phase": {
+      "period": "अवधि",
+      "follicular": "फोलिक्युलर",
+      "ovulation": "ओभुलेसन",
+      "luteal": "लुटेल",
+      "late": "लामो दौडिरहेको छ",
+      "unknown": "पर्याप्त डाटा छैन"
+    },
+    "confidence": {
+      "high": "उच्च आत्मविश्वास",
+      "medium": "मध्यम आत्मविश्वास",
+      "low": "कम आत्मविश्वास"
+    },
+    "source": {
+      "logged_history": "तपाईँको लग गरिएको चक्रमा आधारित",
+      "declared_cycle_length": "तपाईंले प्रविष्ट गर्नुभएको चक्र लम्बाइमा आधारित",
+      "population_default": "सामान्य 28-दिनको चक्रमा आधारित - यसलाई आफ्नो बनाउनको लागि अवधि लग गर्नुहोस्"
+    }
   },
   "assistant": {
     "title": "AI सहायक",
@@ -131,43 +229,45 @@
     "suggest5": "म मेरो ओभ्युलेसन कसरी ट्र्याक गर्न सक्छु?",
     "errorPrefix": "त्रुटि",
     "disclaimer": "कृपया चिकित्सा सल्लाहको लागि स्वास्थ्य सेवा पेशेवरसँग परामर्श लिनुहोस्।",
-    "rateLimited": "तपाईंले धेरै छिटो सन्देशहरू पठाउँदै हुनुहुन्छ। कृपया एक क्षण पर्खनुहोस्।"
+    "rateLimited": "तपाईंले धेरै छिटो सन्देशहरू पठाउँदै हुनुहुन्छ। कृपया एक क्षण पर्खनुहोस्।",
+    "storedOnDevice": "यो वार्तालाप यस यन्त्रमा राखिन्छ र तपाईंले लग आउट गर्दा खाली गरिन्छ।",
+    "clearConversation": "स्पष्ट कुराकानी"
   },
   "insights": {
     "title": "इनसाइट्स",
     "subtitle": "एक नजरमा तपाईंको स्वास्थ्य",
     "notEnoughData": "व्यक्तिगत इनसाइटहरू अनलक गर्न केही साइकलहरू लग गर्नुहोस्।",
-    "loadError": "तपाईंको इनसाइटहरू लोड गर्न सकिएन।",
-    "cycleStatsLabel": "Cycle stats",
-    "avgCycleLength": "Avg cycle length",
-    "cyclesAnalyzed": "Cycles analyzed",
-    "consistencyLabel": "Cycle consistency",
+    "cycleStatsLabel": "साइकल तथ्याङ्कहरू",
+    "avgCycleLength": "औसत चक्र लम्बाइ",
+    "cyclesAnalyzed": "साइकल विश्लेषण गरियो",
+    "consistencyLabel": "चक्र स्थिरता",
     "consistency": {
       "unknown": {
-        "pill": "Not enough data",
-        "description": "Log a couple more cycles to see how consistent your cycle length has been."
+        "pill": "पर्याप्त डाटा छैन",
+        "description": "तपाईंको चक्रको लम्बाइ कत्तिको एकरूप छ भनी हेर्नको लागि केही थप चक्रहरू लग गर्नुहोस्।"
       },
       "consistent": {
-        "pill": "Consistent",
-        "description": "Your cycle length has stayed within a few days across your recent cycles."
+        "pill": "सुसंगत",
+        "description": "तपाईंको चक्रको लम्बाइ तपाईंको हालको चक्रहरूमा केही दिन भित्र रह्यो।"
       },
       "slightly_variable": {
-        "pill": "Slightly variable",
-        "description": "Your cycle length has varied a bit across your recent cycles."
+        "pill": "थोरै परिवर्तनशील",
+        "description": "तपाईंको चक्रको लम्बाइ तपाईंको हालको चक्रहरूमा अलि फरक भएको छ।"
       },
       "variable": {
-        "pill": "Variable",
-        "description": "Your cycle length has varied noticeably across your recent cycles."
+        "pill": "चर",
+        "description": "तपाईंको चक्रको लम्बाइ तपाईंको भर्खरका चक्रहरूमा उल्लेखनीय रूपमा भिन्न भएको छ।"
       }
     },
-    "observationsLabel": "What your logs show",
-    "noObservations": "Nothing stands out in your recent logs — everything looks consistent with your own patterns.",
+    "observationsLabel": "तपाईंको लगहरूले के देखाउँछ",
+    "noObservations": "तपाइँको हालको लग मा केहि देखिदैन - सबै तपाइँको आफ्नै ढाँचा संग संगत देखिन्छ।",
     "severity": {
-      "info": "Info",
-      "attention": "Worth noting",
-      "seek_care": "Consider medical advice"
+      "info": "जानकारी",
+      "attention": "ध्यान दिन लायक",
+      "seek_care": "चिकित्सा सल्लाह विचार गर्नुहोस्"
     },
-    "disclaimer": "These insights are based on the information you log and are intended for personal tracking only. They are not a medical diagnosis and should not replace advice from a qualified healthcare professional."
+    "disclaimer": "यी अन्तर्दृष्टिहरू तपाईंले लग गर्नुभएको जानकारीमा आधारित हुन्छन् र व्यक्तिगत ट्र्याकिङका लागि मात्र हुन्। तिनीहरू एक चिकित्सा निदान होइनन् र योग्य स्वास्थ्य सेवा पेशेवरको सल्लाह प्रतिस्थापन गर्नु हुँदैन।",
+    "loadError": "तपाईंको इनसाइटहरू लोड गर्न सकिएन।"
   },
   "profile": {
     "title": "प्रोफाइल",
@@ -178,6 +278,7 @@
     "ovulation": "ओभ्युलेसन चरण",
     "luteal": "ल्युटियल चरण",
     "avgCycleLength": "औसत साइकल लम्बाइ",
+    "avgBleeding": "औसत रक्तस्राव",
     "cycleVariability": "साइकल परिवर्तनशीलता",
     "lastCycleLength": "पछिल्लो साइकल लम्बाइ",
     "editInfo": "जानकारी सम्पादन गर्नुहोस्",
@@ -190,8 +291,31 @@
     "nameRequired": "नाम आवश्यक छ",
     "ageInvalid": "उमेर 10 देखि 120 बीच हुनुपर्छ",
     "cycleInvalid": "साइकल लम्बाइ 15 देखि 45 बीच हुनुपर्छ",
-    "avgBleeding": "Avg bleeding",
-    "days": "days"
+    "days": "दिनहरू"
+  },
+  "privacy": {
+    "title": "तपाईंको डाटा",
+    "subtitle": "सबै कुरा Rhythma तपाईंको खाताको बारेमा भण्डार गर्दछ, र तपाईं यसको साथ के गर्न सक्नुहुन्छ।",
+    "loadError": "तपाईको खाताको लागि भण्डारण गरिएको लोड गर्न सकिएन। कृपया पुन: प्रयास गर्नुहोस्।",
+    "storedLabel": "के भण्डार गरिएको छ",
+    "storedTotal": "कुल {{count}} रेकर्डहरू।",
+    "dateRange": "{{from}} देखि {{to}} सम्म",
+    "fields": "क्षेत्रहरू",
+    "exportLabel": "आफ्नो डाटा डाउनलोड गर्नुहोस्",
+    "exportBody": "सर्भरमा सबै कुराको पूर्ण प्रतिलिपि। JSON फाइल पूर्ण बन्डल हो; CSV ले तपाईंको साइकल लगहरू फाराम स्प्रेडसिटमा राख्छ र अन्य ट्र्याकरहरूले पढ्न सक्छन्।",
+    "exportJson": "JSON डाउनलोड गर्नुहोस्",
+    "exportCsv": "CSV डाउनलोड गर्नुहोस्",
+    "exportReady": "{{filename}} को रूपमा बचत गरियो",
+    "exportError": "डाउनलोड तयार हुन सकेन। कृपया पुन: प्रयास गर्नुहोस्।",
+    "deleteLabel": "आफ्नो खाता मेटाउनुहोस्",
+    "deleteBody": "यसले स्थायी रूपमा तपाईंको साइकल लगहरू, प्रोफाइल र सहायक कुराकानी हटाउँछ। यसलाई अन्डू गर्न सकिँदैन।",
+    "deleteStart": "मेरो खाता मेटाउनुहोस्",
+    "deleteConfirm": "सबै मेटाउनुहोस्",
+    "deleteError": "तपाईंको खाता मेटाइएको थिएन। केहि हटाइएको छैन — कृपया पुन: प्रयास गर्नुहोस्।",
+    "willDelete": "{{count}} × {{label}}",
+    "exportFirst": "यदि तपाइँ प्रतिलिपि राख्न चाहनुहुन्छ भने पहिले आफ्नो डेटा डाउनलोड गर्नुहोस् — यो तपाइँको अन्तिम मौका हो।",
+    "typeToConfirm": "पुष्टि गर्न {{word}} टाइप गर्नुहोस्",
+    "backToSettings": "सेटिङहरूमा फर्कनुहोस्"
   },
   "settings": {
     "title": "सेटिङहरू",
@@ -210,7 +334,9 @@
     "telugu": "तेलुगु",
     "marathi": "मराठी",
     "kannada": "कन्नड",
-    "malayalam": "मलयालम"
+    "malayalam": "मलयालम",
+    "dataPrivacy": "तपाईंको डाटा",
+    "dataPrivacySubtitle": "के भण्डार गरिएको छ हेर्नुहोस्, यसलाई डाउनलोड गर्नुहोस्, वा आफ्नो खाता मेटाउनुहोस्"
   },
   "sms": {
     "title": "SMS सारांशहरू",
@@ -260,6 +386,7 @@
     "cvi": "CVI",
     "cyclesLogged": "{{count}} साइकलहरू",
     "viewPatient": "बिरामी हेर्नुहोस्",
+    "loadMore": "थप बिरामीहरू लोड गर्नुहोस्",
     "loadError": "तपाईंको बिरामीहरू लोड गर्न सकिएन।"
   },
   "providerPatient": {
@@ -301,14 +428,14 @@
     "empty": "तपाईंले अहिलेसम्म कसैसँग आफ्नो डाटा साझा गर्नुभएको छैन।",
     "grantedOn": "{{date}} मा साझा गरियो",
     "loadError": "तपाईंको साझेदारी सेटिङहरू लोड गर्न सकिएन।",
-    "accessLogTitle": "Who has viewed your data",
-    "accessLogSubtitle": "A record of every time a provider opened your records. Rhythma never stores a copy of what they saw.",
-    "accessLogEmpty": "No provider has viewed your data yet.",
-    "viewedFullRecord": "Opened your full record",
-    "viewedSummaryCard": "Saw your summary card",
-    "neverViewed": "Has not viewed your data yet",
-    "viewedSummary": "Viewed {{count}} times · last on {{date}}",
-    "unknownProvider": "A provider who has since closed their account"
+    "accessLogTitle": "तपाईंको डाटा कसले हेरेको छ",
+    "accessLogSubtitle": "प्रत्येक पटक प्रदायकले तपाइँको रेकर्ड खोलेको रेकर्ड। रिदमाले उनीहरूले देखेका कुराको प्रतिलिपि कहिल्यै भण्डार गर्दैन।",
+    "accessLogEmpty": "कुनै पनि प्रदायकले तपाईंको डाटा अहिलेसम्म हेरेको छैन।",
+    "viewedFullRecord": "तपाईंको पूरा रेकर्ड खोलियो",
+    "viewedSummaryCard": "तपाईको सारांश कार्ड हेर्नुभयो",
+    "neverViewed": "तपाईंको डाटा अहिलेसम्म हेरेको छैन",
+    "viewedSummary": "{{count}} पटक हेरिएको · अन्तिम {{date}} मा",
+    "unknownProvider": "एक प्रदायक जसले आफ्नो खाता बन्द गरेको छ"
   },
   "errors": {
     "boundaryTitle": "यस स्क्रिनमा केहि गलत भयो",
@@ -318,5 +445,63 @@
     "requestId": "सन्दर्भ",
     "notFoundTitle": "यो पृष्ठ अवस्थित छैन",
     "notFoundBody": "लिङ्क पुरानो हुन सक्छ, वा ठेगानामा टाइपो हुन सक्छ।"
+  },
+  "observations": {
+    "insufficient_data": {
+      "title": "आफ्नो ढाँचाहरू हेर्न लगिङ जारी राख्नुहोस्",
+      "body": "तपाईंले अहिलेसम्म {{logged_cycles}} लग इन गर्नुभएको छ। एक पटक तुलना गर्न {{needed}} चक्रहरू छन्, यो पृष्ठले तपाईंको आफ्नै ढाँचाहरू वर्णन गर्न सक्छ।"
+    },
+    "no_recent_period_logged": {
+      "title": "हालसालै कुनै अवधि लगाइएको छैन",
+      "body": "तपाईंको अन्तिम लग गरिएको अवधि {{days_since_last_start}} दिन अघि सुरु भयो। यदि एक अवधि त्यस पछि भएको छ भने, यो केवल लगिङ आवश्यक हुन सक्छ। यदि होइन भने, कृपया एक योग्य स्वास्थ्य सेवा पेशेवरसँग कुरा गर्ने विचार गर्नुहोस्।"
+    },
+    "prolonged_bleeding": {
+      "title": "सामान्य भन्दा लामो अवधि",
+      "body": "तपाईंले {{start_date}} देखि {{bleeding_days}} दिन रक्तस्राव सुरु गर्नुभयो। कृपया एक योग्य स्वास्थ्य सेवा पेशेवरसँग कुरा गर्ने विचार गर्नुहोस्।"
+    },
+    "repeated_heavy_flow": {
+      "title": "भारी प्रवाह हालसालै एक पटक भन्दा बढी लगाइयो",
+      "body": "तपाईंले आफ्नो पछिल्लो {{window}} लग गरिएको चक्रको {{heavy_cycles}} मा तपाईंको प्रवाह भारी भनी वर्णन गर्नुभयो। यदि यो तपाईंको लागि सामान्य भन्दा फरक महसुस हुन्छ भने, यो स्वास्थ्य सेवा पेशेवरलाई उल्लेख गर्न लायक छ।"
+    },
+    "short_cycle_observed": {
+      "title": "धेरै भन्दा छोटो चक्र",
+      "body": "तपाईंको हालको चक्रहरू मध्ये एउटा {{shortest_cycle_days}} दिन थियो, धेरै जसो चक्रहरू चल्ने {{threshold_days}} दिनहरू भन्दा छोटो। यदि यो तपाइँको लागि नयाँ हो भने, तपाइँको अर्को चेक-अपमा यसलाई उल्लेख गर्ने विचार गर्नुहोस्।"
+    },
+    "long_cycle_observed": {
+      "title": "धेरै भन्दा लामो चक्र",
+      "body": "तपाईंको हालको चक्रहरू मध्ये एउटा {{longest_cycle_days}} दिन थियो, जुन {{threshold_days}} दिनहरू भन्दा धेरै साइकलहरू भित्र रहन्छ। यदि यो तपाइँको लागि नयाँ हो भने, तपाइँको अर्को चेक-अपमा यसलाई उल्लेख गर्ने विचार गर्नुहोस्।"
+    },
+    "variable_cycle_lengths": {
+      "title": "तपाईंको चक्र लम्बाइ फरक छ",
+      "body": "तपाईंको चक्रको लम्बाइ तपाईंको पछिल्लो {{cycles_compared}} चक्रहरूमा {{shortest_cycle_days}} देखि {{longest_cycle_days}} दिनहरू सम्म रहेको छ। यदि यो तपाइँको लागि सामान्य भन्दा फरक महसुस गर्नुहुन्छ, वा तपाइँलाई चिन्ता छ भने, एक स्वास्थ्य सेवा पेशेवर संग छलफल गर्ने विचार गर्नुहोस्।"
+    },
+    "period_later_than_usual": {
+      "title": "तपाईंको सामान्य चक्र भन्दा ढिलो चलिरहेको छ",
+      "body": "यो तपाईंको हालको चक्रको {{current_cycle_day}} दिन हो, र तपाईंको हालको औसत {{average_cycle_days}} दिन हो। साइकलहरू धेरै दैनिक कारणहरूको लागि भिन्न हुन्छन्।"
+    },
+    "symptom_increase": {
+      "title": "थप लक्षणहरू यस चक्रमा लगाइयो",
+      "body": "तपाईंले यस चक्रमा {{latest_symptom_count}} लक्षणहरू लग गर्नुभयो, तपाईंको अघिल्लो {{cycles_compared}} चक्रहरूमा {{previous_average}} को औसतको तुलनामा।"
+    },
+    "sustained_high_stress": {
+      "title": "पछिल्लो समय तनाव बढेको छ",
+      "body": "तपाईको लग गरिएको तनाव तपाईको पछिल्लो {{entries}} प्रविष्टिहरूमा {{scale_max}} मध्ये {{average_stress}} औसत भएको छ।"
+    },
+    "short_sleep_trend": {
+      "title": "निद्रा छोटो छेउमा भएको छ",
+      "body": "तपाईंले आफ्नो पछिल्लो {{entries}} प्रविष्टिहरूमा औसत {{average_sleep_hours}} घण्टाको निद्रा लग गर्नुभएको छ।"
+    },
+    "severe_pain_pattern": {
+      "title": "दुखाइको लक्षण बारम्बार लगाइयो",
+      "body": "तपाईंले आफ्नो अन्तिम {{window}} चक्रको {{pain_cycles}} मा दुखाइ-सम्बन्धित लक्षणहरू लग गर्नुभयो। यदि तपाइँ गम्भीर वा लगातार दुखाइको अनुभव गर्दै हुनुहुन्छ भने, कृपया एक योग्य स्वास्थ्य सेवा पेशेवरलाई सल्लाह दिनुहोस्।"
+    },
+    "repeated_heavy_flow_concern": {
+      "title": "भारी रक्तस्रावले चिकित्सा ध्यान आवश्यक हुन सक्छ",
+      "body": "तपाईंले आफ्नो पछिल्लो {{window}} लग गरिएको चक्रको {{heavy_cycles}} मा तपाईंको प्रवाह भारी भनी वर्णन गर्नुभयो। धेरै भारी वा लामो समयसम्म रक्तस्राव कहिलेकाहीँ जाँच गर्न आवश्यक हुने संकेत हुन सक्छ। कृपया एक योग्य स्वास्थ्य सेवा पेशेवरसँग परामर्श गर्नुहोस्।"
+    },
+    "frequent_bleeding_pattern": {
+      "title": "साइकलहरू हालसालै सामान्य भन्दा छोटो भएका छन्",
+      "body": "तपाईंको पछिल्लो {{consecutive_short_cycles}} चक्रहरू {{threshold_days}} दिन भन्दा छोटो भएको छ। बारम्बार वा नजिकको समय अवधि कहिलेकाहीँ चिकित्सा ध्यान आवश्यक हुन सक्छ। कृपया एक योग्य स्वास्थ्य सेवा पेशेवरसँग परामर्श गर्नुहोस्।"
+    }
   }
 }

@@ -1,4 +1,72 @@
 {
+  "meta": {
+    "appName": "Rhythma",
+    "home": {
+      "title": "Rhythma",
+      "description": "ଏକ ନଜରରେ ତୁମର ଚକ୍ର - ଆଜି ତୁମେ କେଉଁଠାରେ ଅଛ, କଣ ଆସୁଛି, ଏବଂ ତୁମର ନିଜ ଲଗ କ’ଣ ଦେଖାଏ |"
+    },
+    "cycle": {
+      "title": "ଚକ୍ର",
+      "description": "ଆଜିର ଅବଧି, ପ୍ରବାହ, ମନୋବଳ ଏବଂ ଲକ୍ଷଣଗୁଡିକ ଲଗ୍ କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କର ଚକ୍ର କ୍ୟାଲେଣ୍ଡର ବ୍ରାଉଜ୍ କରନ୍ତୁ |"
+    },
+    "assistant": {
+      "title": "ସହକାରୀ",
+      "description": "ଅବଧି, ଲକ୍ଷଣ ଏବଂ ପ୍ରଜନନ ସ୍ health ାସ୍ଥ୍ୟ ବିଷୟରେ ପଚାର, ଏବଂ ସୋର୍ସଡ୍ ମେଡିକାଲ୍ ରେଫରେନ୍ସରେ ଉତ୍ତରଗୁଡିକ ପ୍ରାପ୍ତ କର |"
+    },
+    "insights": {
+      "title": "ଅନ୍ତର୍ଦୃଷ୍ଟି |",
+      "description": "ତୁମର ଲଗ୍ ହୋଇଥିବା ଚକ୍ରଗୁଡିକ ପ୍ରକୃତରେ କ’ଣ ଦେଖାଏ - ହାରାହାରି ଦ length ର୍ଘ୍ୟ, ସ୍ଥିରତା, ଏବଂ ଧ୍ୟାନ ଦେବା ପାଇଁ s ାଞ୍ଚା |"
+    },
+    "profile": {
+      "title": "ପ୍ରୋଫାଇଲ୍",
+      "description": "ତୁମର ଚକ୍ର ବିବରଣୀ ଏବଂ ବ୍ୟକ୍ତିଗତ ସୂଚନା |"
+    },
+    "settings": {
+      "title": "ସେଟିଂସମୂହ",
+      "description": "ଭାଷା, ବିଜ୍ଞପ୍ତି ଏବଂ ଖାତା ପସନ୍ଦ |"
+    },
+    "sharing": {
+      "title": "ଅଂଶୀଦାର",
+      "description": "କେଉଁ ସ୍ୱାସ୍ଥ୍ୟ ସେବା ପ୍ରଦାନକାରୀ ଆପଣଙ୍କର ତଥ୍ୟ ଦେଖିପାରିବେ ବାଛନ୍ତୁ ଏବଂ ଏହାକୁ କିଏ ଦେଖିଛନ୍ତି ଦେଖନ୍ତୁ |"
+    },
+    "sms": {
+      "title": "SMS ସାରାଂଶ",
+      "description": "ଯେତେବେଳେ ଆପଣ ଅଫଲାଇନ୍ ଥାଆନ୍ତି, ପାଠ୍ୟ ବାର୍ତ୍ତା ଦ୍ୱାରା ଆପଣଙ୍କର ଚକ୍ର ସାରାଂଶ ପ୍ରାପ୍ତ କରନ୍ତୁ |"
+    },
+    "login": {
+      "title": "ସାଇନ୍ ଇନ୍ କରନ୍ତୁ |",
+      "description": "ଲୀଳାକୁ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ |"
+    },
+    "register": {
+      "title": "ଖାତା ସୃଷ୍ଟି କରନ୍ତୁ |",
+      "description": "ତୁମର ରିଥମା ଖାତା ସୃଷ୍ଟି କର |"
+    },
+    "notFound": {
+      "title": "ପୃଷ୍ଠା ମିଳିଲା ନାହିଁ |",
+      "description": "ଏହି ପୃଷ୍ଠା ବିଦ୍ୟମାନ ନାହିଁ |"
+    },
+    "providerDashboard": {
+      "title": "ରୋଗୀ ଡ୍ୟାସବୋର୍ଡ |",
+      "description": "ରୋଗୀ ଯେଉଁମାନେ ଆପଣଙ୍କ ତଥ୍ୟ ଆପଣଙ୍କ ସହିତ ସେୟାର କରିଛନ୍ତି |"
+    },
+    "providerPatient": {
+      "title": "ରୋଗୀ",
+      "description": "ଏହି ରୋଗୀ ଆପଣଙ୍କ ସହିତ ସେୟାର କରିଥିବା ଚକ୍ର ତଥ୍ୟ |"
+    },
+    "providerLogin": {
+      "title": "ପ୍ରଦାନକାରୀ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ |",
+      "description": "ରିଥମା ପ୍ରଦାନକାରୀ ଡ୍ୟାସବୋର୍ଡକୁ ସାଇନ୍ ଇନ୍ କରନ୍ତୁ |"
+    },
+    "providerRegister": {
+      "title": "ପ୍ରଦାନକାରୀ ପଞ୍ଜିକରଣ |",
+      "description": "ରିଥମାରେ ସ୍ୱାସ୍ଥ୍ୟ ସେବା ପ୍ରଦାନକାରୀ ଭାବରେ ପଞ୍ଜିକରଣ କର |"
+    }
+  },
+  "a11y": {
+    "skipToContent": "ବିଷୟବସ୍ତୁକୁ ଯାଆନ୍ତୁ |",
+    "scrollToTop": "ଶୀର୍ଷକୁ ସ୍କ୍ରୋଲ୍ କରନ୍ତୁ |",
+    "navigatedTo": "{{page}} ପୃଷ୍ଠା |"
+  },
   "auth": {
     "loginTitle": "Rhythma ରେ ଲଗ୍ ଇନ୍ କରନ୍ତୁ",
     "registerTitle": "ଆପଣଙ୍କର ଆକାଉଣ୍ଟ୍ ତିଆରି କରନ୍ତୁ",
@@ -55,6 +123,9 @@
     "nextPeriod": "ପରବର୍ତ୍ତୀ ଋତୁସ୍ରାବ",
     "days": "ଦିନ",
     "fertileWindow": "ଫର୍ଟାଇଲ୍ ୱିଣ୍ଡୋ + ଉଚ୍ଚ ଶକ୍ତି",
+    "fertileWindowDisclaimer": "ଏହା ତୁମର ଲଗ୍ ହୋଇଥିବା ତଥ୍ୟ ଉପରେ ଆଧାର କରି ଏକ ଆକଳନ, ଡାକ୍ତରୀ କିମ୍ବା ଗର୍ଭନିରୋଧକ ପରାମର୍ଶ ନୁହେଁ |",
+    "avgCycle": "ହାରାହାରି ଚକ୍ର",
+    "bleeding": "ରକ୍ତସ୍ରାବ",
     "sleep": "ନିଦ",
     "assistantTitle": "AI ଆସିଷ୍ଟାଣ୍ଟ",
     "assistantSubtitle": "ଆପଣଙ୍କର ବ୍ୟକ୍ତିଗତ ସ୍ୱାସ୍ଥ୍ୟ ସାଥୀ",
@@ -68,10 +139,7 @@
     "insightTitle": "ଏକ ନଜରରେ ଆପଣଙ୍କର ସାଇକେଲ୍",
     "failedToLoad": "ଲୋଡ୍ କରିବାରେ ବିଫଳ",
     "logged": "{{label}} ଲଗ୍ କରାଗଲା",
-    "savedOffline": "ସର୍ଭର ସହିତ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ। ଦୟାକରି ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ।",
-    "fertileWindowDisclaimer": "This is an estimate based on your logged data, not medical or contraceptive advice.",
-    "avgCycle": "Avg Cycle",
-    "bleeding": "Bleeding"
+    "savedOffline": "ସର୍ଭର ସହିତ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ। ଦୟାକରି ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ।"
   },
   "quickLog": {
     "none": "କିଛି ନୁହେଁ",
@@ -115,8 +183,38 @@
     "nausea": "ବାନ୍ତି ଲାଗିବା",
     "acne": "ବ୍ରଣ",
     "backPain": "ପିଠି ବିନ୍ଧା",
-    "loadFailed": "Couldn't load your logs for this month.",
-    "retry": "Try again"
+    "loadFailed": "ଏହି ମାସ ପାଇଁ ଆପଣଙ୍କର ଲଗ୍ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ |",
+    "retry": "ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |"
+  },
+  "prediction": {
+    "outlookLabel": "ଚକ୍ର ଦୃଷ୍ଟିକୋଣ |",
+    "cycleDay": "ଚକ୍ର ଦିନ |",
+    "estimatedLength": "ଇଷ୍ଟ ଲମ୍ବ",
+    "overdueLabel": "ସମୟ ବିଳମ୍ବ ହୋଇଛି |",
+    "daysLate": "{{count}} ଦିନ ବିଳମ୍ବ |",
+    "dueToday": "ଆଜି ଆଶା କରାଯାଉଛି |",
+    "range": "{{from}} ଏବଂ {{to}} ମଧ୍ୟରେ |",
+    "ovulation": "ଓଭ୍ୟୁଲେସନ୍ ଆନୁମାନିକ {{date}}",
+    "fertileWindow": "ଉର୍ବର ୱିଣ୍ଡୋ {{from}} - {{to}} (ଆକଳନ, ଗର୍ଭନିରୋଧକ ନୁହେଁ)",
+    "upcoming": "ଆଶା କରାଯାଏ |",
+    "phase": {
+      "period": "ସମୟ",
+      "follicular": "ଫୋଲିକୁଲାର୍ |",
+      "ovulation": "ଅଣ୍ଡାଦାନ",
+      "luteal": "ଲ୍ୟୁଟାଲ୍ |",
+      "late": "ଲମ୍ବା ଚାଲୁଛି |",
+      "unknown": "ପର୍ଯ୍ୟାପ୍ତ ତଥ୍ୟ ନୁହେଁ |"
+    },
+    "confidence": {
+      "high": "ଉଚ୍ଚ ଆତ୍ମବିଶ୍ୱାସ |",
+      "medium": "ମଧ୍ୟମ ଆତ୍ମବିଶ୍ୱାସ |",
+      "low": "କମ୍ ଆତ୍ମବିଶ୍ୱାସ |"
+    },
+    "source": {
+      "logged_history": "ଆପଣଙ୍କର ଲଗ୍ ହୋଇଥିବା ଚକ୍ର ଉପରେ ଆଧାର କରି |",
+      "declared_cycle_length": "ଆପଣ ପ୍ରବେଶ କରିଥିବା ଚକ୍ର ଦ length ର୍ଘ୍ୟ ଉପରେ ଆଧାର କରି |",
+      "population_default": "ଏକ ସାଧାରଣ 28 ଦିନର ଚକ୍ର ଉପରେ ଆଧାର କରି - ଏହାକୁ ଆପଣଙ୍କର କରିବା ପାଇଁ ଏକ ଅବଧି ଲଗ୍ କରନ୍ତୁ |"
+    }
   },
   "assistant": {
     "title": "AI ଆସିଷ୍ଟାଣ୍ଟ",
@@ -131,43 +229,45 @@
     "suggest5": "ମୁଁ ମୋର ଓଭ୍ୟୁଲେସନ୍ କିପରି ଟ୍ରାକ୍ କରିବି?",
     "errorPrefix": "ତ୍ରୁଟି",
     "disclaimer": "ଦୟାକରି ଡାକ୍ତରୀ ପରାମର୍ଶ ପାଇଁ ଏକ ସ୍ୱାସ୍ଥ୍ୟସେବା ପେସାଦାରଙ୍କ ସହିତ ପରାମର୍ଶ କରନ୍ତୁ।",
-    "rateLimited": "ଆପଣ ବହୁତ ଶୀଘ୍ର ମେସେଜ୍ ପଠାଉଛନ୍ତି। ଦୟାକରି ଟିକେ ଅପେକ୍ଷା କରନ୍ତୁ।"
+    "rateLimited": "ଆପଣ ବହୁତ ଶୀଘ୍ର ମେସେଜ୍ ପଠାଉଛନ୍ତି। ଦୟାକରି ଟିକେ ଅପେକ୍ଷା କରନ୍ତୁ।",
+    "storedOnDevice": "ଏହି ବାର୍ତ୍ତାଳାପକୁ ଏହି ଡିଭାଇସରେ ରଖାଯାଏ ଏବଂ ଯେତେବେଳେ ଆପଣ ଲଗ୍ ଆଉଟ୍ କରନ୍ତି ସେତେବେଳେ ସଫା ହୋଇଯାଏ |",
+    "clearConversation": "ବାର୍ତ୍ତାଳାପ ସଫା କରନ୍ତୁ |"
   },
   "insights": {
     "title": "ଇନସାଇଟ୍",
     "subtitle": "ଆପଣଙ୍କର ସ୍ୱାସ୍ଥ୍ୟ ଏକ ନଜରରେ",
     "notEnoughData": "ବ୍ୟକ୍ତିଗତ ଇନସାଇଟ୍ ଅନଲକ୍ କରିବାକୁ କିଛି ସାଇକେଲ୍ ଲଗ୍ କରନ୍ତୁ।",
-    "loadError": "ଆପଣଙ୍କର ଇନସାଇଟ୍ ଲୋଡ୍ କରିପାରିଲା ନାହିଁ।",
-    "cycleStatsLabel": "Cycle stats",
-    "avgCycleLength": "Avg cycle length",
-    "cyclesAnalyzed": "Cycles analyzed",
-    "consistencyLabel": "Cycle consistency",
+    "cycleStatsLabel": "ଚକ୍ର ପରିସଂଖ୍ୟାନ |",
+    "avgCycleLength": "ହାରାହାରି ଚକ୍ର ଦ length ର୍ଘ୍ୟ |",
+    "cyclesAnalyzed": "ଚକ୍ରଗୁଡିକ ବିଶ୍ଳେଷଣ କରାଯାଇଥିଲା |",
+    "consistencyLabel": "ଚକ୍ର ସ୍ଥିରତା |",
     "consistency": {
       "unknown": {
-        "pill": "Not enough data",
-        "description": "Log a couple more cycles to see how consistent your cycle length has been."
+        "pill": "ପର୍ଯ୍ୟାପ୍ତ ତଥ୍ୟ ନୁହେଁ |",
+        "description": "ତୁମର ଚକ୍ର ଦ length ର୍ଘ୍ୟ କେତେ ସ୍ଥିର ହୋଇଛି ତାହା ଦେଖିବା ପାଇଁ ଆଉ ଦୁଇଟି ଚକ୍ର ଲଗ୍ କର |"
       },
       "consistent": {
-        "pill": "Consistent",
-        "description": "Your cycle length has stayed within a few days across your recent cycles."
+        "pill": "କ୍ରମାଗତ |",
+        "description": "ତୁମର ଚକ୍ର ଦ length ର୍ଘ୍ୟ ତୁମର ସାମ୍ପ୍ରତିକ ଚକ୍ରରେ କିଛି ଦିନ ମଧ୍ୟରେ ରହିଯାଇଛି |"
       },
       "slightly_variable": {
-        "pill": "Slightly variable",
-        "description": "Your cycle length has varied a bit across your recent cycles."
+        "pill": "ଟିକିଏ ଭେରିଏବଲ୍ |",
+        "description": "ତୁମର ଚକ୍ର ଦ length ର୍ଘ୍ୟ ତୁମର ସାମ୍ପ୍ରତିକ ଚକ୍ରରେ ଟିକେ ଭିନ୍ନ ହୋଇଛି |"
       },
       "variable": {
-        "pill": "Variable",
-        "description": "Your cycle length has varied noticeably across your recent cycles."
+        "pill": "ଭେରିଏବଲ୍",
+        "description": "ତୁମର ଚକ୍ର ଦ length ର୍ଘ୍ୟ ତୁମର ସାମ୍ପ୍ରତିକ ଚକ୍ରରେ ଯଥେଷ୍ଟ ଭିନ୍ନ ହୋଇଛି |"
       }
     },
-    "observationsLabel": "What your logs show",
-    "noObservations": "Nothing stands out in your recent logs — everything looks consistent with your own patterns.",
+    "observationsLabel": "ତୁମର ଲଗ୍ କ’ଣ ଦେଖାଏ |",
+    "noObservations": "ତୁମର ସାମ୍ପ୍ରତିକ ଲଗରେ କିଛି ବି ଛିଡା ହୋଇନାହିଁ - ସବୁକିଛି ତୁମର ନିଜସ୍ୱ s ାଞ୍ଚା ସହିତ ସୁସଙ୍ଗତ ଦେଖାଯାଏ |",
     "severity": {
-      "info": "Info",
-      "attention": "Worth noting",
-      "seek_care": "Consider medical advice"
+      "info": "ସୂଚନା",
+      "attention": "ଧ୍ୟାନ ଦେବା ଉଚିତ୍ |",
+      "seek_care": "ଡାକ୍ତରୀ ପରାମର୍ଶକୁ ବିଚାର କରନ୍ତୁ |"
     },
-    "disclaimer": "These insights are based on the information you log and are intended for personal tracking only. They are not a medical diagnosis and should not replace advice from a qualified healthcare professional."
+    "disclaimer": "ଏହି ଅନ୍ତର୍ଦର୍ଶନଗୁଡିକ ଆପଣ ଲଗ୍ କରୁଥିବା ସୂଚନା ଉପରେ ଆଧାରିତ ଏବଂ କେବଳ ବ୍ୟକ୍ତିଗତ ଟ୍ରାକିଂ ପାଇଁ ଉଦ୍ଦିଷ୍ଟ | ସେମାନେ ଏକ ଡାକ୍ତରୀ ନିରାକରଣ ନୁହଁନ୍ତି ଏବଂ ଜଣେ ଯୋଗ୍ୟ ସ୍ୱାସ୍ଥ୍ୟସେବା ବୃତ୍ତିଗତଙ୍କ ପରାମର୍ଶକୁ ବଦଳାଇବା ଉଚିତ୍ ନୁହେଁ |",
+    "loadError": "ଆପଣଙ୍କର ଇନସାଇଟ୍ ଲୋଡ୍ କରିପାରିଲା ନାହିଁ।"
   },
   "profile": {
     "title": "ପ୍ରୋଫାଇଲ୍",
@@ -178,6 +278,7 @@
     "ovulation": "ଓଭ୍ୟୁଲେସନ୍ ପର୍ଯ୍ୟାୟ",
     "luteal": "ଲ୍ୟୁଟିଆଲ୍ ପର୍ଯ୍ୟାୟ",
     "avgCycleLength": "ହାରାହାରି ସାଇକେଲ୍ ଲମ୍ବ",
+    "avgBleeding": "ହାରାହାରି ରକ୍ତସ୍ରାବ |",
     "cycleVariability": "ସାଇକେଲ୍ ପରିବର୍ତ୍ତନଶୀଳତା",
     "lastCycleLength": "ଶେଷ ସାଇକେଲ୍ ଲମ୍ବ",
     "editInfo": "ତଥ୍ୟ ଏଡିଟ୍ କରନ୍ତୁ",
@@ -190,8 +291,31 @@
     "nameRequired": "ନାମ ଆବଶ୍ୟକ",
     "ageInvalid": "ବୟସ 10 ରୁ 120 ମଧ୍ୟରେ ହେବା ଉଚିତ୍",
     "cycleInvalid": "ସାଇକେଲ୍ ଲମ୍ବ 15 ରୁ 45 ମଧ୍ୟରେ ହେବା ଉଚିତ୍",
-    "avgBleeding": "Avg bleeding",
-    "days": "days"
+    "days": "ଦିନ"
+  },
+  "privacy": {
+    "title": "ଆପଣଙ୍କର ତଥ୍ୟ",
+    "subtitle": "ତୁମର ଖାତା ବିଷୟରେ ସବୁକିଛି ରିଥମା ଗଚ୍ଛିତ କରେ, ଏବଂ ତୁମେ ଏହା ସହିତ କଣ କରିପାରିବ |",
+    "loadError": "ଆପଣଙ୍କ ଖାତା ପାଇଁ ଯାହା ଗଚ୍ଛିତ ଅଛି ତାହା ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ | ଦୟାକରି ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |",
+    "storedLabel": "ଯାହା ଗଚ୍ଛିତ ଅଛି |",
+    "storedTotal": "ମୋଟ {{count}} ରେକର୍ଡଗୁଡିକ |",
+    "dateRange": "{{from}} ରୁ {{to}} ପର୍ଯ୍ୟନ୍ତ |",
+    "fields": "କ୍ଷେତ୍ରଗୁଡିକ",
+    "exportLabel": "ଆପଣଙ୍କର ତଥ୍ୟ ଡାଉନଲୋଡ୍ କରନ୍ତୁ |",
+    "exportBody": "ସର୍ଭରରେ ସବୁକିଛିର ସମ୍ପୂର୍ଣ୍ଣ କପି | JSON ଫାଇଲ୍ ହେଉଛି ପୂର୍ଣ୍ଣ ବଣ୍ଡଲ୍; CSV ତୁମର ଚକ୍ର ଲଗ୍ଗୁଡ଼ିକୁ ଏକ ଫର୍ମ ସ୍ପ୍ରେଡସିଟରେ ଧରିଥାଏ ଏବଂ ଅନ୍ୟ ଟ୍ରାକର୍ମାନେ ପ read ିପାରନ୍ତି |",
+    "exportJson": "JSON ଡାଉନଲୋଡ୍ କରନ୍ତୁ |",
+    "exportCsv": "CSV ଡାଉନଲୋଡ୍ କରନ୍ତୁ |",
+    "exportReady": "{{filename}} ଭାବରେ ସଞ୍ଚୟ ହୋଇଛି |",
+    "exportError": "ଡାଉନଲୋଡ୍ ପ୍ରସ୍ତୁତ ହୋଇପାରିଲା ନାହିଁ | ଦୟାକରି ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |",
+    "deleteLabel": "ଆପଣଙ୍କର ଖାତା ବିଲୋପ କରନ୍ତୁ |",
+    "deleteBody": "ଏହା ତୁମର ଚକ୍ର ଲଗ୍, ପ୍ରୋଫାଇଲ୍ ଏବଂ ସହାୟକ ବାର୍ତ୍ତାଳାପକୁ ସବୁଦିନ ପାଇଁ ଅପସାରଣ କରେ | ଏହାକୁ ପୂର୍ବବତ୍ କରାଯାଇପାରିବ ନାହିଁ |",
+    "deleteStart": "ମୋ ଖାତା ବିଲୋପ କରନ୍ତୁ |",
+    "deleteConfirm": "ସବୁକିଛି ବିଲୋପ କରନ୍ତୁ |",
+    "deleteError": "ଆପଣଙ୍କର ଖାତା ବିଲୋପ ହୋଇନାହିଁ | କିଛି ଅପସାରିତ ହୋଇନାହିଁ - ଦୟାକରି ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ |",
+    "willDelete": "{{count}} × {{label}}",
+    "exportFirst": "ଯଦି ଆପଣ ଏକ କପି ରଖିବାକୁ ଚାହୁଁଛନ୍ତି ତେବେ ପ୍ରଥମେ ଆପଣଙ୍କର ତଥ୍ୟ ଡାଉନଲୋଡ୍ କରନ୍ତୁ - ଏହା ହେଉଛି ଆପଣଙ୍କର ଶେଷ ସୁଯୋଗ |",
+    "typeToConfirm": "ନିଶ୍ଚିତ କରିବାକୁ {{word}} ଟାଇପ୍ କରନ୍ତୁ |",
+    "backToSettings": "ସେଟିଂକୁ ଫେରନ୍ତୁ |"
   },
   "settings": {
     "title": "ସେଟିଂସ୍",
@@ -210,7 +334,9 @@
     "telugu": "ତେଲୁଗୁ",
     "marathi": "ମରାଠୀ",
     "kannada": "କନ୍ନଡ",
-    "malayalam": "ମାଲାୟାଲମ୍"
+    "malayalam": "ମାଲାୟାଲମ୍",
+    "dataPrivacy": "ଆପଣଙ୍କର ତଥ୍ୟ",
+    "dataPrivacySubtitle": "କ’ଣ ଗଚ୍ଛିତ ଅଛି ଦେଖନ୍ତୁ, ଏହାକୁ ଡାଉନଲୋଡ୍ କରନ୍ତୁ କିମ୍ବା ଆପଣଙ୍କ ଖାତା ବିଲୋପ କରନ୍ତୁ |"
   },
   "sms": {
     "title": "SMS ସାରାଂଶଗୁଡ଼ିକ",
@@ -260,6 +386,7 @@
     "cvi": "CVI",
     "cyclesLogged": "{{count}} ସାଇକେଲ୍",
     "viewPatient": "ରୋଗୀ ଦେଖନ୍ତୁ",
+    "loadMore": "ଅଧିକ ରୋଗୀ ଲୋଡ୍ କରନ୍ତୁ |",
     "loadError": "ଆପଣଙ୍କର ରୋଗୀମାନଙ୍କୁ ଲୋଡ୍ କରିପାରିଲା ନାହିଁ।"
   },
   "providerPatient": {
@@ -301,14 +428,14 @@
     "empty": "ଆପଣ ଏପର୍ଯ୍ୟନ୍ତ କାହା ସହିତ ଆପଣଙ୍କର ଡାଟା ଶେୟାର କରିନାହାଁନ୍ତି।",
     "grantedOn": "{{date}} ରୁ ଶେୟାର କରାଯାଇଛି",
     "loadError": "ଆପଣଙ୍କର ଶେୟାରିଂ ସେଟିଂସ୍ ଲୋଡ୍ କରିପାରିଲା ନାହିଁ।",
-    "accessLogTitle": "Who has viewed your data",
-    "accessLogSubtitle": "A record of every time a provider opened your records. Rhythma never stores a copy of what they saw.",
-    "accessLogEmpty": "No provider has viewed your data yet.",
-    "viewedFullRecord": "Opened your full record",
-    "viewedSummaryCard": "Saw your summary card",
-    "neverViewed": "Has not viewed your data yet",
-    "viewedSummary": "Viewed {{count}} times · last on {{date}}",
-    "unknownProvider": "A provider who has since closed their account"
+    "accessLogTitle": "କିଏ ତୁମର ତଥ୍ୟ ଦେଖିଛି |",
+    "accessLogSubtitle": "ପ୍ରତ୍ୟେକ ଥର ଏକ ପ୍ରଦାନକାରୀ ଆପଣଙ୍କର ରେକର୍ଡ ଖୋଲିବାର ଏକ ରେକର୍ଡ | ରିଥମା ଯାହା ଦେଖିଲେ ତାହାର କପି କେବେବି ଗଚ୍ଛିତ କରେ ନାହିଁ |",
+    "accessLogEmpty": "କ No ଣସି ପ୍ରଦାନକାରୀ ଏପର୍ଯ୍ୟନ୍ତ ଆପଣଙ୍କର ତଥ୍ୟ ଦେଖି ନାହାଁନ୍ତି |",
+    "viewedFullRecord": "ତୁମର ପୂର୍ଣ୍ଣ ରେକର୍ଡ ଖୋଲିଲା |",
+    "viewedSummaryCard": "ତୁମର ସାରାଂଶ କାର୍ଡ ଦେଖ |",
+    "neverViewed": "ଏପର୍ଯ୍ୟନ୍ତ ଆପଣଙ୍କର ତଥ୍ୟ ଦେଖିନାହିଁ |",
+    "viewedSummary": "{{count}} ଥର ଦର୍ଶନ · {{date}}last ରେ ଶେଷ |",
+    "unknownProvider": "ଏକ ପ୍ରଦାନକାରୀ ଯିଏକି ପରେ ସେମାନଙ୍କ ଆକାଉଣ୍ଟ ବନ୍ଦ କରିଦେଇଛନ୍ତି |"
   },
   "errors": {
     "boundaryTitle": "ଏହି ସ୍କ୍ରିନ୍ ରେ କିଛି ତ୍ରୁଟି ଘଟିଛି",
@@ -318,5 +445,63 @@
     "requestId": "ରେଫରେନ୍ସ",
     "notFoundTitle": "ଏହି ପୃଷ୍ଠା ଉପଲବ୍ଧ ନାହିଁ",
     "notFoundBody": "ଲିଙ୍କ୍ ଟି ପୁରୁଣା ହୋଇଥାଇପାରେ, କିମ୍ବା ଠିକଣାରେ କିଛି ଭୁଲ୍ ଥାଇପାରେ।"
+  },
+  "observations": {
+    "insufficient_data": {
+      "title": "ତୁମର s ାଞ୍ଚା ଦେଖିବା ପାଇଁ ଲଗିଂ ଜାରି ରଖ |",
+      "body": "ଆପଣ ଏପର୍ଯ୍ୟନ୍ତ {{logged_cycles}} ଲଗ୍ କରିଛନ୍ତି | ଥରେ ତୁଳନା କରିବାକୁ {{needed}} ଚକ୍ର ଥରେ, ଏହି ପୃଷ୍ଠା ତୁମର ନିଜସ୍ୱ s ାଞ୍ଚା ବର୍ଣ୍ଣନା କରିପାରିବ |"
+    },
+    "no_recent_period_logged": {
+      "title": "ସମ୍ପ୍ରତି କ period ଣସି ଅବଧି ଲଗ୍ ହୋଇନାହିଁ |",
+      "body": "ତୁମର ଶେଷ ଲଗ୍ ଅବଧି {{days_since_last_start}} ଦିନ ପୂର୍ବରୁ ଆରମ୍ଭ ହୋଇଥିଲା | ଯଦି ସେବେଠାରୁ ଏକ ଅବଧି ଘଟିଛି, ତେବେ ଏହା କେବଳ ଲଗିଂ ଆବଶ୍ୟକ କରିପାରନ୍ତି | ଯଦି ନୁହେଁ, ଦୟାକରି ଜଣେ ଯୋଗ୍ୟ ସ୍ୱାସ୍ଥ୍ୟସେବା ବୃତ୍ତିଗତଙ୍କ ସହ କଥା ହେବାକୁ ବିଚାର କରନ୍ତୁ |"
+    },
+    "prolonged_bleeding": {
+      "title": "ସାଧାରଣ ଅପେକ୍ଷା ଏକ ଲମ୍ବା ସମୟ |",
+      "body": "ଆପଣ ଲଗ୍ କରିଛନ୍ତି | {{bleeding_days}} ରକ୍ତସ୍ରାବ ଆରମ୍ଭ ହେବାର ଦିନ | {{start_date}}। ଦୟାକରି ଜଣେ ଯୋଗ୍ୟ ସ୍ୱାସ୍ଥ୍ୟସେବା ବୃତ୍ତିଗତଙ୍କ ସହ କଥା ହେବାକୁ ବିଚାର କରନ୍ତୁ |"
+    },
+    "repeated_heavy_flow": {
+      "title": "ନିକଟରେ ଏକରୁ ଅଧିକ ଭାରୀ ପ୍ରବାହ ଲଗ୍ ହୋଇଛି |",
+      "body": "ତୁମର ଶେଷ {{window}} ଲଗ୍ ହୋଇଥିବା ଚକ୍ରଗୁଡିକର {{heavy_cycles}} ରେ ତୁମର ପ୍ରବାହକୁ ଭାରୀ ବୋଲି ବର୍ଣ୍ଣନା କର | ଯଦି ଏହା ଆପଣଙ୍କ ପାଇଁ ସ୍ୱାଭାବିକ ଠାରୁ ଭିନ୍ନ ଅନୁଭବ କରେ, ତେବେ ଏହା ଏକ ସ୍ୱାସ୍ଥ୍ୟ ସେବା ବୃତ୍ତିଗତଙ୍କୁ ଉଲ୍ଲେଖ କରିବା ଉଚିତ୍ |"
+    },
+    "short_cycle_observed": {
+      "title": "ଅଧିକାଂଶ ଅପେକ୍ଷା ଏକ ଛୋଟ ଚକ୍ର |",
+      "body": "ତୁମର ସାମ୍ପ୍ରତିକ ଚକ୍ର ମଧ୍ୟରୁ {{shortest_cycle_days}} ଦିନ ଥିଲା, ଅଧିକାଂଶ ଚକ୍ର ଚାଲୁଥିବା {{threshold_days}} ଦିନଠାରୁ ଛୋଟ | ଯଦି ଏହା ଆପଣଙ୍କ ପାଇଁ ନୂଆ, ତେବେ ଆପଣଙ୍କର ପରବର୍ତ୍ତୀ ଚେକ୍ ଅପରେ ଏହାକୁ ଉଲ୍ଲେଖ କରିବାକୁ ଚିନ୍ତା କରନ୍ତୁ |"
+    },
+    "long_cycle_observed": {
+      "title": "ଅଧିକାଂଶ ଅପେକ୍ଷା ଏକ ଲମ୍ବା ଚକ୍ର |",
+      "body": "ତୁମର ସାମ୍ପ୍ରତିକ ଚକ୍ର ମଧ୍ୟରୁ {{longest_cycle_days}} ଦିନ ଥିଲା, ଅଧିକାଂଶ ଚକ୍ର ଭିତରେ ଥିବା {{threshold_days}} ଦିନଠାରୁ ଅଧିକ | ଯଦି ଏହା ଆପଣଙ୍କ ପାଇଁ ନୂଆ, ତେବେ ଆପଣଙ୍କର ପରବର୍ତ୍ତୀ ଚେକ୍ ଅପରେ ଏହାକୁ ଉଲ୍ଲେଖ କରିବାକୁ ଚିନ୍ତା କରନ୍ତୁ |"
+    },
+    "variable_cycle_lengths": {
+      "title": "ତୁମର ଚକ୍ର ଦ s ର୍ଘ୍ୟ ଭିନ୍ନ ହୋଇଛି |",
+      "body": "ତୁମର ଚକ୍ର ଦ length ର୍ଘ୍ୟ ତୁମର ଶେଷ {{cycles_compared}} ଚକ୍ରରେ {{shortest_cycle_days}} ରୁ {{longest_cycle_days}} ଦିନ ମଧ୍ୟରେ | ଯଦି ଏହା ଆପଣଙ୍କ ପାଇଁ ସ୍ୱାଭାବିକ ଠାରୁ ଭିନ୍ନ ଅନୁଭବ କରେ, କିମ୍ବା ଆପଣଙ୍କର ଚିନ୍ତାଧାରା ଅଛି, ତେବେ ଏହାକୁ ଏକ ସ୍ୱାସ୍ଥ୍ୟ ସେବା ବୃତ୍ତିଗତଙ୍କ ସହ ଆଲୋଚନା କରିବାକୁ ଚିନ୍ତା କରନ୍ତୁ |"
+    },
+    "period_later_than_usual": {
+      "title": "ତୁମର ସାଧାରଣ ଚକ୍ର ଅପେକ୍ଷା ପରେ ଚାଲୁଛି |",
+      "body": "ଏହା ତୁମର ସାମ୍ପ୍ରତିକ ଚକ୍ରର ଦିନ {{current_cycle_day}}, ଏବଂ ତୁମର ସାମ୍ପ୍ରତିକ ହାରାହାରି {{average_cycle_days}} ଦିନ | ଅନେକ ଦ day ନନ୍ଦିନ କାରଣ ପାଇଁ ଚକ୍ର ଭିନ୍ନ ହୋଇଥାଏ |"
+    },
+    "symptom_increase": {
+      "title": "ଅଧିକ ଲକ୍ଷଣ ଏହି ଚକ୍ରକୁ ଲଗ୍ କଲା |",
+      "body": "ତୁମର ପୂର୍ବ {{cycles_compared}} ଚକ୍ରରେ ହାରାହାରି {{previous_average}} ତୁଳନାରେ ତୁମେ ଏହି ଚକ୍ରରେ {{latest_symptom_count}} ଲକ୍ଷଣ ଲଗ୍ କରିଛ |"
+    },
+    "sustained_high_stress": {
+      "title": "ସମ୍ପ୍ରତି ଚାପ ଅଧିକ ହୋଇଛି |",
+      "body": "ତୁମର ଲଗ୍ ହୋଇଥିବା ଚାପ ତୁମର ଶେଷ {{entries}} ଏଣ୍ଟ୍ରିଗୁଡ଼ିକରେ {{scale_max}} ମଧ୍ୟରୁ {{average_stress}} ହାରାହାରି |"
+    },
+    "short_sleep_trend": {
+      "title": "ଶୋଇବା ଛୋଟ ପାର୍ଶ୍ୱରେ ଅଛି |",
+      "body": "ତୁମେ ତୁମର ଶେଷ {{entries}}ଏଣ୍ଟ୍ରିଗୁଡିକରେ ହାରାହାରି {{average_sleep_hours}} ଘଣ୍ଟା ଶୋଇବା ଲଗ୍ କରିଛ |"
+    },
+    "severe_pain_pattern": {
+      "title": "ଯନ୍ତ୍ରଣା ଲକ୍ଷଣ ବାରମ୍ବାର ଲଗ୍ ହୋଇଗଲା |",
+      "body": "ଆପଣ ଯନ୍ତ୍ରଣା ସମ୍ବନ୍ଧୀୟ ଲକ୍ଷଣଗୁଡିକ ଲଗ୍ କରିଛନ୍ତି | {{pain_cycles}} ତୁମର ଶେଷ {{window}} ଚକ୍ରଗୁଡିକ ଯଦି ଆପଣ ପ୍ରବଳ କିମ୍ବା କ୍ରମାଗତ ଯନ୍ତ୍ରଣା ଅନୁଭବ କରୁଛନ୍ତି, ଦୟାକରି ଜଣେ ଯୋଗ୍ୟ ସ୍ୱାସ୍ଥ୍ୟସେବା ବୃତ୍ତିଗତଙ୍କ ସହିତ ପରାମର୍ଶ କରନ୍ତୁ |"
+    },
+    "repeated_heavy_flow_concern": {
+      "title": "ପ୍ରବଳ ରକ୍ତସ୍ରାବରେ ଚିକିତ୍ସା ଆବଶ୍ୟକ ହୋଇପାରେ |",
+      "body": "ତୁମର ଶେଷ {{window}} ଲଗ୍ ହୋଇଥିବା ଚକ୍ରଗୁଡିକର {{heavy_cycles}} ରେ ତୁମର ପ୍ରବାହକୁ ଭାରୀ ବୋଲି ବର୍ଣ୍ଣନା କର | ଅତ୍ୟଧିକ ଭାରୀ କିମ୍ବା ଦୀର୍ଘସ୍ଥାୟୀ ରକ୍ତସ୍ରାବ ବେଳେବେଳେ ଏକ ଚିହ୍ନ ହୋଇପାରେ ଯାହା ଯାଞ୍ଚ ଆବଶ୍ୟକ କରେ | ଦୟାକରି ଜଣେ ଯୋଗ୍ୟ ସ୍ୱାସ୍ଥ୍ୟସେବା ବୃତ୍ତିଗତଙ୍କ ସହିତ ପରାମର୍ଶ କରନ୍ତୁ |"
+    },
+    "frequent_bleeding_pattern": {
+      "title": "ସମ୍ପ୍ରତି ଚକ୍ରଗୁଡିକ ସାଧାରଣ ଅପେକ୍ଷା ଛୋଟ ହୋଇଛି |",
+      "body": "ତୁମର ଶେଷ {{consecutive_short_cycles}} ଚକ୍ର {{threshold_days}} ଦିନଠାରୁ ଛୋଟ ହୋଇଛି | ବାରମ୍ବାର କିମ୍ବା ଘନିଷ୍ଠ ବ୍ୟବଧାନ ବେଳେବେଳେ ଚିକିତ୍ସା ଧ୍ୟାନ ଆବଶ୍ୟକ କରିପାରନ୍ତି | ଦୟାକରି ଜଣେ ଯୋଗ୍ୟ ସ୍ୱାସ୍ଥ୍ୟସେବା ବୃତ୍ତିଗତଙ୍କ ସହିତ ପରାମର୍ଶ କରନ୍ତୁ |"
+    }
   }
 }

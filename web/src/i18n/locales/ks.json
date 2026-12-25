@@ -1,4 +1,72 @@
 {
+  "meta": {
+    "appName": "Rhythma",
+    "home": {
+      "title": "Rhythma",
+      "description": "अख नज़र मंज़ तुहुंद साइकिल — अज़ कत छिव, क्या यिगछ़ि, तॖ तुहुंद लॉग क्या दिखावान छु।"
+    },
+    "cycle": {
+      "title": "साइकिल",
+      "description": "अज़ुक पीरियड, बहाव, मिज़ाज तॖ अलामते लॉग करिव, तॖ पपन्य साइकिल कैलेंडर वुचिव।"
+    },
+    "assistant": {
+      "title": "असिस्टेंट",
+      "description": "पीरियड, अलामते तॖ रिप्रोडक्टिव सेहत मुतल्लिक पूछिव, तॖ मशहूर तिब्बी हवालन प्यठ आधारित जवाब हासिल करिव।"
+    },
+    "insights": {
+      "title": "इन्साइट्स",
+      "description": "तुहुंद्य लॉग करिमती साइकिलन क्या दिखावान छु — औसत ज़ीठ्यर, वफ़ादारी तॖ ध्यान देने योग्य रुझान।"
+    },
+    "profile": {
+      "title": "प्रोफाइल",
+      "description": "तुहुंद साइकिल तफ़सीलात तॖ ज़ाती मालूमात।"
+    },
+    "settings": {
+      "title": "सेटिंग्स",
+      "description": "ज़बान, नोटिफ़िकेशन तॖ अकाउंट पसंद।"
+    },
+    "sharing": {
+      "title": "शेयरिंग",
+      "description": "चुनिव कूस हेल्थकेयर प्रोवाडर तुहुंद डाटा वुचिथ हॆकि, तॖ वुचिव कस वुचुव।"
+    },
+    "sms": {
+      "title": "SMS खुलॉसॖ",
+      "description": "तुहुंद साइकिल खुलॉसॖ टेक्स्ट मेसेज ज़रिये हासिल करिव, वक्ती ऑफ़लाइन छिव।"
+    },
+    "login": {
+      "title": "लॉग इन",
+      "description": "Rhythma मंज़ लॉग इन करिव।"
+    },
+    "register": {
+      "title": "अकाउंट बनाइव",
+      "description": "पपन Rhythma अकाउंट बनाइव।"
+    },
+    "notFound": {
+      "title": "सफ़ा नॖ लब",
+      "description": "यि सफ़ा वुजूदस मंज़ नॖ छु।"
+    },
+    "providerDashboard": {
+      "title": "मरीज़ डैशबोर्ड",
+      "description": "मरीज़ यिम तुहुंज़ सॖयती डाटा शेयर कोरमुत छु।"
+    },
+    "providerPatient": {
+      "title": "मरीज़",
+      "description": "यि मरीज़ तुहुंज़ सॖयती क्या साइकिल डाटा शेयर कोरमुत छु।"
+    },
+    "providerLogin": {
+      "title": "प्रोवाडर लॉग इन",
+      "description": "Rhythma प्रोवाडर डैशबोर्डस मंज़ लॉग इन करिव।"
+    },
+    "providerRegister": {
+      "title": "प्रोवाडर रजिस्ट्रेशन",
+      "description": "Rhythma प्यठ अख हेल्थकेयर प्रोवाडर तौर प्यठ रजिस्टर करिव।"
+    }
+  },
+  "a11y": {
+    "skipToContent": "मज़मूनस ताम तवनव",
+    "scrollToTop": "ऊपरस ताम स्क्रॉल करिव",
+    "navigatedTo": "{{page}} सफ़ा"
+  },
   "auth": {
     "loginTitle": "Rhythma मंज़ लॉग इन करिव",
     "registerTitle": "पपन अकाउंट बनाइव",
@@ -55,6 +123,9 @@
     "nextPeriod": "अगला पीरियड",
     "days": "दूह",
     "fertileWindow": "फर्टाइल वक़्त + आला तवानाई",
+    "fertileWindowDisclaimer": "यि तुहुंद लॉग करिमती डाटा प्यठ आधारित अख अंदाज़ छु, तिब्बी या मंज़ा-बंदी मशवरा नॖ।",
+    "avgCycle": "औसत साइकिल",
+    "bleeding": "बहाव",
     "sleep": "नींद",
     "assistantTitle": "AI असिस्टेंट",
     "assistantSubtitle": "तुहुंद ज़ाती सेहतकॖय साथी",
@@ -68,10 +139,7 @@
     "insightTitle": "तुहुंद साइकिल अख नज़र",
     "failedToLoad": "लोड गछ़नस मंज़ नाकाम",
     "logged": "{{label}} लॉग करनॖ आव",
-    "savedOffline": "सर्वरस सॖती राब्तॖ नॖ गछ़ान। मेहरबानी कऺरिथ बेयि कोशिश करिव।",
-    "fertileWindowDisclaimer": "This is an estimate based on your logged data, not medical or contraceptive advice.",
-    "avgCycle": "Avg Cycle",
-    "bleeding": "Bleeding"
+    "savedOffline": "सर्वरस सॖती राब्तॖ नॖ गछ़ान। मेहरबानी कऺरिथ बेयि कोशिश करिव।"
   },
   "quickLog": {
     "none": "कीहिन नॖ",
@@ -115,8 +183,38 @@
     "nausea": "दिल ख़राब गछ़ुन",
     "acne": "दाने",
     "backPain": "थारि दर्द",
-    "loadFailed": "Couldn't load your logs for this month.",
-    "retry": "Try again"
+    "loadFailed": "यि महीने खातरॖ तुहुंद लॉग लोड करनॖ मंज़ नाकाम।",
+    "retry": "बेयि कोशिश करिव"
+  },
+  "prediction": {
+    "outlookLabel": "साइकिल नज़रिया",
+    "cycleDay": "साइकिल दूह",
+    "estimatedLength": "अंदाज़ी ज़ीठ्यर",
+    "overdueLabel": "पीरियड छु देर सॖयती",
+    "daysLate": "{{count}} दूह देर",
+    "dueToday": "अज़ मुतवक़ा",
+    "range": "{{from}} तॖ {{to}} दरमियान",
+    "ovulation": "ओव्यूलेशन तक़रीबन {{date}} सॖयती",
+    "fertileWindow": "फर्टाइल वक़्त {{from}} – {{to}} (अंदाज़, मंज़ा-बंदी नॖ)",
+    "upcoming": "मुतवक़ा",
+    "phase": {
+      "period": "पीरियड",
+      "follicular": "फोलिक्युलर",
+      "ovulation": "ओव्यूलेशन",
+      "luteal": "ल्युटियल",
+      "late": "ज़्यादा ज़ीठ्यर",
+      "unknown": "काफ़ी डाटा नॖ"
+    },
+    "confidence": {
+      "high": "बाला भरोसा",
+      "medium": "दरमियानी भरोसा",
+      "low": "कम भरोसा"
+    },
+    "source": {
+      "logged_history": "तुहुंद्य लॉग करिमती साइकिलन प्यठ आधारित",
+      "declared_cycle_length": "तुहुंद्य दाख़ल करिमती साइकिल ज़ीठ्यर प्यठ आधारित",
+      "population_default": "आम 28 दूह साइकिल प्यठ आधारित — यि पपन बनावनॖ खातरॖ अख पीरियड लॉग करिव"
+    }
   },
   "assistant": {
     "title": "AI असिस्टेंट",
@@ -131,43 +229,45 @@
     "suggest5": "बॖ पपन ओव्यूलेशन किथॖ पऺठ्य ट्रैक करॖ?",
     "errorPrefix": "गलती",
     "disclaimer": "मेहरबानी कऺरिथ तॖब्बी मशवरॖ खातरॖ डॉक्टरस सॖयती रुजू करिव।",
-    "rateLimited": "तुह्य छिव सॆठा तेज़ पैग़ाम सोज़ान। मेहरबानी कऺरिथ थूड़ा इंतज़ार करिव।"
+    "rateLimited": "तुह्य छिव सॆठा तेज़ पैग़ाम सोज़ान। मेहरबानी कऺरिथ थूड़ा इंतज़ार करिव।",
+    "storedOnDevice": "यि बातचीत यि डिवाइस प्यठ महफ़ूज़ छु तॖ लॉग आउट करनॖ सॖयती मिटावनॖ यिगछ़ि।",
+    "clearConversation": "बातचीत साफ़ करिव"
   },
   "insights": {
     "title": "इन्साइट्स",
     "subtitle": "तुहुंज़ सेहत अख नज़र",
     "notEnoughData": "पऺन्य ज़ाती इन्साइट्स अलोकनय खातरॖ किंह साइकिल लॉग करिव।",
-    "loadError": "तुहुंद्य इन्साइट्स लोड गछ़नस मंज़ नाकाम।",
-    "cycleStatsLabel": "Cycle stats",
-    "avgCycleLength": "Avg cycle length",
-    "cyclesAnalyzed": "Cycles analyzed",
-    "consistencyLabel": "Cycle consistency",
+    "cycleStatsLabel": "साइकिल आँकड़े",
+    "avgCycleLength": "औसत साइकिल ज़ीठ्यर",
+    "cyclesAnalyzed": "तहलील करिमती साइकिल",
+    "consistencyLabel": "साइकिल वफ़ादारी",
     "consistency": {
       "unknown": {
-        "pill": "Not enough data",
-        "description": "Log a couple more cycles to see how consistent your cycle length has been."
+        "pill": "काफ़ी डाटा नॖ",
+        "description": "अख-दॖ साइकिल बियन लॉग करिव ताकि वुचिथ हॆकिव तुहुंद साइकिल ज़ीठ्यर कथ वफ़ादार छु।"
       },
       "consistent": {
-        "pill": "Consistent",
-        "description": "Your cycle length has stayed within a few days across your recent cycles."
+        "pill": "वफ़ादार",
+        "description": "तुहुंद हालच्य साइकिलन मंज़ साइकिल ज़ीठ्यर किथन-किथन दूहन मंज़ रहिमुत छु।"
       },
       "slightly_variable": {
-        "pill": "Slightly variable",
-        "description": "Your cycle length has varied a bit across your recent cycles."
+        "pill": "किथन-किथन बदलामुत",
+        "description": "तुहुंद हालच्य साइकिलन मंज़ साइकिल ज़ीठ्यर थोड़ बदलामुत छु।"
       },
       "variable": {
-        "pill": "Variable",
-        "description": "Your cycle length has varied noticeably across your recent cycles."
+        "pill": "बदलामुत",
+        "description": "तुहुंद हालच्य साइकिलन मंज़ साइकिल ज़ीठ्यर साफ़ बदलामुत छु।"
       }
     },
-    "observationsLabel": "What your logs show",
-    "noObservations": "Nothing stands out in your recent logs — everything looks consistent with your own patterns.",
+    "observationsLabel": "तुहुंद लॉग क्या दिखावान छु",
+    "noObservations": "तुहुंद हालच्य लॉगन मंज़ कीह नॖ नज़र यिवान — सऺरी कांहति तुहुंद पपन्य रुझान सॖयती मुताबिक छि।",
     "severity": {
-      "info": "Info",
-      "attention": "Worth noting",
-      "seek_care": "Consider medical advice"
+      "info": "मालूमात",
+      "attention": "ध्यान देने योग्य",
+      "seek_care": "डॉक्टरस मशवरा ल्यावनॖ पर विचार करिव"
     },
-    "disclaimer": "These insights are based on the information you log and are intended for personal tracking only. They are not a medical diagnosis and should not replace advice from a qualified healthcare professional."
+    "disclaimer": "यि इन्साइट्स तुहुंद लॉग करिमती मालूमात प्यठ आधारित छि तॖ बस ज़ाती निगरानी खातरॖ छि। यि तिब्बी तश्ख़ीस नॖ छि तॖ क़ाबिल डॉक्टरस मशवरा ल्यावनॖ सॖयती बदलाव नॖ करिथ हॆकिव।",
+    "loadError": "तुहुंद्य इन्साइट्स लोड गछ़नस मंज़ नाकाम।"
   },
   "profile": {
     "title": "प्रोफाइल",
@@ -178,6 +278,7 @@
     "ovulation": "ओव्यूलेशन चरण",
     "luteal": "ल्युटियल चरण",
     "avgCycleLength": "औसत साइकिल ज़ीठ्यर",
+    "avgBleeding": "औसत बहाव",
     "cycleVariability": "साइकिल बदलाव",
     "lastCycleLength": "आखरी साइकिल ज़ीठ्यर",
     "editInfo": "मालूमात बदलिव",
@@ -190,8 +291,31 @@
     "nameRequired": "नाव् ज़रूरी छु",
     "ageInvalid": "वऻंस 10 तॖ 120 दर्मियान आसुन गछ़ि",
     "cycleInvalid": "साइकिल ज़ीठ्यर 15 तॖ 45 दर्मियान आसुन गछ़ि",
-    "avgBleeding": "Avg bleeding",
-    "days": "days"
+    "days": "दूह"
+  },
+  "privacy": {
+    "title": "तुहुंद डाटा",
+    "subtitle": "Rhythma पपन अकाउंट मुतल्लिक सऺरी क्या महफ़ूज़ करान छु, तॖ तॖय क्या करिथ हॆकिव।",
+    "loadError": "तुहुंद अकाउंट खातरॖ महफ़ूज़ करिमती डाटा लोड करनॖ मंज़ नाकाम। मेहरबानी करिथ बेयि कोशिश करिव।",
+    "storedLabel": "क्या महफ़ूज़ छु",
+    "storedTotal": "कुल {{count}} रिकॉर्ड।",
+    "dateRange": "{{from}} सॖयती {{to}} ताम",
+    "fields": "फ़ील्ड",
+    "exportLabel": "पपन डाटा डाउनलोड करिव",
+    "exportBody": "सर्वरस प्यठ सऺरी डाटा हुंद पोर नक्श। JSON फ़ाइल छु पोर बंडल; CSV मंज़ छु तुहुंद साइकिल लॉग स्प्रेडशीट तॖ बियन ट्रैकरन खातरॖ।",
+    "exportJson": "JSON डाउनलोड करिव",
+    "exportCsv": "CSV डाउनलोड करिव",
+    "exportReady": "{{filename}} तौर प्यठ महफ़ूज़ करिमती",
+    "exportError": "डाउनलोड तैयार करनॖ मंज़ नाकाम। मेहरबानी करिथ बेयि कोशिश करिव।",
+    "deleteLabel": "पपन अकाउंट हटाव",
+    "deleteBody": "यि छु तुहुंद साइकिल लॉग, प्रोफाइल तॖ असिस्टेंट बातचीत हमेशा खातरॖ मिटावान। यि वापस नॖ यिथ हॆकि।",
+    "deleteStart": "पपन अकाउंट हटाव",
+    "deleteConfirm": "सऺरी कांहति हटाव",
+    "deleteError": "तुहुंद अकाउंट नॖ मिटामुत। कांहति नॖ हटामुत — मेहरबानी करिथ बेयि कोशिश करिव।",
+    "willDelete": "{{count}} × {{label}}",
+    "exportFirst": "अगर पपन अख कॉपी रखनॖ छिव तॖ पैल डाटा डाउनलोड करिव — यि छु तुहुंद आखरी मौक़ा।",
+    "typeToConfirm": "तस्दीक करनॖ खातरॖ {{word}} लिखिव",
+    "backToSettings": "सेटिंग्सस वापस"
   },
   "settings": {
     "title": "सेटिंग्स",
@@ -210,7 +334,9 @@
     "telugu": "तेलुगु",
     "marathi": "मराठी",
     "kannada": "कन्नड",
-    "malayalam": "मलयालम"
+    "malayalam": "मलयालम",
+    "dataPrivacy": "तुहुंद डाटा",
+    "dataPrivacySubtitle": "वुचिव क्या महफ़ूज़ छु, डाउनलोड करिव, या अकाउंट हटाव"
   },
   "sms": {
     "title": "SMS खुलॉसॖ",
@@ -260,6 +386,7 @@
     "cvi": "CVI",
     "cyclesLogged": "{{count}} साइकिल",
     "viewPatient": "मरीज़ वूछिव",
+    "loadMore": "ज़्यादा मरीज़ लोड करिव",
     "loadError": "तुहुंद्य मरीज़ लोड गछ़नस मंज़ नाकाम।"
   },
   "providerPatient": {
@@ -301,14 +428,14 @@
     "empty": "तुह्य छिव नॖ वुन्य तऻम कऻंसी सॖयती पपन डाटा शेयर कऺरमुत।",
     "grantedOn": "{{date}} पॆठै शेयर",
     "loadError": "तुहुंद्य शेयरिंग सेटिंग्स लोड गछ़नस मंज़ नाकाम।",
-    "accessLogTitle": "Who has viewed your data",
-    "accessLogSubtitle": "A record of every time a provider opened your records. Rhythma never stores a copy of what they saw.",
-    "accessLogEmpty": "No provider has viewed your data yet.",
-    "viewedFullRecord": "Opened your full record",
-    "viewedSummaryCard": "Saw your summary card",
-    "neverViewed": "Has not viewed your data yet",
-    "viewedSummary": "Viewed {{count}} times · last on {{date}}",
-    "unknownProvider": "A provider who has since closed their account"
+    "accessLogTitle": "कस तुहुंद डाटा वुचुव",
+    "accessLogSubtitle": "हर बारी ज़्यादा रिकॉर्ड छु जब कुन्ह प्रोवाइडर तुहुंद रिकॉर्ड खोलमुत छु। Rhythma तस क्या वुचुव तस कॉपी कदि नॖ रखान।",
+    "accessLogEmpty": "तव्ह ताम किस प्रोवाइडर तुहुंद डाटा नॖ वुचुव।",
+    "viewedFullRecord": "तुहुंद पूरा रिकॉर्ड खोलमुत",
+    "viewedSummaryCard": "तुहुंद समरी कार्ड वुचुव",
+    "neverViewed": "तव्ह ताम तुहुंद डाटा नॖ वुचुव",
+    "viewedSummary": "{{count}} बारी वुचुव · आखरी {{date}}",
+    "unknownProvider": "अख प्रोवाइडर जस पपन अकाउंट बंद करिमुत छु"
   },
   "errors": {
     "boundaryTitle": "यथ स्क्रीनस प्यठ किंह गलती गई",
@@ -318,5 +445,63 @@
     "requestId": "रेफरेन्स",
     "notFoundTitle": "यि पेज छुनु मौजूद",
     "notFoundBody": "लिंक हेकि पोरन आसिथ, या एड्रेसस मंज़ किंह गलती।"
+  },
+  "observations": {
+    "insufficient_data": {
+      "title": "पपन्य रुझान वुचनॖ खातरॖ लॉग करिव",
+      "body": "तव्ह लँगिथ {{logged_cycles}} लॉग करिमती छु। तमाम {{needed}} साइकिल होंदन तॖ यि सफ़ा तुहुंद रुझान बियान करिथ हॆकि।"
+    },
+    "no_recent_period_logged": {
+      "title": "हालस मंज़ कीहिन पीरियड लॉग नॖ",
+      "body": "तुहुंद आखरी लॉग करिमत पीरियड {{days_since_last_start}} दूह पैल शुरू गछ़िमुत। अगर तस सॖयती कीह पीरियड आमुत छु, तॖ बस तस लॉग करनॖ ज़रूरत हॆकि। अगर नॖ, तॖ मेहरबानी करिथ अख क़ाबिल डॉक्टरस सॖयती बात करनॖ पर विचार करिव।"
+    },
+    "prolonged_bleeding": {
+      "title": "आमस सॖयती ज़्यादा ज़ीठ्यर पीरियड",
+      "body": "{{start_date}} सॖयती शुरू करिथ {{bleeding_days}} दूह रक्तस्राव लॉग करिमुत। मेहरबानी करिथ अख क़ाबिल डॉक्टरस सॖयती बात करनॖ पर विचार करिव।"
+    },
+    "repeated_heavy_flow": {
+      "title": "हालस मंज़ अख सॖयती ज़्यादा बार भारी बहाव लॉग",
+      "body": "तुहुंद आखरी {{window}} लॉग करिमती साइकिलन मंज़ {{heavy_cycles}} मंज़ तव्ह बहाव भारी बतामुत। अगर यि तुहुंद्य आमस सॖयती मुख़्तलिफ़ लगान छु, तॖ डॉक्टरस बतावनॖ लायक़ छु।"
+    },
+    "short_cycle_observed": {
+      "title": "ज़्यादातर साइकिलन सॖयती कम ज़ीठ्यर साइकिल",
+      "body": "तुहुंद्य हालच्य साइकिलन मंज़ अख {{shortest_cycle_days}} दूह ज़ीठ्यर छु, यि छु ज़्यादातर साइकिलन हुंद {{threshold_days}} दूह सॖयती कम। अगर यि तुहुंद्य खातरॖ नव छु, तॖ अगल चेकअपस मंज़ ज़िक्र करनॖ पर विचार करिव।"
+    },
+    "long_cycle_observed": {
+      "title": "ज़्यादातर साइकिलन सॖयती ज़्यादा ज़ीठ्यर साइकिल",
+      "body": "तुहुंद्य हालच्य साइकिलन मंज़ अख {{longest_cycle_days}} दूह ज़ीठ्यर छु, यि छु ज़्यादातर साइकिलन हुंद {{threshold_days}} दूह सॖयती ज़्यादा। अगर यि तुहुंद्य खातरॖ नव छु, तॖ अगल चेकअपस मंज़ ज़िक्र करनॖ पर विचार करिव।"
+    },
+    "variable_cycle_lengths": {
+      "title": "तुहुंद साइकिलन हुंद ज़ीठ्यर बदलामुत छु",
+      "body": "तुहुंद आखरी {{cycles_compared}} साइकिलन मंज़ साइकिल ज़ीठ्यर {{shortest_cycle_days}} सॖयती {{longest_cycle_days}} दूह ताम छु। अगर यि तुहुंद्य आमस सॖयती मुख़्तलिफ़ लगान छु, या तव्ह चिंता छि, तॖ डॉक्टरस सॖयती बहस करनॖ पर विचार करिव।"
+    },
+    "period_later_than_usual": {
+      "title": "तुहुंद्य आम साइकिलस सॖयती देर",
+      "body": "यि छु तुहुंद्य मौजूदा साइकिल हुंद {{current_cycle_day}}वाँ दूह, तॖ तुहुंद्य हालच्य औसत छु {{average_cycle_days}} दूह। साइकिल रोज़मर्रा की बहुत सारी वजहों सॖयती बदलान छि।"
+    },
+    "symptom_increase": {
+      "title": "यि साइकिलस मंज़ ज़्यादा अलामते लॉग",
+      "body": "तव्ह यि साइकिलस मंज़ {{latest_symptom_count}} अलामते लॉग करिमती, जबकि तुहुंद्य पैल्यन {{cycles_compared}} साइकिलन मंज़ औसत छु {{previous_average}}।"
+    },
+    "sustained_high_stress": {
+      "title": "हालस मंज़ तनाव बाला छु",
+      "body": "तुहुंद्य आखरी {{entries}} एंट्रीयन मंज़ तुहुंद लॉग करिमत तनाव {{scale_max}} मंज़ {{average_stress}} औसत छु।"
+    },
+    "short_sleep_trend": {
+      "title": "नींद कम छि",
+      "body": "तव्ह तुहुंद्य आखरी {{entries}} एंट्रीयन मंज़ औसतन {{average_sleep_hours}} घंटे नींद लॉग करिमती छि।"
+    },
+    "severe_pain_pattern": {
+      "title": "दर्द कि अलामते बार-बार लॉग",
+      "body": "तव्ह तुहुंद्य आखरी {{window}} साइकिलन मंज़ {{pain_cycles}} मंज़ दर्द सॖयती जुड़ी अलामते लॉग करिमती। अगर तव्ह शदीद या लगातार दर्द छु तॖ मेहरबानी करिथ अख क़ाबिल डॉक्टरस सॖयती मशवरा करिव।"
+    },
+    "repeated_heavy_flow_concern": {
+      "title": "ज़्यादा रक्तस्रावस तिब्बी ध्यान ज़रूरत हॆकि",
+      "body": "तुहुंद्य आखरी {{window}} लॉग करिमती साइकिलन मंज़ {{heavy_cycles}} मंज़ तव्ह बहाव भारी बतामुत। बहुत ज़्यादा या लंबु रक्तस्राव कभी-कभी अख ऐसी निशानी हॆकि जस जाँच ज़रूरत छु। मेहरबानी करिथ अख क़ाबिल डॉक्टरस सॖयती मशवरा करिव।"
+    },
+    "frequent_bleeding_pattern": {
+      "title": "हालस मंज़ साइकिल आमस सॖयती कम छि",
+      "body": "तुहुंद्य आखरी {{consecutive_short_cycles}} साइकिल {{threshold_days}} दूह सॖयती कम छि। बार-बार या क़रीबी पीरियडन कभी-कभी तिब्बी ध्यान ज़रूरत हॆकि। मेहरबानी करिथ अख क़ाबिल डॉक्टरस सॖयती मशवरा करिव।"
+    }
   }
 }

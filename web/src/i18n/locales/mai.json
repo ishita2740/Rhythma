@@ -1,4 +1,72 @@
 {
+  "meta": {
+    "appName": "लय",
+    "home": {
+      "title": "लय",
+      "description": "एक नजरि मे अहाँक चक्र — आइ अहाँ कतय छी, की आबि रहल अछि, आ अहाँक अपन लॉग की देखा रहल अछि ।"
+    },
+    "cycle": {
+      "title": "साइकिल",
+      "description": "आजुक पीरियड, फ्लो, मूड आ लक्षण लॉग करू, आ अपन साइकिल कैलेंडर ब्राउज करू."
+    },
+    "assistant": {
+      "title": "सहायक",
+      "description": "पीरियड्स, लक्षण आ प्रजनन स्वास्थ्य कें बारे मे पूछूं, आ स्रोत सं प्राप्त चिकित्सा संदर्भक पर आधारित जवाब प्राप्त करूं."
+    },
+    "insights": {
+      "title": "अंतर्दृष्टि",
+      "description": "अहां कें लॉग चक्र वास्तव मे की दर्शाबैत छै — औसत लंबाई, स्थिरता, आ ध्यान देय लायक पैटर्न."
+    },
+    "profile": {
+      "title": "रूपरेखा",
+      "description": "अहाँक चक्रक विवरण आ व्यक्तिगत जानकारी।"
+    },
+    "settings": {
+      "title": "सेटिंग्स",
+      "description": "भाषा, सूचना आ खाता वरीयता।"
+    },
+    "sharing": {
+      "title": "साझा करब",
+      "description": "इ चुनूं की कोन स्वास्थ्य देखभाल प्रदाता अहां कें डाटा देख सकय छै, आ देखूं की ओकरा के देखलक छै."
+    },
+    "sms": {
+      "title": "एसएमएस सारांश",
+      "description": "टेक्स्ट मैसेज द्वारा अपन साइकिल सारांश प्राप्त करू, जखन अहाँ ऑफलाइन छी तखन लेल।"
+    },
+    "login": {
+      "title": "साइन इन करू",
+      "description": "ताल में साइन इन करें।"
+    },
+    "register": {
+      "title": "खाता बनाये",
+      "description": "अपन ताल खाता बनाउ।"
+    },
+    "notFound": {
+      "title": "पृष्ठ नहीं मिला",
+      "description": "ई पृष्ठक अस्तित्व नहि अछि।"
+    },
+    "providerDashboard": {
+      "title": "रोगी डैशबोर्ड",
+      "description": "जे मरीज अहां सं अपन डाटा साझा केने छथिन्ह."
+    },
+    "providerPatient": {
+      "title": "मरीज",
+      "description": "साइकिल के डाटा जे ई मरीज अहां सभ सं साझा केने अछि."
+    },
+    "providerLogin": {
+      "title": "प्रदाता साइन इन करू",
+      "description": "ताल प्रदाता डैशबोर्ड पर साइन इन करू।"
+    },
+    "providerRegister": {
+      "title": "प्रदाता पंजीकरण",
+      "description": "ताल पर स्वास्थ्य सेवा प्रदाता के रूप मे रजिस्टर करू।"
+    }
+  },
+  "a11y": {
+    "skipToContent": "सामग्री पर जाउ",
+    "scrollToTop": "ऊपर स्क्रॉल करू",
+    "navigatedTo": "{{page}} पृष्ठ"
+  },
   "auth": {
     "loginTitle": "Rhythma मे लग इन करू",
     "registerTitle": "अपन एकाउन्ट बनाउ",
@@ -55,6 +123,9 @@
     "nextPeriod": "अगिला महिनावारी",
     "days": "दिन",
     "fertileWindow": "फर्टाइल समय + उच्च ऊर्जा",
+    "fertileWindowDisclaimer": "इ अहां कें लॉग डाटा कें आधार पर अनुमान छै, मेडिकल या गर्भनिरोधक सलाह कें आधार पर नहि.",
+    "avgCycle": "औसत चक्र",
+    "bleeding": "रक्तस्राव",
     "sleep": "नीन",
     "assistantTitle": "AI असिस्टेन्ट",
     "assistantSubtitle": "अहाँक व्यक्तिगत स्वास्थ्य साथी",
@@ -68,10 +139,7 @@
     "insightTitle": "एक नजरमे अहाँक साइकल",
     "failedToLoad": "लोड करबामे विफल",
     "logged": "{{label}} लग कएल गेल",
-    "savedOffline": "सर्भर सँग जडान नहि भ सकल। कृपया पुनः प्रयास करू।",
-    "fertileWindowDisclaimer": "This is an estimate based on your logged data, not medical or contraceptive advice.",
-    "avgCycle": "Avg Cycle",
-    "bleeding": "Bleeding"
+    "savedOffline": "सर्भर सँग जडान नहि भ सकल। कृपया पुनः प्रयास करू।"
   },
   "quickLog": {
     "none": "किछु नहि",
@@ -115,8 +183,38 @@
     "nausea": "उल्टीक मन",
     "acne": "मुहाँसा",
     "backPain": "पीठ दर्द",
-    "loadFailed": "Couldn't load your logs for this month.",
-    "retry": "Try again"
+    "loadFailed": "एहि मासक लेल अहाँक लॉग लोड नहि भ' सकल.",
+    "retry": "फेर कोशिश करू"
+  },
+  "prediction": {
+    "outlookLabel": "चक्र के दृष्टिकोण",
+    "cycleDay": "साइकिल दिन",
+    "estimatedLength": "ईस्ट। लंबाई",
+    "overdueLabel": "अवधि लेट भ गेल अछि",
+    "daysLate": "{{count}} दिन लेट",
+    "dueToday": "आइ अपेक्षित अछि",
+    "range": "{{from}} आ {{to}} के बीच",
+    "ovulation": "ओवुलेशन के अनुमान लगभग {{date}}",
+    "fertileWindow": "उपजाऊ खिड़की {{from}} – {{to}} (अनुमान, गर्भनिरोधक नहि)",
+    "upcoming": "संगहि अपेक्षित",
+    "phase": {
+      "period": "काल",
+      "follicular": "कूपिक",
+      "ovulation": "ओवुलेशन",
+      "luteal": "लुटियल",
+      "late": "लंबा दौड़ैत",
+      "unknown": "पर्याप्त डाटा नहि"
+    },
+    "confidence": {
+      "high": "उच्च आत्मविश्वास",
+      "medium": "मध्यम आत्मविश्वास",
+      "low": "कम आत्मविश्वास"
+    },
+    "source": {
+      "logged_history": "अपन लॉग चक्रक आधार पर",
+      "declared_cycle_length": "अहाँ जे चक्र लंबाई दर्ज केने रही ओकर आधार पर",
+      "population_default": "एकटा ठेठ 28 दिनक चक्र कें आधार पर — एकरा अहां कें बनावा कें लेल एकटा अवधि लॉग करूं"
+    }
   },
   "assistant": {
     "title": "AI असिस्टेन्ट",
@@ -131,43 +229,45 @@
     "suggest5": "हम अपन ओभुलेशन कोना ट्र्याक करी?",
     "errorPrefix": "त्रुटि",
     "disclaimer": "कृपया चिकित्सा सल्लाहक लेल एकटा स्वास्थ्यसेवा पेशेवर सँ परामर्श करू।",
-    "rateLimited": "अहाँ बहुत जल्दी म्यासेज पठा रहल छी। कृपया किछु समय प्रतीक्षा करू।"
+    "rateLimited": "अहाँ बहुत जल्दी म्यासेज पठा रहल छी। कृपया किछु समय प्रतीक्षा करू।",
+    "storedOnDevice": "ई गप्प-सप्प एहि डिवाइस पर राखल जाइत अछि आओर जखन अहाँ लॉग आउट करब तखन साफ ​​भ' जाइत अछि.",
+    "clearConversation": "साफ-साफ गप्प-सप्प"
   },
   "insights": {
     "title": "जानकारी",
     "subtitle": "अहाँक स्वास्थ्य एक नजरमे",
     "notEnoughData": "व्यक्तिगत जानकारी अनलक करबाक लेल किछु साइकल लग करू।",
-    "loadError": "अहाँक जानकारी लोड नहि कएल जा सकल।",
-    "cycleStatsLabel": "Cycle stats",
-    "avgCycleLength": "Avg cycle length",
-    "cyclesAnalyzed": "Cycles analyzed",
-    "consistencyLabel": "Cycle consistency",
+    "cycleStatsLabel": "साइकिल के आँकड़े",
+    "avgCycleLength": "औसत चक्र लंबाई",
+    "cyclesAnalyzed": "चक्र विश्लेषण कयल गेल",
+    "consistencyLabel": "चक्र स्थिरता",
     "consistency": {
       "unknown": {
-        "pill": "Not enough data",
-        "description": "Log a couple more cycles to see how consistent your cycle length has been."
+        "pill": "पर्याप्त डाटा नहि",
+        "description": "एक दू टा आओर चक्र लॉग करू जे अहां के चक्र के लंबाई कतेक सुसंगत रहल अछि."
       },
       "consistent": {
-        "pill": "Consistent",
-        "description": "Your cycle length has stayed within a few days across your recent cycles."
+        "pill": "संगत",
+        "description": "अहां कें साइकिल कें लंबाई अहां कें हाल कें चक्रक कें पार किच्छू दिनक कें भीतर रह गेल छै."
       },
       "slightly_variable": {
-        "pill": "Slightly variable",
-        "description": "Your cycle length has varied a bit across your recent cycles."
+        "pill": "कनि परिवर्तनशील",
+        "description": "अहां के हाल के चक्र मे अहां के साइकिल के लंबाई मे कनि अंतर भेल अछि."
       },
       "variable": {
-        "pill": "Variable",
-        "description": "Your cycle length has varied noticeably across your recent cycles."
+        "pill": "चर",
+        "description": "अहाँक चक्रक लंबाई मे अहाँक हालक चक्र मे उल्लेखनीय भिन्नता आयल अछि ।"
       }
     },
-    "observationsLabel": "What your logs show",
-    "noObservations": "Nothing stands out in your recent logs — everything looks consistent with your own patterns.",
+    "observationsLabel": "अहाँक लॉग की देखाबैत अछि",
+    "noObservations": "अहाँक हालक लॉग मे किछुओ उभरैत नहि अछि — सब किछु अहाँक अपन पैटर्नक अनुरूप लगैत अछि ।",
     "severity": {
-      "info": "Info",
-      "attention": "Worth noting",
-      "seek_care": "Consider medical advice"
+      "info": "जानकारी",
+      "attention": "ध्यान देबऽ के बात छै",
+      "seek_care": "चिकित्सकीय सलाह पर विचार करू"
     },
-    "disclaimer": "These insights are based on the information you log and are intended for personal tracking only. They are not a medical diagnosis and should not replace advice from a qualified healthcare professional."
+    "disclaimer": "इ अंतर्दृष्टि अहां कें लॉग जानकारी पर आधारित छै आ केवल व्यक्तिगत ट्रैकिंग कें लेल छै. इ कोनों चिकित्सा निदान नहि छै आ कोनों योग्य स्वास्थ्य देखभाल पेशेवर कें सलाह कें जगह नहि लेबाक चाही.",
+    "loadError": "अहाँक जानकारी लोड नहि कएल जा सकल।"
   },
   "profile": {
     "title": "प्रोफाइल",
@@ -178,6 +278,7 @@
     "ovulation": "ओभुलेशन चरण",
     "luteal": "ल्युटियल चरण",
     "avgCycleLength": "औसत साइकल लम्बाइ",
+    "avgBleeding": "औसत रक्तस्राव",
     "cycleVariability": "साइकल परिवर्तनशीलता",
     "lastCycleLength": "पछिला साइकल लम्बाइ",
     "editInfo": "जानकारी सम्पादन करू",
@@ -190,8 +291,31 @@
     "nameRequired": "नाम आवश्यक अछि",
     "ageInvalid": "उम्र 10 सँ 120 क बीच हेबाक चाही",
     "cycleInvalid": "साइकल लम्बाइ 15 सँ 45 क बीच हेबाक चाही",
-    "avgBleeding": "Avg bleeding",
-    "days": "days"
+    "days": "दिन"
+  },
+  "privacy": {
+    "title": "अहाँक डाटा",
+    "subtitle": "रिदमा अहां के खाता के बारे मे जे किछ संग्रहित करैत अछि, आओर अहां एहि सं की क सकय छी.",
+    "loadError": "जे अहाँक खाता लेल संग्रहीत अछि से लोड नहि क' सकल. कृपया पुनः प्रयास करू।",
+    "storedLabel": "जे संग्रहित अछि",
+    "storedTotal": "कुल मिलाकर {{count}} रिकॉर्ड।",
+    "dateRange": "{{from}} से {{to}} तक।",
+    "fields": "खेत",
+    "exportLabel": "अपन डाटा डाउनलोड करू",
+    "exportBody": "सर्वर पर सब किछु के पूरा कॉपी। JSON फाइल पूरा बंडल अछि; सीएसवी अहां कें चक्र लॉग कें एकटा फॉर्म मे रखयत छै स्प्रेडशीट आ अन्य ट्रैकर पढ़ सकय छै.",
+    "exportJson": "जेएसओएन डाउनलोड करू",
+    "exportCsv": "सीएसवी डाउनलोड करू",
+    "exportReady": "{{filename}} के रूप में सहेजल गेल।",
+    "exportError": "डाउनलोड तैयार नहि भ सकल। कृपया पुनः प्रयास करू।",
+    "deleteLabel": "अपन खाता मेटाउ",
+    "deleteBody": "अइ सं अहां कें साइकिल लॉग, प्रोफाइल आ सहायक बातचीत कें स्थायी रूप सं हटा देल जायत छै. एकरा पूर्ववत नहि कएल जा सकैत अछि।",
+    "deleteStart": "हमर खाता मेटाउ",
+    "deleteConfirm": "सब किछु मेटा दियौक",
+    "deleteError": "अहाँक खाता मेटाओल नहि गेल। किछु नहि हटाओल गेल अछि — कृपया फेरसँ प्रयास करू ।",
+    "willDelete": "{{count}} × {{label}} के लिये।",
+    "exportFirst": "अगर अहां एकर कॉपी राखय चाहय छी तं पहिने अपन डाटा डाउनलोड करू — ई अहां के अंतिम मौका अछि.",
+    "typeToConfirm": "पुष्टि करबाक लेल {{word}} टाइप करू",
+    "backToSettings": "सेटिंग्स पर वापस"
   },
   "settings": {
     "title": "सेटिङ्ग्स",
@@ -210,7 +334,9 @@
     "telugu": "तेलुगु",
     "marathi": "मराठी",
     "kannada": "कन्नड",
-    "malayalam": "मलयालम"
+    "malayalam": "मलयालम",
+    "dataPrivacy": "अहाँक डाटा",
+    "dataPrivacySubtitle": "देखू जे की संग्रहीत अछि, ओकरा डाउनलोड करू, वा अपन खाता मेटा दियौक"
   },
   "sms": {
     "title": "SMS सारांशसभ",
@@ -260,6 +386,7 @@
     "cvi": "CVI",
     "cyclesLogged": "{{count}} साइकल",
     "viewPatient": "रोगी देखू",
+    "loadMore": "बेसी मरीज लोड करू",
     "loadError": "अहाँक रोगीसभकेँ लोड नहि कएल जा सकल।"
   },
   "providerPatient": {
@@ -301,14 +428,14 @@
     "empty": "अहाँ एखन धरि ककरो सँग अपन डाटा शेयर नहि कएल अछि।",
     "grantedOn": "{{date}} सँ शेयर कएल गेल अछि",
     "loadError": "अहाँक शेयरिङ्ग सेटिङ्ग्स लोड नहि कएल जा सकल।",
-    "accessLogTitle": "Who has viewed your data",
-    "accessLogSubtitle": "A record of every time a provider opened your records. Rhythma never stores a copy of what they saw.",
-    "accessLogEmpty": "No provider has viewed your data yet.",
-    "viewedFullRecord": "Opened your full record",
-    "viewedSummaryCard": "Saw your summary card",
-    "neverViewed": "Has not viewed your data yet",
-    "viewedSummary": "Viewed {{count}} times · last on {{date}}",
-    "unknownProvider": "A provider who has since closed their account"
+    "accessLogTitle": "अहाँक डाटा के देखलक अछि",
+    "accessLogSubtitle": "हर बेर कोनों प्रदाता अहां कें रिकॉर्ड खोलला कें रिकॉर्ड. लय कहियो जे देखलक ओकर प्रतिलिपि संग्रहित नहि करैत अछि ।",
+    "accessLogEmpty": "एखन धरि कोनो प्रदाता अहाँक डाटा नहि देखने अछि.",
+    "viewedFullRecord": "अपन पूरा रिकॉर्ड खोललौं",
+    "viewedSummaryCard": "अपन सारांश कार्ड देखलौं",
+    "neverViewed": "एखन धरि अहाँक डाटा नहि देखलहुँ",
+    "viewedSummary": "{{count}} बार देखा गया · अंतिम बार {{date}}",
+    "unknownProvider": "एकटा एहन प्रदाता जे तकर बाद अपन खाता बंद क देने अछि"
   },
   "errors": {
     "boundaryTitle": "एहि स्क्रिनमे किछु गल्ती भ गेल अछि",
@@ -318,5 +445,63 @@
     "requestId": "रेफरेन्स",
     "notFoundTitle": "ई पृष्ठ उपलब्ध नहि अछि",
     "notFoundBody": "लिङ्क पुरान भ सकैत अछि, वा ठेकानामे किछु गल्ती भ सकैत अछि।"
+  },
+  "observations": {
+    "insufficient_data": {
+      "title": "अपन पैटर्न देखबाक लेल लॉगिंग करैत रहू",
+      "body": "अहाँ एखन धरि {{logged_cycles}} लॉग केने छी। एक बार जब॑ तुलना करै लेली {{needed}} चक्र होय जाय छै त॑ ई पन्ना आपकऽ अपनऽ पैटर्न के वर्णन करी सकै छै ।"
+    },
+    "no_recent_period_logged": {
+      "title": "हाल मे कोनो अवधि लॉग नहि भेल",
+      "body": "अहाँक अंतिम लॉग अवधि {{days_since_last_start}} दिन पहिने शुरू भेल छल। यदि तखन सं कोनों अवधि भ गेल छै, त ओकरा बस लॉगिंग कें जरूरत भ सकय छै. यदि नहि, त कृपया कोनों योग्य स्वास्थ्य देखभाल पेशेवर सं बात करय पर विचार करूं."
+    },
+    "prolonged_bleeding": {
+      "title": "सामान्यसँ बेसी अवधि",
+      "body": "अहाँ {{bleeding_days}} दिन के खून बहय के लॉग केलौं जे {{start_date}} स शुरू भ गेल। कृपया कोनों योग्य स्वास्थ्य देखभाल पेशेवर सं बात करय पर विचार करूं."
+    },
+    "repeated_heavy_flow": {
+      "title": "हाल मे एक स बेसी बेर भारी प्रवाह लॉग भेल",
+      "body": "आप अपनऽ अंतिम {{window}} लॉग चक्रऽ के {{heavy_cycles}} म॑ अपनऽ प्रवाह क॑ भारी बतैलकै । यदि इ अहां कें लेल सामान्य सं अलग लगएयत छै, त इ स्वास्थ्य देखभाल पेशेवर कें सामने उल्लेख करनाय लायक छै."
+    },
+    "short_cycle_observed": {
+      "title": "अधिकांशसँ छोट चक्र",
+      "body": "अहाँक हालक एकटा चक्र {{shortest_cycle_days}} दिन छल, जे {{threshold_days}} दिन सँ कम छल जाहि मे अधिकांश चक्र चलैत अछि | यदि अहां कें लेल इ नव छै त अगिला जांच मे एकर जिक्र करय पर विचार करूं."
+    },
+    "long_cycle_observed": {
+      "title": "अधिकांशसँ बेसी नमहर चक्र",
+      "body": "अहाँक हालक एकटा चक्र {{longest_cycle_days}} दिन छल, जे {{threshold_days}} दिन सँ बेसी छल जे अधिकांश चक्र भीतर रहैत अछि | यदि अहां कें लेल इ नव छै त अगिला जांच मे एकर जिक्र करय पर विचार करूं."
+    },
+    "variable_cycle_lengths": {
+      "title": "अहाँक चक्रक लंबाई भिन्न-भिन्न भेल अछि",
+      "body": "अहाँक चक्रक लंबाई अहाँक अंतिम {{cycles_compared}} चक्र मे {{shortest_cycle_days}} सँ {{longest_cycle_days}} दिन धरि रहल अछि | यदि इ अहां कें लेल सामान्य सं अलग महसूस करएयत छै, या अहां कें कोनों चिंता छै, त स्वास्थ्य देखभाल पेशेवर सं एकरा पर चर्चा करएय पर विचार करूं."
+    },
+    "period_later_than_usual": {
+      "title": "अपन सामान्य चक्र स बाद मे दौड़ब",
+      "body": "ई अहाँक वर्तमान चक्रक दिन {{current_cycle_day}} अछि, आ अहाँक हालक औसत {{average_cycle_days}} दिन अछि | रोजमर्रा के बहुत रास कारण स चक्र अलग-अलग होइत अछि।"
+    },
+    "symptom_increase": {
+      "title": "बेसी लक्षण एहि चक्र के लॉग केलक",
+      "body": "अहां एहि चक्र मे {{latest_symptom_count}} लक्षण लॉग केलहुं, जखन कि अहां के पिछला {{cycles_compared}} चक्र मे औसतन {{previous_average}} छल."
+    },
+    "sustained_high_stress": {
+      "title": "हाल मे तनाव बेसी रहल अछि",
+      "body": "अहां कें लॉग तनाव अहां कें अंतिम {{entries}} प्रविष्टियक मे {{scale_max}} मे सं औसतन {{average_stress}} भ गेल छै."
+    },
+    "short_sleep_trend": {
+      "title": "नींद छोटका पक्ष पर रहल अछि",
+      "body": "अहां अपन अंतिम {{entries}} प्रविष्टि मे औसतन {{average_sleep_hours}} घंटा के नींद लॉग केने छी."
+    },
+    "severe_pain_pattern": {
+      "title": "दर्द के लक्षण बेर-बेर लॉग भ गेल",
+      "body": "अहाँ अपन अंतिम {{window}} चक्र के {{pain_cycles}} मे दर्द सं संबंधित लक्षण लॉग केलहुं. यदि अहां कें गंभीर या लगातार दर्द भ रहल छै, त कृपया योग्य स्वास्थ्य देखभाल पेशेवर सं परामर्श करूं."
+    },
+    "repeated_heavy_flow_concern": {
+      "title": "भारी रक्तस्राव कें लेल चिकित्सकीय देखभाल कें आवश्यकता भ सकएय छै",
+      "body": "आप अपनऽ अंतिम {{window}} लॉग चक्रऽ के {{heavy_cycles}} म॑ अपनऽ प्रवाह क॑ भारी बतैलकै । बहुत भारी या लंबा समय तइक खून बहनाय कखनों-कखनों एकटा संकेत भ सकएय छै जइ कें जांच करएय कें जरूरत छै. कृपया योग्य स्वास्थ्य देखभाल पेशेवर सं परामर्श करू."
+    },
+    "frequent_bleeding_pattern": {
+      "title": "हाल मे साइकिल सामान्य स कम रहल अछि",
+      "body": "अहाँक अंतिम {{consecutive_short_cycles}} चक्र {{threshold_days}} दिन सँ कम रहल अछि | बार-बार या निकट अंतराल पर अवधि कें लेल कखनों-कखनों चिकित्सकीय देखभाल कें आवश्यकता भ सकएय छै. कृपया योग्य स्वास्थ्य देखभाल पेशेवर सं परामर्श करू."
+    }
   }
 }
