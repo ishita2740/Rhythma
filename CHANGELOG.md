@@ -6,6 +6,13 @@ This project follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+### Added
+
+- Added widget tests for the Cycle screen covering the calendar and localized labels, logging flow/mood/symptoms, saving to the backend, delete confirmation, and server error display (#128).
+
+### Fixed
+
+- The Cycle screen no longer enables Save Log / Delete Log when a day's log has every field cleared, and clearing a field no longer leaves an empty entry looking like saved data (#128).
 ### Fixed
 
 - `/privacy/summary` now computes `totalRecords` from the category `recordCount` values it returns, so the header total agrees with the rows beneath it — including multi-message assistant conversations (#559).
