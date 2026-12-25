@@ -222,6 +222,9 @@ class AppLocalizationsAs extends AppLocalizations {
   String get cyclePhaseLuteal => 'লুটিয়েল';
 
   @override
+  String get cyclePhaseLate => 'Late';
+
+  @override
   String get logFor => 'বাবে ল\'গ কৰক';
 
   @override
@@ -403,6 +406,9 @@ class AppLocalizationsAs extends AppLocalizations {
 
   @override
   String get profileAvgCycleLength => 'গড় ঋতুচক্ৰৰ দৈৰ্ঘ্য';
+
+  @override
+  String get profileAvgBleeding => 'Avg Bleeding';
 
   @override
   String get profileAvgMentalHealth => 'গড় মানসিক স্বাস্থ্য';
@@ -978,4 +984,43 @@ class AppLocalizationsAs extends AppLocalizations {
 
   @override
   String get logAddMedication => 'Add medication';
+
+  @override
+  String get exportReportTitle => 'Export Health Report';
+
+  @override
+  String get exportReportSubtitle => 'Generate your health summary as a PDF';
+
+  @override
+  String get exportReportDialogTitle => 'Export Health Report';
+
+  @override
+  String get exportReportDialogSubtitle =>
+      'Customize options for your shareable health summary';
+
+  @override
+  String get exportIncludeAiSummary => 'Include AI Health Summary';
+
+  @override
+  String get exportIncludeAiSummaryDesc =>
+      'Uses Gemini AI to summarize recent cycle patterns. Requires internet.';
+
+  @override
+  String get exportIncludeEmergencyContacts => 'Include Emergency Contacts';
+
+  @override
+  String get exportIncludeEmergencyContactsDesc =>
+      'Disabled by default to protect third-party contact privacy.';
+
+  @override
+  String get exportButton => 'Export PDF';
+
+  @override
+  String get exportReportSuccess => 'Health report generated successfully';
+
+  @override
+  String get exportReportFailed => 'Failed to generate report';
+
+  @override
+  String get exportGenerating => 'Generating report...';
 }

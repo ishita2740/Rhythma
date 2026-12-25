@@ -93,8 +93,7 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
@@ -102,9 +101,7 @@ abstract class AppLocalizations {
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
     delegate,
-    GlobalMaterialLocalizations.delegate,
-    GlobalCupertinoLocalizations.delegate,
-    GlobalWidgetsLocalizations.delegate,
+    ...GlobalMaterialLocalizations.delegates,
   ];
 
   /// A list of this localizations delegate's supported locales.
@@ -524,6 +521,12 @@ abstract class AppLocalizations {
   /// **'Luteal'**
   String get cyclePhaseLuteal;
 
+  /// No description provided for @cyclePhaseLate.
+  ///
+  /// In en, this message translates to:
+  /// **'Late'**
+  String get cyclePhaseLate;
+
   /// No description provided for @logFor.
   ///
   /// In en, this message translates to:
@@ -877,6 +880,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Avg Cycle Length'**
   String get profileAvgCycleLength;
+
+  /// No description provided for @profileAvgBleeding.
+  ///
+  /// In en, this message translates to:
+  /// **'Avg Bleeding'**
+  String get profileAvgBleeding;
 
   /// No description provided for @profileAvgMentalHealth.
   ///
@@ -1938,76 +1947,73 @@ abstract class AppLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Export Health Report'**
-  String get exportReportTitle => 'Export Health Report';
+  String get exportReportTitle;
 
   /// No description provided for @exportReportSubtitle.
   ///
   /// In en, this message translates to:
   /// **'Generate your health summary as a PDF'**
-  String get exportReportSubtitle => 'Generate your health summary as a PDF';
+  String get exportReportSubtitle;
 
   /// No description provided for @exportReportDialogTitle.
   ///
   /// In en, this message translates to:
   /// **'Export Health Report'**
-  String get exportReportDialogTitle => 'Export Health Report';
+  String get exportReportDialogTitle;
 
   /// No description provided for @exportReportDialogSubtitle.
   ///
   /// In en, this message translates to:
   /// **'Customize options for your shareable health summary'**
-  String get exportReportDialogSubtitle =>
-      'Customize options for your shareable health summary';
+  String get exportReportDialogSubtitle;
 
   /// No description provided for @exportIncludeAiSummary.
   ///
   /// In en, this message translates to:
   /// **'Include AI Health Summary'**
-  String get exportIncludeAiSummary => 'Include AI Health Summary';
+  String get exportIncludeAiSummary;
 
   /// No description provided for @exportIncludeAiSummaryDesc.
   ///
   /// In en, this message translates to:
   /// **'Uses Gemini AI to summarize recent cycle patterns. Requires internet.'**
-  String get exportIncludeAiSummaryDesc =>
-      'Uses Gemini AI to summarize recent cycle patterns. Requires internet.';
+  String get exportIncludeAiSummaryDesc;
 
   /// No description provided for @exportIncludeEmergencyContacts.
   ///
   /// In en, this message translates to:
   /// **'Include Emergency Contacts'**
-  String get exportIncludeEmergencyContacts => 'Include Emergency Contacts';
+  String get exportIncludeEmergencyContacts;
 
   /// No description provided for @exportIncludeEmergencyContactsDesc.
   ///
   /// In en, this message translates to:
   /// **'Disabled by default to protect third-party contact privacy.'**
-  String get exportIncludeEmergencyContactsDesc =>
-      'Disabled by default to protect third-party contact privacy.';
+  String get exportIncludeEmergencyContactsDesc;
 
   /// No description provided for @exportButton.
   ///
   /// In en, this message translates to:
   /// **'Export PDF'**
-  String get exportButton => 'Export PDF';
+  String get exportButton;
 
   /// No description provided for @exportReportSuccess.
   ///
   /// In en, this message translates to:
   /// **'Health report generated successfully'**
-  String get exportReportSuccess => 'Health report generated successfully';
+  String get exportReportSuccess;
 
   /// No description provided for @exportReportFailed.
   ///
   /// In en, this message translates to:
   /// **'Failed to generate report'**
-  String get exportReportFailed => 'Failed to generate report';
+  String get exportReportFailed;
 
   /// No description provided for @exportGenerating.
   ///
   /// In en, this message translates to:
   /// **'Generating report...'**
-  String get exportGenerating => 'Generating report...';
+  String get exportGenerating;
 }
 
 class _AppLocalizationsDelegate

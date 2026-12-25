@@ -107,7 +107,11 @@ void main() {
     expect(find.text('Aarya Test'), findsOneWidget);
     expect(find.text('30 years old'), findsOneWidget);
     expect(find.text('28 days'), findsOneWidget);
-    expect(find.text('Cycle Day 12 • Follicular Phase'), findsOneWidget);
+    // Dashboard-backed fields wait for the API; without a mock they render
+    // dashes rather than the old hardcoded cycle-day/MHS values.
+    expect(find.text('Cycle Day 12 • Follicular Phase'), findsNothing);
+    expect(find.text('±1.2 days'), findsNothing);
+    expect(find.text('—'), findsWidgets);
   });
 
   testWidgets('2. Edit profile flow handles validation and saves updates',
